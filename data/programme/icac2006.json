@@ -1,0 +1,414 @@
+{
+ "year": 2006,
+ "source": "https://web.archive.org/web/20060613000541/http://www.caip.rutgers.edu/icac2006/program.htm",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "From understanding self-organization in biology to managing autonomic systems",
+     "authors": [
+      "Fabrice Saffre {Fabrice Saffre Dblpdixgjig}",
+      "José Halloy {José Halloy Dblpdbxih}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Multi-scale approach to autonomic computing",
+     "authors": [
+      "Naveen Sharma {Naveen Sharma Dblpcdxbjhc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Adaptive middleware for autonomic communications",
+     "authors": [
+      "Simon Dobson {Simon Dobson Dblpdxsimonadobson}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Feedback-control architecture of self-organizing, self-managing networking",
+     "authors": [
+      "Huaglory Tianfield {Huaglory Tianfield Dblpgjxfbee}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using Autonomic Principles to Manage Converged Services in Next Generation Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Application Management",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Laundromat Model for Autonomic Cluster Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enabling Self-Managing Applications using Model-based Online Control Strategies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Self-Healing Technique based on Encapsulated Operation Knowledge",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Policy-based Management of an E-commerce Business Simulation: An Experimental Study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomic Feature Selection for Application Classification",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Industry Session",
+   "chairs": [
+    "Alan G. Ganek {Alan G. Ganek Dblpgaxdhaf}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Machine Learning for Automated Diagnosis and Forecasting of Performance Problems in IT Systems",
+     "authors": [
+      "Ira Cohen {Ira Cohen Dblpjbxfaab}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Autonomic Approach to Resilient Service-Oriented Computing",
+     "authors": [
+      "Michal Jakob {Michal Jakob Dblpihxbeb}",
+      "Alex Healing {Alex Healing Dblpebxhb}",
+      "Fabrice Saffre {Fabrice Saffre Dblpdixgjig}",
+      "Robert Ghanea-Hercock {Robert Ghanea-Hercock Dblpfixjebf}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Towards Converged Web-services Standards for Manageability and Autonomics",
+     "authors": [
+      "Milan Milenkovic {Milan Milenkovic Dblphjxbici}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Towards an Understanding of Decision Complexity in IT Configuration",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Identity Delegation in Policy Based Systems",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Some Autonomic Features of Hierarchica Components with Negotiable Contracts",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Towards Commercialization of Utility-based Resource Allocation",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Hardness of Approximation and Greedy Algorithms for the Adaptation Problem in Virtual Environments",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Platform Support for Autonomic Computing: a Research Vehicle",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Modular Adaptive Query Processing for Service-Based Grids",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Efficient Data Migration in Self-managing Storage Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Session 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "The Making of SimEAC",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Collaborative Self-Configuration and Learning in Autonomic Computing Systems: Applications to Supply Chain",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Collaborative Self-Organization by Devices Providing Document Services - A Multi-Agent Perspective",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Autonomic Management of Internet Services: Experience with Self-Optimization",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Fast and Effective Worm Fingerprinting via Machine Learning",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Self-Controlling Cache for High Speed Autonomic Provisioning",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "DotSlash: An Automated Web Hotspot Rescue System with On-demand Query Result Caching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Structure and Dynamics of Emergent Semantics Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Resource Management I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Utility-aware Resource Allocation in an Event Processing System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Hybrid Reinforcement Learning Approach to Autonomic Resource Allocation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Risk-Aware Limited Lookahead Control for Dynamic Resource Provisioning in Enterprise Computing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resource Management in the Autonomic Service-Oriented Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Runtime Adaptation Framework for Native C and Bytecode Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "QoS Management",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "System's Availability Maximization Through Preventive Rejuvenation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomic Live Adaptation of Virtual Computational Environments in a Multi-Domain Infrastructure",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "QMON: QoS- and Utility-Aware Monitoring in Enterprise Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Online Validation of Network Configuration in the Emulab Network Testbed",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Is it feasible to build effective multi-vendor autonomic computing systems?",
+     "authors": [
+      "Omer F. Rana {Omer F. Rana Dblprxomerfrana} [moderator]",
+      "José A. B. Fortes {José A. B. Fortes Dblpjxjoseabfortes}",
+      "Kumar Goswami",
+      "Julie A. McCann {Julie A. McCann Dblpmxjulieamccann}",
+      "Steve R. White {Steve R. White Dblpfixffgf}",
+      "Mazin S. Yousif {Mazin S. Yousif Dblphaxgehf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Power and Performance Management",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Autonomic Power and Performance Management for Computing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Weatherman: Automated, Online and Predictive Thermal Mapping and Management for Data Centers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Performance Control of Computing Systems via Distributed Cooperative Control: Application to Power Management in Computing Clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Service System Resource Management Based on a Tracked Layered Performance Model",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Data Management I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Informed data distribution selection in a self-predicting storage system",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Discovering Likely Invariants of Distributed Transaction Systems for Autonomic System Management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Autonomic Grid Data Management with Virtualized Distributed File Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Lunch talk and Town Hall",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "The Future of IT",
+     "authors": [
+      "Martin Curley {Martin Curley Dblpbgxcdjj}"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "The Road Ahead - Achieving Wide-scale Deployment of Autonomic Technologies",
+     "authors": [
+      "Rich Friedrich",
+      "Alan G. Ganek {Alan G. Ganek Dblpgaxdhaf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Data and Resource Management II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Autonomic Query Parallelization using Non-dedicated Computers: An Evaluation of Adaptivity Options",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomic Provisioning of Backend Databases in Dynamic Content Web Servers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implementing Diverse Messaging Models with Self-Managing Properties using IFLOW",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Policies",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning Application Models for Utility Resource Planning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Policy-Definition Language and Prototype Implementation Library for Policy-based Autonomic Systems",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbgxcdjj": "16/2399",
+  "Dblpcdxbjhc": "23/1972",
+  "Dblpdbxih": "31/87",
+  "Dblpdixgjig": "38/6986",
+  "Dblpdxsimonadobson": "d/SimonADobson",
+  "Dblpebxhb": "41/71",
+  "Dblpfixffgf": "58/5565",
+  "Dblpfixjebf": "58/9415",
+  "Dblpgaxdhaf": "60/3705",
+  "Dblpgjxfbee": "69/5144",
+  "Dblphaxgehf": "70/6475",
+  "Dblphjxbici": "79/1828",
+  "Dblpihxbeb": "87/141",
+  "Dblpjbxfaab": "91/5001",
+  "Dblpjxjoseabfortes": "j/JoseABFortes",
+  "Dblpmxjulieamccann": "m/JulieAMcCann",
+  "Dblprxomerfrana": "r/OmerFRana"
+ }
+}

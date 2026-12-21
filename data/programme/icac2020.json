@@ -1,0 +1,602 @@
+{
+ "year": 2020,
+ "source": "https://conf.researchr.org/program/acsos-2020/",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "ACSOS In Practice",
+   "chairs": [
+    "K. R. Jayaram {K. R. Jayaram Dblpcbxcjid}",
+    "Christopher Stewart {Christopher Stewart Dblpjjxbhji}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Microarchitecture and System Simulators: Challenges in Convergence and Recent Efforts",
+     "authors": [
+      "Saurabh Gupta {Saurabh Gupta Dblpagxfiedyc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Automating GUI Testing with Image-Based Deep Reinforcement Learning (talk)",
+     "authors": [
+      "Juha Eskonen {Juha Eskonen Dblpchhxadah}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Automated Machine Learning: A software engineer's perspective",
+     "authors": [
+      "Atin Sood {Atin Sood Dblpcdexhjgh}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Challenges in Moving from Datasets to Live Data for Visual Machine Learning",
+     "authors": [
+      "Vishakha Gupta-Cledat {Vishakha Gupta-Cledat Dblpbhixaiie}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Leveraging Data Mesh to Optimize Hybrid Cloud for Adaptive AI Control in Industrial Systems",
+     "authors": [
+      "Anthony Hill {Anthony M. Hill Dblpghxcjeb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Using a Unified Approach to Reduce Storage I/O for Big Data Workloads",
+     "authors": [
+      "Theo Gkountouvas {Theo Gkountouvas Dblpbifxjead}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Research Questions, Data Methods, and Ethics: From Memex to the Automated Scientist",
+     "authors": [
+      "Emre Kiciman {Emre Kiciman Dblpijxbcgd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "When to use the golden hammer: Thinking about the trade-offs around using machine learning in evolving systems",
+     "authors": [
+      "Deniz Altinbuken {Deniz Altinbuken Dblpedxhgfe}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "A Truly Autonomous Network",
+     "authors": [
+      "Pierre Imai {Pierre Imai Dblpcaxgjbh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SoftwarePilot: Fully Autonomous Aerial Systems Made Easier",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ethics in Self-* Sociotechnical Systems : (Tutorial Abstract)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomous Multi-Cloud Application Deployment and Optimized Management Using Open Source Frameworks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Cyber-bio-physical systems engineering, or: can we grow a skyscraper?",
+     "authors": [
+      "Susan Stepney {Susan Stepney Dblpsxsusanstepney}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Self-Adaptation",
+   "chairs": [
+    "Evangelos Pournaras {Evangelos Pournaras Dblpdcxdhff}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Survey of Methodology in Self-Adaptive Systems Research",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A self-configuring and adaptive privacy-aware permission system for Android apps",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Assessing Adaptations based on Change Impacts",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Cloud Systems",
+   "chairs": [
+    "Ahmed Ali-Eldin {Ahmed Ali-Eldin Dblpcexihhc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ENSURE: Efficient Scheduling and Autonomous Resource Management in Serverless Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PRESTO: a latency-aware power-capping orchestrator for cloud-native microservices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Patch: Beyond Patch Tuesday for Containerized Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster and Demo Session",
+   "chairs": [
+    "Ioan Petri {Ioan Petri Dblpibxidid}",
+    "Gabriele Valentini"
+   ],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Architecture for a Dynamic Security Service Function Chain Reordering Framework",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "An Explainable Deep Learning Approach for Adaptation Space Reduction",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Enhancing a Communication System with Adaptive Behavior using REACT",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "HeyCitI: Healthy Cycling in a City using Self-Adaptive Internet-of-Things",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "dTAS: A Decentralized Self-Adaptive Service-Based System Exemplar",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Christopher Stewart {Christopher Stewart Dblpjjxbhji}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Sage Cyberinfrastructure for the Digital Continuum, from AI@Edge to Cloud",
+     "authors": [
+      "Pete Beckman {Pete Beckman Dblphfxcjii}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Open Systems",
+   "chairs": [
+    "Jean Botev {Jean Botev Dblpfdxdcjf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automated Management of Collections of Autonomic Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Trust-Aware Decentralized Information Flow Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Distributed Population Management Approach for Mobile Agent Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Model-based Systems",
+   "chairs": [
+    "Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hybrid Planning Using Learning and Model Checking for Autonomous Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "REACT: A Model-Based Runtime Environment for Adapting Communication Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design-Time Validation of Runtime Reconfiguration Strategies: An Environmental-Driven Approach",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Doctoral Symposium",
+   "chairs": [
+    "Phyllis R. Nelson {Phyllis R. Nelson Dblpidxdgad}",
+    "Barry Porter {Barry Porter Dblpfjxebga}",
+    "Miaoqing Huang {Miaoqing Huang Dblpefxfijh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards realistic task and capability descriptions in self-organizing production systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Deep Domain-Specific Model Framework for Self-Reproducing Robotic Control Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interactive Knowledge-Guided Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Opportunistic Knowledge Adaption in Self-Learning Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Self-Adaptive Blockchain Framework to Balance Performance, Security, and Energy Consumption in IoT applications",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "A Model-Based Runtime Environment for Adapting Communication Systems",
+     "authors": [
+      "Martin Pfannemüller {Martin Pfannemüller Dblpbigxbbfb}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Stability of Data Collection in Aggregate Programming",
+     "authors": [
+      "Hunza Zainab {Hunza Zainab Dblpchhxacjh}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Conceptual Modeling Language for Autonomic Systems",
+     "authors": [
+      "Marius Pol {Marius Pol Dblpbgixchhe}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Fault Tolerant Centralized Scheduling using Decentralized Schedulers",
+     "authors": [
+      "Smita Vijayakumar {Smita Vijayakumar Dblpedxjahj}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Design and Implementation of Fully Autonomous Aerial Swarms",
+     "authors": [
+      "Jayson Boubin {Jayson Boubin Dblpbicxecjd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Deployment of Distributed Applications in Geo-distributed Environments",
+     "authors": [
+      "Fabiana Rossi {Fabiana Rossi Dblpceixcbfi}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "A Decentralized Approach to Explanatory Artificial Intelligence for Autonomic Systems",
+     "authors": [
+      "Étienne Houzé {Étienne Houzé Dblpchhxadag}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Micro-controllers: Promoting Structurally Flexible Controllers in Self-adaptive Software Systems",
+     "authors": [
+      "Bento Rafael Siqueira {Bento Rafael Siqueira Dblpbjcxiiih}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "The Modeling and Management of Computational Sprinting",
+     "authors": [
+      "Nathaniel Morris {Nathaniel Morris Dblpbgexgceg}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Towards Reducing Risk and Uncertainty of Data Driven Learning Paradigm",
+     "authors": [
+      "Krishanu Sarker {Krishanu Sarker Dblpbgexfahc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Architecture support for fast inference services for decision tree based machine learning",
+     "authors": [
+      "Eduardo Romero"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Learning",
+   "chairs": [
+    "Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DeCrypto Pro: Deep Learning Based Cryptomining Malware Detection Using Performance Counters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Distributed Controllers for V-Formation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Coevolutionary Learning of Neuromodulated Controllers for Multi-Stage and Gamified Tasks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short Papers",
+   "chairs": [
+    "Christopher Landauer {Christopher Landauer Dblpdcxbef}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "MERIT: Model-driven Rehoming for VNF Chains",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How far should I watch? Quantifying the effect of various observational capabilities on long-range situational awareness in multi-robot teams",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FCPP: an efficient and extensible Field Calculus framework",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automating GUI Testing with Image-Based Deep Reinforcement Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel Discussion",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Panel Discussion",
+     "authors": [
+      "Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf} [moderator]",
+      "Betty H. C. Cheng {Betty H. C. Cheng Dblpjdxceea}",
+      "Lukas Esterle {Lukas Esterle Dblpbjxbadch}",
+      "Anthony Hill {Anthony M. Hill Dblpghxcjeb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Ada Diaconescu {Ada Diaconescu Dblphfxbegb}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Self-Organization of Society: Fragmentation, Disagreement, and How to Overcome Those",
+     "authors": [
+      "Hiroki Sayama {Hiroki Sayama Dblpbaxbah}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "User-centric systems",
+   "chairs": [
+    "Barry Porter {Barry Porter Dblpfjxebga}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reasoning about When to Provide Explanation for Human-involved Self-Adaptive Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Collective Learning: A 10-Year Odyssey to Human-centered Distributed Intelligence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating the Effect of User-Given Guiding Attention on the Learning Process",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scalability",
+   "chairs": [
+    "Xiaohui Gu {Xiaohui Gu Dblpffxgiei}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hierarchical Scaling of Microservices in Kubernetes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deadlock Avoidance for Multiple Tasks in a Self-Organizing Production Cell",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Taming Resource Heterogeneity In Distributed ML Training With Dynamic Batching",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Best Paper Candidates",
+   "chairs": [
+    "Sven Tomforde {Sven Tomforde Dblpfixdiab}",
+    "Timothy Wood {Timothy Wood Dblpwxtimothywood}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Building Reusable Repertoires for Stochastic Self-* Planners",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reconfigurable Embedded Devices Using Reinforcement Learning to Develop Action-Policies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding Uncertainty in Self-adaptive Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Professional Development Talks",
+   "chairs": [
+    "Miaoqing Huang {Miaoqing Huang Dblpefxfijh}",
+    "Barry Porter {Barry Porter Dblpfjxebga}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "How to write a good paper?",
+     "authors": [
+      "Timothy Wood {Timothy Wood Dblpwxtimothywood}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "How to land an academic job?",
+     "authors": [
+      "Miaoqing Huang {Miaoqing Huang Dblpefxfijh}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "What do you need to prepare to secure a position in industry?",
+     "authors": [
+      "K. R. Jayaram {K. R. Jayaram Dblpcbxcjid}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "What ethics do you need to follow in your profession and your career?",
+     "authors": [
+      "Phyllis R. Nelson {Phyllis R. Nelson Dblpidxdgad}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpagxfiedyc": "06/5843-2",
+  "Dblpbaxbah": "10/107",
+  "Dblpbdaxjhbf": "130/9715",
+  "Dblpbgexfahc": "164/5072",
+  "Dblpbgexgceg": "164/6246",
+  "Dblpbgixchhe": "168/2774",
+  "Dblpbhixaiie": "178/0884",
+  "Dblpbicxecjd": "182/4293",
+  "Dblpbifxjead": "185/9403",
+  "Dblpbigxbbfb": "186/1151",
+  "Dblpbjcxiiih": "192/8887",
+  "Dblpbjxbadch": "19/10327",
+  "Dblpcaxgjbh": "20/6917",
+  "Dblpcbxcjid": "21/2983",
+  "Dblpcdexhjgh": "234/7967",
+  "Dblpceixcbfi": "248/2158",
+  "Dblpcexihhc": "24/8772",
+  "Dblpcfxcbjd": "25/2193",
+  "Dblpchhxacjh": "277/0297",
+  "Dblpchhxadag": "277/0306",
+  "Dblpchhxadah": "277/0307",
+  "Dblpdcxbef": "32/145",
+  "Dblpdcxdhff": "32/3755",
+  "Dblpedxhgfe": "43/7654",
+  "Dblpedxjahj": "43/9079",
+  "Dblpefxfijh": "45/5897",
+  "Dblpfdxdcjf": "53/3295",
+  "Dblpffxgiei": "55/6848",
+  "Dblpfixdiab": "58/3801",
+  "Dblpfjxebga": "59/4160",
+  "Dblpghxcjeb": "67/2941",
+  "Dblphfxbegb": "75/1461",
+  "Dblphfxcjii": "75/2988",
+  "Dblpibxidid": "81/8383",
+  "Dblpidxdgad": "83/3603",
+  "Dblpifxgajf": "85/6095",
+  "Dblpijxbcgd": "89/1263",
+  "Dblpjdxceea": "93/2440",
+  "Dblpjjxbhji": "99/1798",
+  "Dblpsxhartmutschmeck": "s/HartmutSchmeck",
+  "Dblpsxsusanstepney": "s/SusanStepney",
+  "Dblpwxtimothywood": "w/TimothyWood"
+ }
+}

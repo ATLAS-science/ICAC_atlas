@@ -1,0 +1,99 @@
+# ICAC 2005
+# source: https://dblp.org/ (conf/icac/2005)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the IEEE and ACM proceedings; 2013 and 2014 against the programme of USENIX): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# no authors, left out: Front Cover
+# no authors, left out: Front Cover (2)
+# front matter, not a paper: Message from the General Chairs and Program Chairs
+# no authors, left out: Conference Organization
+# programme: https://web.archive.org/web/20070102052104/http://www.caip.rutgers.edu/~parashar/icac2005/program.html (read 2026-12-21)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 25 papers of the proceedings placed in their sessions, 10 talks only in the programme, 39 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+Myrrh: A Transaction-Based Model for Autonomic Recovery | Guy Eddon {Guy Eddon Dblpfaxdggf}; Steven P. Reiss {Steven P. Reiss Dblprxstevenpreiss}
+@session Tutorials | 
+@talk Semantic Web Services for Autonomic Computing: A Conceptual Model, Language, and Execution Environment | Dumitru Roman {Dumitru Roman Dblpejxhadb}; Michal Zaremba {Michal Zaremba Dblpaaxdcee}
+@talk AC Toolkit Tutorial | Balan Subramanian {Balan Subramanian Dblpbhxgjeg}; Jim Cybrynski
+@talk Reinforcement Learning: A Users' Guide | William D. Smart {William D. Smart Dblpfexbded}
+@session Keynote | 
+@keynote Looking Forward to the Future | Richard F. Rashid
+@session Autonomic Middleware | Philip K. McKinley {Philip K. McKinley Dblpmxphilipkmckinley}
+Distributed Stream Management using Utility-Driven Self-Adaptive Middleware | Vibhore Kumar {Vibhore Kumar Dblphixdjgd}; Brian F. Cooper {Brian F. Cooper Dblpbcxihf}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+Towards Autonomic Virtual Applications in the In-VIGO System | Jing Xu {Jing Xu Dblpahxbjfbybc}; Sumalatha Adabala {Sumalatha Adabala Dblpjexgjaj}; José A. B. Fortes {José A. B. Fortes Dblpjxjoseabfortes}
+Design and Evaluation of an Autonomic Workflow Engine | Thomas Heinis {Thomas Heinis Dblphxthomasheinis}; Cesare Pautasso {Cesare Pautasso Dblppxcesarepautasso}; Gustavo Alonso {Gustavo Alonso Dblpaxgustavoalonso}
+Experience with Collaborating Managers: Node Group Manager and Provisioning Manager | David M. Chess {David M. Chess Dblpdhxgcjf}; Giovanni Pacifici {Giovanni Pacifici Dblpchxfbdf}; Mike Spreitzer {Mike Spreitzer Dblpjexfdi}; Malgorzata Steinder {Malgorzata Steinder Dblpcixjia}; Asser N. Tantawi {Asser N. Tantawi Dblpfhxcbbg}
+@session Distributed Systems | Fabrice Saffre {Fabrice Saffre Dblpdixgjig}
+Decentralised Autonomic Computing: Analysing Self-Organising Emergent Behaviour using Advanced Numerical Methods | Tom De Wolf {Tom De Wolf Dblphjxdgca}; Giovanni Samaey {Giovanni Samaey Dblpeaxjii}; Tom Holvoet {Tom Holvoet Dblpbfxghhb}; Dirk Roose {Dirk Roose Dblpcaxgi}
+Governor: Autonomic Throttling for Aggressive Idle Resource Scavenging | Jonathan W. Strickland {Jonathan W. Strickland Dblphgxbgag}; Vincent W. Freeh {Vincent W. Freeh Dblpjaxicj}; Xiaosong Ma {Xiaosong Ma Dblpmxxiaosongma}; Sudharshan Vazhkudai {Sudharshan Vazhkudai Dblpvxsudharshansvazhkudai}
+Using Transparent Shaping and Web Services to Support Self-Management of Composite Systems | Seyed Masoud Sadjadi {Seyed Masoud Sadjadi Dblpsxseyedmasoudsadjadi}; Philip K. McKinley {Philip K. McKinley Dblpmxphilipkmckinley}
+@session Industry Session | Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+@talk Autonomic Management using WSDM, An Interoperability Demonstration by IBM and HP | Heather Kreger {Heather Kreger Dblpbexefde}; Bryan Murray {Bryan Murray Dblpeecxidia}
+@talk Model-Driven Automation | Kumar Goswami
+@talk Platform Support for Autonomic Computing | Milan Milenkovic {Milan Milenkovic Dblphjxbici}; L. Durham {Lenitra Megail Durham Dblpdhxjbha}
+@session Keynote | 
+@keynote A Grassroots Approach to Autonomic Computing | Özalp Babaoglu {Özalp Babaoglu Dblpbxobabaoglu}
+@session Monitoring and Self-Healing | Dejan S. Milojicic {Dejan S. Milojicic Dblpfdxhcg}
+Combining Visualization and Statistical Analysis to Improve Operator Confidence and Efficiency for Failure Detection and Localization | Peter Bodík {Peter Bodík Dblpbxpeterbodik}; Greg Friedman {Greg Friedman Dblpabxdiac}; Lukas Biewald {Lukas Biewald Dblpfexgbfg}; Helen Levine {Helen Levine Dblpegxhbj}; George Candea {George Candea Dblpcxgeorgecandea}; Kayur Patel {Kayur Patel Dblpgbxhdi}; Gilman Tolle {Gilman Tolle Dblpdjxefcj}; Jonathan Hui {Jonathan Hui Dblpaaxbjab}; Armando Fox {Armando Fox Dblpjaxfbdd}; Michael I. Jordan {Michael I. Jordan Dblpjxmichaelijordan}; David A. Patterson {David A. Patterson Dblppxdapatterson}
+Quickly Finding Known Software Problems via Automated Symptom Matching | Mark Brodie {Mark Brodie Dblpfcxgefa}; Sheng Ma {Sheng Ma Dblphaxjhc}; Guy M. Lohman {Guy M. Lohman Dblpcbxcefh}; Laurent Mignet {Laurent Mignet Dblpmxlaurentmignet}; Natwar Modani {Natwar Modani Dblpcdxdhed}; Mark Wilding {Mark Wilding Dblpgcxfiii}; Jon Champlin {Jon Champlin Dblpcixcdfa}; Peter Sohn {Peter Sohn Dblpccxfheh}
+Multi-resolution Abnormal Trace Detection Using Varied-length N-grams and Automata | Guofei Jiang {Guofei Jiang Dblpehxeecc}; Haifeng Chen {Haifeng Chen Dblpaixfh}; Cristian Ungureanu {Cristian Ungureanu Dblpfbxgdgg}; Kenji Yoshihira {Kenji Yoshihira Dblpdixegh}
+Implementing Large-Scale Autonomic Server Monitoring Using Process Query Systems | Christopher Roblee {Christopher Roblee Dblpdexeeai}; Vincent H. Berk {Vincent H. Berk Dblpbjxefgf}; George Cybenko {George Cybenko Dblpcxgcybenko}
+@session Management of Systems and Components | Milan Milenkovic {Milan Milenkovic Dblphjxbici}
+Information Valuation for Information Lifecycle Management | Ying Chen {Ying Chen Dblpcbxffcbyb}
+Design of an Autonomic Element for Server Management | Tony White {Tony White Dblpchxcgbg}; Dan Calvert {Dan Calvert Dblpecxefib}; Jay Litkey {Jay Litkey Dblpgfxbdgf}
+Scalable Management | Robert Adams {Robert Adams Dblpahxfaiyd}; Paul Brett {Paul Brett Dblpdhxfajj}; Subu Iyer {Subu Iyer Dblpefxfeca}; Dejan S. Milojicic {Dejan S. Milojicic Dblpfdxhcg}; Sandro Rafaeli {Sandro Rafaeli Dblpedxgae}; Vanish Talwar {Vanish Talwar Dblpfjxdfba}
+@session Panel | 
+@panel Grand Challenges of Autonomic Computing | Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah} [moderator]; Özalp Babaoglu {Özalp Babaoglu Dblpbxobabaoglu}; Alva L. Couch {Alva L. Couch Dblpbfxdjja}; Gregory R. Ganger {Gregory R. Ganger Dblpgxgregoryrganger}; Peter Stone {Peter Stone Dblpsxpeterstone}; Mazin S. Yousif {Mazin S. Yousif Dblphaxgehf}
+@session Banquet keynote | 
+@keynote Autonomic Computing: Progress and Future Directions | Alan G. Ganek {Alan G. Ganek Dblpgaxdhaf}
+@session Performance and Learning | Peter Stone {Peter Stone Dblpsxpeterstone}
+Dynamic Black-Box Performance Model Estimation for Self-Tuning Regulators | Magnus Karlsson {Magnus Karlsson Dblpiexehhayc}; Michele Covell {Michele Covell Dblpdjxdjj}
+Policy Schedule Advisor for Performance Management | Rohit Lotlikar {Rohit Lotlikar Dblpahxcehf}; Ranga Raju Vatsavai {Ranga Raju Vatsavai Dblpeixgifd}; Mukesh K. Mohania {Mukesh K. Mohania Dblpifxggha}; Sharma Chakravarthy {Sharma Chakravarthy Dblpcxschakravarthy}
+Learning Automation Policies for Pervasive Computing Environments | Paul P. Maglio {Paul P. Maglio Dblpjexccg}; Christopher S. Campbell {Christopher S. Campbell Dblpcixfadh}; Eser Kandogan {Eser Kandogan Dblpfexghfc}
+Automated and Adaptive Threshold Setting: Enabling Technology for Autonomy and Self-Management | Brian D. Ziebart {Brian D. Ziebart Dblpdjxbaeib}; Dan Roth {Dan Roth Dblprxdanroth}; Roy H. Campbell {Roy H. Campbell Dblpcxroyhcampbell}; Anind K. Dey {Anind K. Dey Dblpaexegfc}
+@session Resource Allocation | Mazin S. Yousif {Mazin S. Yousif Dblphaxgehf}
+Dynamic Provisioning of Multi-tier Internet Applications | Bhuvan Urgaonkar {Bhuvan Urgaonkar Dblpgbxgeda}; Prashant J. Shenoy {Prashant J. Shenoy Dblpsxprashantjshenoy}; Abhishek Chandra {Abhishek Chandra Dblpjhxdgci}; Pawan Goyal {Pawan Goyal Dblphhxcdahyb}
+Resource Allocation for Autonomic Data Centers using Analytic Performance Models | Mohamed N. Bennani {Mohamed N. Bennani Dblpcjxceid}; Daniel A. Menascé {Daniel A. Menascé Dblpmxdamenasce}
+Towards Self-Configuring Hardware for Distributed Computer Systems | Jonathan Wildstrom {Jonathan Wildstrom Dblpfgxchci}; Peter Stone {Peter Stone Dblpsxpeterstone}; Emmett Witchel {Emmett Witchel Dblphgxgaic}; Raymond J. Mooney {Raymond J. Mooney Dblpmxraymondjmooney}; Michael Dahlin {Michael Dahlin Dblpdxmdahlin}
+Boosting Data Center Performance Through Non-Uniform Power Allocation | Mark E. Femal {Mark E. Femal Dblpbbxeaae}; Vincent W. Freeh {Vincent W. Freeh Dblpjaxicj}
+@session Security and Architecture | Yi-Min Wang {Yi-Min Wang Dblpjbxbdfg}
+An Intrusion-Tolerant and Self-Recoverable Network Service System Using A Security Enhanced Chip Multiprocessor | Weidong Shi {Weidong Shi Dblpdfxhd}; Hsien-Hsin S. Lee {Hsien-Hsin S. Lee Dblpbgixfjjc}; Guofei Gu {Guofei Gu Dblpgexbbeh}; Laura Falk {Laura Falk Dblpcdxbgjh}; Trevor N. Mudge {Trevor N. Mudge Dblpmxtrevornmudge}; Mrinmoy Ghosh {Mrinmoy Ghosh Dblpcdxgdga}
+Management of Conflicting Obligations in Self-Protecting Policy-Based Systems | Rema Ananthanarayanan {Rema Ananthanarayanan Dblpbexbidi}; Mukesh K. Mohania {Mukesh K. Mohania Dblpifxggha}; Ajay Gupta {Ajay Gupta Dblpgxajayguptae}
+A Uniform Programming Abstraction for Effecting Autonomic Adaptations onto Software Systems | Giuseppe Valetto {Giuseppe Valetto Dblpacxbgfb}; Gail E. Kaiser {Gail E. Kaiser Dblpkxgailekaiser}; Dan B. Phung {Dan B. Phung Dblpfgxfjba}
+@session Posters |
+A Mass Storage System Administrator Autonomic Assistant | Milton Halem {Milton Halem Dblpfdxbeji}; Randy Schauer {Randy Schauer Dblpibxhdd}
+PULSTORE.: Automated Storage Management with QoS Guarantee in | Lin Qiao {Lin Qiao Dblpqxlinqiao}; Balakrishna R. Iyer {Balakrishna R. Iyer Dblpjaxfedj}; Divyakant Agrawal {Divyakant Agrawal Dblpaxdivyakantagrawal}; Amr El Abbadi {Amr El Abbadi Dblpaxamrelabbadi}; Sandeep Uttamchandani {Sandeep Uttamchandani Dblpgbxdeja}
+Autonomic Index Management | Sérgio Lifschitz {Sérgio Lifschitz Dblplxslifschitz}; Marcos Antonio Vaz Salles {Marcos Antonio Vaz Salles Dblphaxechh}
+A First Step Towards Autonomic Optical Burst Switched Networks | Jayachandran Praveen {Jayachandran Praveen Dblpdchxaffa}; Bhamidipati Praveen {Bhamidipati Praveen Dblpdchxafjf}; C. Siva Ram Murthy {C. Siva Ram Murthy Dblphixeaaa}
+Mining Logs Files for Computing System Management | Wei Peng {Wei Peng Dblpbgxffgayb}; Tao Li {Tao Li Dblphfxegabyb}; Sheng Ma {Sheng Ma Dblphaxjhc}
+PICCIL: Interactive Learning to Support Log File Categorization | David Loewenstern {David Loewenstern Dblpfhxejjc}; Sheng Ma {Sheng Ma Dblphaxjhc}; Abdi Salahshour {Abdi Salahshour Dblphjxdcaf}
+Pattern recognition based tools enabling autonomic computing | Anton A. Bougaev {Anton A. Bougaev Dblpgbxbbgc}
+Automatic Diagnosis of Performance Problems in Database Management Systems | Darcy G. Benoit {Darcy G. Benoit Dblpabxdcag}
+Measuring the Effectiveness of Self-Healing Autonomic Systems | Aaron B. Brown {Aaron B. Brown Dblphixgjaf}; Charlie Redlin {Charlie Redlin Dblpgaxfdbe}
+The Case for Automated Planning in Autonomic Computing | Biplav Srivastava {Biplav Srivastava Dblpddxeebb}; Subbarao Kambhampati {Subbarao Kambhampati Dblpkxskambhampati}
+Self-Optimization of Task Execution in Pervasive Computing Environments | Anand Ranganathan {Anand Ranganathan Dblphdxgdcd}; Roy H. Campbell {Roy H. Campbell Dblpcxroyhcampbell}
+FEEDBACKFLOW-An Adaptive Workflow Generator for Systems Management | Artur Andrzejak {Artur Andrzejak Dblpaaxddg}; Ulf Hermann {Ulf Hermann Dblpghxdcii}; Akhil Sahai {Akhil Sahai Dblpagxfagj}
+An Active Method to Building Dynamic Dependency Model for Distributed Components | Yunchun Li {Yunchun Li Dblpicxbhg}; Wei Li {Wei Li Dblpgexgacfybcf}; Mingfeng Zhang {Mingfeng Zhang Dblphexbihi}; Chunyan Hou {Chunyan Hou Dblpggxdfeb}
+A Reinforcement Learning Framework for Dynamic Resource Allocation: First Results.. | David Vengerov {David Vengerov Dblpbhxbjig}; Nikolai Iakovlev {Nikolai Iakovlev Dblpicxhh}
+Utility-Function-Driven Resource Allocation in Autonomic Systems | Gerald Tesauro {Gerald Tesauro Dblpgixcbjh}; Rajarshi Das {Rajarshi Das Dblpbfxccag}; William E. Walsh {William E. Walsh Dblpwxwilliamewalsh}; Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}
+Model-Driven Placement of Compute Tasks and Data in a Networked Utility | Piyush Shivam {Piyush Shivam Dblpgcxdfeg}; Adriana Iamnitchi {Adriana Iamnitchi Dblpddxfjbg}; Aydan R. Yumerefendi {Aydan R. Yumerefendi Dblphfxgfeb}; Jeffrey S. Chase {Jeffrey S. Chase Dblpcxjschase}
+Self-Optimizing Architecture for QoS Provisioning in Differentiated Services | Daniel Yagan {Daniel Yagan Dblpejxcdbe}; Chen-Khong Tham {Chen-Khong Tham Dblpaixef}
+Feedback-based Scheduling for Back-end Databases in Shared Dynamic Content Server Clusters | Gokul Soundararajan {Gokul Soundararajan Dblpffxfaa}; Kaloian Manassiev {Kaloian Manassiev Dblpagxdijd}; Jin Chen {Jin Chen Dblpadxfcihyg}; Ashvin Goel {Ashvin Goel Dblpgxashvingoel}; Cristiana Amza {Cristiana Amza Dblpaxcristianaamza}
+How Can We Trust an Autonomic System to Make the Best Decision? | Hoi Y. Chan {Hoi Y. Chan Dblpbaxff}; Alla Segal {Alla Segal Dblphjxebfe}; Bill Arnold {Bill Arnold Dblpbhxbaje}; Ian Whalley {Ian Whalley Dblpfgxcfge}
+Autonomic Policy Creation with Singlestep Unity | Ophir Ronen {Ophir Ronen Dblpchxcbcf}; Ron Allen {Ron Allen Dblphdxdhif}
+On the Need for Negotiation in Policy-based Interaction with Autonomic Computing Systems | Paul P. Maglio {Paul P. Maglio Dblpjexccg}; Christopher S. Campbell {Christopher S. Campbell Dblpcixfadh}; Eser Kandogan {Eser Kandogan Dblpfexghfc}
+How to Leverage Access Control Specification for Autonomic Policy Management | Ranga Raju Vatsavai {Ranga Raju Vatsavai Dblpeixgifd}; Sharma Chakravarthy {Sharma Chakravarthy Dblpcxschakravarthy}; Mukesh K. Mohania {Mukesh K. Mohania Dblpifxggha}
+A Framework for Rule-Based Management of Parallel Scientific Applications | Hua Liu {Hua Liu Dblpddxhjeyb}; Manish Parashar {Manish Parashar Dblppxmanishparashar}
+The J3 Process for Building Autonomic Enterprise Java Bean Systems | Jules White {Jules White Dblpijxcihd}; Douglas C. Schmidt {Douglas C. Schmidt Dblpsxdouglascschmidt}; Aniruddha S. Gokhale {Aniruddha S. Gokhale Dblpidxcih}
+Distributed Troubleshooting Agents | Charles Earl {Charles Earl Dblpeixbagij}; Emilio Remolina {Emilio Remolina Dblpgdxfbjg}; Jim Ong {Jim Ong Dblpihxbecg}; John Brown {John Brown Dblpahxbbci}
+AutoPod: Unscheduled System Updates with Zero Data Loss | Shaya Potter {Shaya Potter Dblpbaxffae}; Jason Nieh {Jason Nieh Dblpnxjasonnieh}
+Architecture-Based Autonomous Repair Management: Application to J2EE Clusters | Sara Bouchenak {Sara Bouchenak Dblpjbxcieg}; Fabienne Boyer {Fabienne Boyer Dblpfexfa}; Daniel Hagimont {Daniel Hagimont Dblpegxjac}; Sacha Krakowiak {Sacha Krakowiak Dblpkxsachakrakowiak}; Noel De Palma {Noel De Palma Dblpfixdhjd}; Vivien Quéma {Vivien Quéma Dblpddxcgbh}; Jean-Bernard Stefani {Jean-Bernard Stefani Dblpsxjbstefani}
+Self-Configuring and Optimizing Mobile Ad Hoc Networks | Apostolos Malatras {Apostolos Malatras Dblpjhxbihj}; George Pavlou {George Pavlou Dblppxgeorgepavlou}; Stylianos Gouveris {Stylianos Gouveris Dblpghxcibg}; Sivapathalingham Sivavakeesar {Sivapathalingham Sivavakeesar Dblpggxcbc}; Vassilios Karakoidas {Vassilios Karakoidas Dblpecxegbc}
+Self-Adaptation of Mobile Agent Population in Dynamic Networks: A Biologically Inspired Approach | Tomoko Suzuki {Tomoko Suzuki Dblpdcxbjge}; Taisuke Izumi {Taisuke Izumi Dblpggxeheb}; Fukuhito Ooshita {Fukuhito Ooshita Dblphdxbid}; Toshimitsu Masuzawa {Toshimitsu Masuzawa Dblpiaxdgec}
+Self-Maintaining Overlay Data Structures for Autonomic Distributed Computing | Marco Mamei {Marco Mamei Dblpjaxgfdc}; Franco Zambonelli {Franco Zambonelli Dblpfexdbea}
+The Ecology of the Grid | Fabrice Saffre {Fabrice Saffre Dblpdixgjig}; José Halloy {José Halloy Dblpdbxih}; Jean-Louis Deneubourg {Jean-Louis Deneubourg Dblphhxddca}
+A Resource Negotiation Infrastructure for Self-Managing Applications | David G. A. Mobach {David G. A. Mobach Dblpfixccdc}; Benno J. Overeinder {Benno J. Overeinder Dblpbhxdejg}; Frances M. T. Brazier {Frances M. T. Brazier Dblpbbxejdc}
+Layered Autonomic Systems | Richard Anthony {Richard Anthony Dblpbixcfac}; Alun Butler {Alun Butler Dblpibxcgej}; Mohammad T. Ibrahim {Mohammad T. Ibrahim Dblpifxfceg}
+Self-Adjusting Trust and Selection for Web Services | E. Michael Maximilien {E. Michael Maximilien Dblpicxgeea}; Munindar P. Singh {Munindar P. Singh Dblpsxmunindarpsingh}
+Autonomicity of NASA Missions | Christopher A. Rouff {Christopher A. Rouff Dblprxchristopherarouff}; Michael G. Hinchey {Michael G. Hinchey Dblphxmichaelghinchey}; James L. Rash {James L. Rash Dblpebxgaji}; Walter Truszkowski {Walter Truszkowski Dblptxwalttruszkowski}; Roy Sterritt {Roy Sterritt Dblpdixdajf}
+Cybernetics and General Systems Theory (GST) Principles for Autonomic Computing Design | Emil A. Stoyanov {Emil A. Stoyanov Dblpcexdhhb}; Markus Alexander Wischy {Markus Alexander Wischy Dblpfhxeiff}; Dieter Roller {Dieter Roller Dblprxdieterrolleraaac}
+Towards a Framework and a Design Methodology for Autonomic SoC | Gabriel Mihai Lipsa {Gabriel Mihai Lipsa Dblpdaxbjaa}; Andreas Herkersdorf {Andreas Herkersdorf Dblpgcxfjii}; Wolfgang Rosenstiel {Wolfgang Rosenstiel Dblprxwrosenstiel}; Oliver Bringmann {Oliver Bringmann Dblpagxgied}; Walter Stechele {Walter Stechele Dblpdhxddhe}
+Design Flow on a Chip - An Evolvable HW/SW Platform | Stephan Kubisch {Stephan Kubisch Dblpegxcdch}; Ronald Hecht {Ronald Hecht Dblpbexdjgc}; Dirk Timmermann {Dirk Timmermann Dblpdbxbhi}

@@ -1,0 +1,74 @@
+# ACSOS 2021
+# source: https://dblp.org/ (conf/acsos/2021, conf/acsos/2021c)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the IEEE and ACM proceedings; 2013 and 2014 against the programme of USENIX): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# The book also holds the workshops held with the conference; they are left out here.
+# programme: https://conf.researchr.org/program/acsos-2021/ (read 2026-12-21)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 37 papers of the proceedings placed in their sessions, 11 talks only in the programme, 1 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Tutorials | 
+@talk How to Coordinate Decisions at Large Scale? A Hands-on Tutorial on Collective Learning for Smart Cities and Beyond | Evangelos Pournaras {Evangelos Pournaras Dblpdcxdhff}
+@talk In-Situ Artificial Intelligence for Self-* Devices: The Elastic AI Ecosystem (Tutorial) | Lukas Einhaus {Lukas Einhaus Dblpdaaxechc}; Chao Qian {Chao Qian Dblpchcxcchh}; Christopher Ringhofer {Christopher Ringhofer Dblpdaaxeade}; Gregor Schiele {Gregor Schiele Dblpjhxefje}
+@session Keynote | Christopher Stewart {Christopher Stewart Dblpjjxbhji}
+@keynote Autonomic Stream Processing at Scale | Dilma Da Silva {Dilma Da Silva Dblpadxgegd}
+@session Theory and Practice of Self-* Systems | Ada Diaconescu {Ada Diaconescu Dblphfxbegb}
+Stochastic Switching of Power Levels can Accelerate Self-Organized Synchronization in Wireless Networks with Interference | Jorge F. Schmidt {Jorge F. Schmidt Dblpdfxjfhi}; Udo Schilcher {Udo Schilcher Dblpecxcgjf}; Arke Vogell {Arke Vogell Dblpdbaxgggg}; Christian Bettstetter {Christian Bettstetter Dblpgfxfaid}
+Swarmalators with Stochastic Coupling and Memory | Udo Schilcher {Udo Schilcher Dblpecxcgjf}; Jorge F. Schmidt {Jorge F. Schmidt Dblpdfxjfhi}; Arke Vogell {Arke Vogell Dblpdbaxgggg}; Christian Bettstetter {Christian Bettstetter Dblpgfxfaid}
+Evolving Neuromodulated Controllers in Variable Environments | Chloe M. Barnes {Chloe M. Barnes Dblpcegxdceg}; Anikó Ekárt {Anikó Ekárt Dblpjgxchia}; Kai Olav Ellefsen {Kai Olav Ellefsen Dblpabxbaaig}; Kyrre Glette {Kyrre Glette Dblpacxebgh}; Peter R. Lewis {Peter R. Lewis Dblpcexeeia}; Jim Tørresen {Jim Tørresen Dblpagxcfha}
+@session Applications of Autonomic Computing and Self-Organizing Systems (ACSOS In Practice) | Ilias Gerostathopoulos {Ilias Gerostathopoulos Dblpbdaxejfj}
+@talk Environmental Impact of AI: Implications, Optimization Opportunities, and Challenges for Sustainable AI Systems | Ramya Raghavendra {Ramya Raghavendra Dblpiixfcdd}
+@talk Business automation for the masses | Vinod Muthusamy {Vinod Muthusamy Dblpdbxeeij}
+@talk Challenges of Big Data and Vehicle Data | Christian Prehofer {Christian Prehofer Dblppxcprehofer}
+@session Poster session | 
+A Self-Learning Architecture for Digital Twins with Self-Protection | Chris Anderson {Chris Anderson Dblpifxfhd}; Timothy Gordon Walmsley {Timothy Gordon Walmsley Dblpdahxejbb}; Panos Patros {Panos Patros Dblpcegxdcci}
+Who is the Ringleader? Modelling Influence in Discourse using Doc2Vec | Priyank Vyas {Priyank Vyas Dblpbggxfbgb}; Tony Smith {Tony Smith Dblpffxfiae}; Philip Feldman {Philip Feldman Dblpbeexejgi}; Aaron Dant {Aaron Dant Dblpcbixfbih}; Andreea Calude {Andreea Calude Dblpcefxigbj}; Panos Patros {Panos Patros Dblpcegxdcci}
+Bayesian Optimization-Based Analysis and Planning Approach for Self-Adaptive Cyber-Physical Systems | Ana Petrovska {Ana Petrovska Dblpbidxiegb}; Julian Weick {Julian Weick Dblpdahxefhd}
+Towards Autoscaling with Guarantees on Kubernetes Clusters | Stephen Burroughs {Stephen Burroughs Dblpdahxejcb}; Helge Dickel {Helge Dickel Dblpceaxbagc}; Martin van Zijl {Martin van Zijl Dblpdahxeiie}; Vladimir Podolskiy {Vladimir Podolskiy Dblpcafxiaib}; Michael Gerndt {Michael Gerndt Dblpgxmichaelgerndt}; Robi Malik {Robi Malik Dblpabxh}; Panos Patros {Panos Patros Dblpcegxdcci}
+A Real-Word Realization of the AntNet Routing Algorithm with ActivityBots | Jonas Wilfert {Jonas Wilfert Dblpdahxeiff}; Niklas Paprotta {Niklas Paprotta Dblpdahxeief}; Oliver Kosak {Oliver Kosak Dblpbhaxdfdg}; Simon Stieber {Simon Stieber Dblpchgxciib}; Alexander Schiendorfer {Alexander Schiendorfer Dblpbdixagei}; Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}
+@session Keynote | Tarek El-Ghazawi {Tarek A. El-Ghazawi Dblpextarekaelghazawi}; Miaoqing Huang {Miaoqing Huang Dblpefxfijh}
+@keynote Advancing Science at Speed and Scale: Innovation, Translation & Advanced Cyberinfrastructure | Manish Parashar {Manish Parashar Dblppxmanishparashar}
+@session Resource Management in Data Centers and Cloud Computing I | Vana Kalogeraki {Vana Kalogeraki Dblpkxvanakalogeraki}; Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}
+FaaSRank: Learning to Schedule Functions in Serverless Platforms | Hanfei Yu {Hanfei Yu Dblpchixjibb}; Athirai A. Irissappane {Athirai A. Irissappane Dblpbbixjffb}; Hao Wang {Hao Wang Dblpwxhaowangycc}; Wes J. Lloyd {Wes J. Lloyd Dblpaixbaehc}
+Many Models at the Edge: Scaling Deep Inference via Model-Level Caching | Samuel S. Ogden {Samuel S. Ogden Dblpccdxaiec}; Guin Gilman {Guin Gilman Dblpcjaxibdi}; Robert J. Walls {Robert J. Walls Dblpbhxjefi}; Tian Guo {Tian Guo Dblpffxdfcdyb}
+Empirical Characterization of User Reports about Cloud Failures | Sacheendra Talluri {Sacheendra Talluri Dblpcbaxdebh}; Leon Overweel {Leon Overweel Dblpcbaxdegb}; Laurens Versluis {Laurens Versluis Dblpbeexhdba}; Animesh Trivedi {Animesh Trivedi Dblpigxbbaea}; Alexandru Iosup {Alexandru Iosup Dblpifxceij}
+@session Cross-disciplinary research | Alessandro V. Papadopoulos {Alessandro V. Papadopoulos Dblpjcxjfjg}
+Timing configurations affect the macro-properties of multi-scale feedback systems | Patricia Mellodge {Patricia Mellodge Dblpbdbxgbcd}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Louisa Jane Di Felice {Louisa Jane Di Felice Dblpcegxdcca}
+Causal Inference Techniques for Microservice Performance Diagnosis: Evaluation and Guiding Recommendations | Li Wu {Li Wu Dblpeixbgdh}; Johan Tordsson {Johan Tordsson Dblpadxcfec}; Erik Elmroth {Erik Elmroth Dblpdgxcgja}; Odej Kao {Odej Kao Dblpcexcgfg}
+A Meta Reinforcement Learning-based Approach for Self-Adaptive System | Mingyue Zhang {Mingyue Zhang Dblpbchxcbefyc}; Jialong Li {Jialong Li Dblpcafxjheiyb}; Haiyan Zhao {Haiyan Zhao Dblpcdxcgeeyb}; Kenji Tei {Kenji Tei Dblpgixdedf}; Shinichi Honiden {Shinichi Honiden Dblpbbxcfcc}; Zhi Jin {Zhi Jin Dblpccxdfbayb}
+@session Software and Systems Engineering for Autonomic and Self-Organizing Systems | Aniruddha S. Gokhale {Aniruddha S. Gokhale Dblpidxcih}
+LOS: Local-Optimistic Scheduling of Periodic Model Training For Anomaly Detection on Sensor Data Streams in Meshed Edge Networks | Soeren Becker {Soeren Becker Dblpbjaxccejyb}; Florian Schmidt {Florian Schmidt Dblpgbxegedyg}; Lauritz Thamsen {Lauritz Thamsen Dblpfjxbbddh}; Ana Juan Ferrer {Ana Juan Ferrer Dblpijxbaahd}; Odej Kao {Odej Kao Dblpcexcgfg}
+On Adapting SNMP as Communication Protocol in Distributed Control Loops for Self-adaptive Systems | Ilja Shmelkin {Ilja Shmelkin Dblpcgaxgcja}; Thomas Springer {Thomas Springer Dblpebxffie}
+Towards Highly Automated Machine-Learning-Empowered Monitoring of Motor Test Stands | Diego Botache {Diego Botache Dblpcfcxiihf}; Florian Bethke {Florian Bethke Dblpcegxdgca}; Martin Hardieck {Martin Hardieck Dblpbdgxdiif}; Maarten Bieshaar {Maarten Bieshaar Dblpcbexdcef}; Ludwig Brabetz {Ludwig Brabetz Dblpjcxbaigj}; Mohamed Ayeb {Mohamed Ayeb Dblpdfxhcfe}; Peter Zipf {Peter Zipf Dblpzxpeterzipf}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}
+Engineering Adaptive Authentication | Alzubair Hassan {Alzubair Hassan Dblpcafxddij}; Bashar Nuseibeh {Bashar Nuseibeh Dblpcgxbdbj}; Liliana Pasquale {Liliana Pasquale Dblphfxcdgf}
+@session Self-organization and Autonomic Computing for Cyber-Physical Systems | Vinod Muthusamy {Vinod Muthusamy Dblpdbxeeij}
+A Self-Adaptive Load Balancing Approach for Software-Defined Networks in IoT | Ziran Min {Ziran Min Dblpdbaxgiec}; Hongyang Sun {Hongyang Sun Dblpaaxcbbi}; Shunxing Bao {Shunxing Bao Dblpbiexibfb}; Aniruddha S. Gokhale {Aniruddha S. Gokhale Dblpidxcih}; Swapna S. Gokhale {Swapna S. Gokhale Dblpgxswapnasgokhale}
+To do or not to do: finding causal relations in smart homes | Kanvaly Fadiga {Kanvaly Fadiga Dblpcjdxgfhe}; Étienne Houzé {Étienne Houzé Dblpchhxadag}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Jean-Louis Dessalles {Jean-Louis Dessalles Dblpbgxdide}
+Self-organized Allocation of Dependent Tasks in Industrial Applications | Ketong Zheng {Ketong Zheng Dblpdbaxhabj}; Eva Julia Schmitt {Eva Julia Schmitt Dblpcedxadig}; Arturo González {Arturo González Dblpbjxcdcfyc}; Gerhard P. Fettweis {Gerhard P. Fettweis Dblpfxgfettweis}
+A Framework for Self-Explaining Systems in the Context of Intensive Care | Börge Kordts {Börge Kordts Dblpbgexfbjh}; Jan Patrick Kopetz {Jan Patrick Kopetz Dblpcebxfhei}; Andreas Schrader {Andreas Schrader Dblphexgdjh}
+@session Keynote | Jean Botev {Jean Botev Dblpfdxdcjf}
+@keynote Aggregation on an Artificial Patchy Environment | Jean-Louis Deneubourg {Jean-Louis Deneubourg Dblphhxddca}
+@session Resource Management in Data Centers and Cloud Computing II | Partha P. Pal {Partha P. Pal Dblppxparthapratimpal}
+AHA: Adaptive Hadoop in Ad-hoc Cloud Environments | Ryan Liu {Ryan Liu Dblpcgixghca}; Shizhe Lin {Shizhe Lin Dblpdbaxggae}; Ladan Tahvildari {Ladan Tahvildari Dblpcdxfdbd}
+Architecture-based Evaluation of Scaling Policies for Cloud Applications | Floriment Klinaku {Floriment Klinaku Dblpcbhxhcdf}; Mir Alireza Hakamian {Mir Alireza Hakamian Dblpbhdxdffe}; Steffen Becker {Steffen Becker Dblphixdeaf}
+Towards Situation-Aware Meta-Optimization of Adaptation Planning Strategies | Veronika Lesch {Veronika Lesch Dblpcbhxhcbc}; Tanja Noack {Tanja Noack Dblpdbaxgjeg}; Johannes Hefter {Johannes Hefter Dblpdbaxhhbb}; Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}; Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}
+@session Languages, formal methods, and assurances for Autonomic and Self-Organizing Systems | Roberto Casadei {Roberto Casadei Dblpbidxfbfj}
+Runtime Equilibrium Verification for Resilient Cyber-Physical Systems | Matteo Camilli {Matteo Camilli Dblpgcxbbbeb}; Raffaela Mirandola {Raffaela Mirandola Dblpiaxbjb}; Patrizia Scandurra {Patrizia Scandurra Dblpdixfcgd}
+A Programming Language for Sound Self-Adaptive Systems | Barry Porter {Barry Porter Dblpfjxebga}; Roberto Rodrigues Filho {Roberto Rodrigues Filho Dblpbghxiaad}
+Towards Mapping Control Theory and Software Engineering Properties using Specification Patterns | Ricardo Caldas {Ricardo Caldas Dblpcbixfcad}; Razan Ghzouli {Razan Ghzouli Dblpchgxficf}; Alessandro V. Papadopoulos {Alessandro V. Papadopoulos Dblpjcxjfjg}; Patrizio Pelliccione {Patrizio Pelliccione Dblppxpatriziopelliccione}; Danny Weyns {Danny Weyns Dblpwxdannyweyns}; Thorsten Berger {Thorsten Berger Dblpccxgehc}
+@session Process Automation and Self-Driving Cars (ACSOS In Practice) | K. R. Jayaram {K. R. Jayaram Dblpcbxcjid}
+@talk Key Research Challenges for development of ADAS and AD | Jonas Ekmark {Jonas Ekmark Dblpcjxdaaa}
+@session Doctoral Symposium | Sven Tomforde {Sven Tomforde Dblpfixdiab}; Mohamed Bakhouya {Mohamed Bakhouya Dblpdcxbace}
+Research directions for Aggregate Computing with Machine Learning | Gianluca Aguzzi {Gianluca Aguzzi Dblpcjexedbe}
+A generic and decentralized approach to XAI for autonomic systems: application to the smart home | Étienne Houzé {Étienne Houzé Dblpchhxadag}
+Vehicular Network Dynamic Grouping Scheme | Duaa Zuhair Al-Hamid {Duaa Zuhair Al-Hamid Dblpcdaxcafj}; Adnan Al-Anbuky {Adnan Al-Anbuky Dblpibxcche}
+Enhancing the Smart, Digitized Food Supply Chain through Self-Learning and Self-Adaptive Systems | Elia Henrichs {Elia Henrichs Dblpdahxegch}
+Lightweight and Reconfigurable Security Architecture for Internet of Things devices | Armin Babaei {Armin Babaei Dblpcbaxieec}
+Towards an Autonomous, Power-Efficient Base Station for Sensor Data Collection | Pierre-Louis Sixdenier {Pierre-Louis Sixdenier Dblpdahxejad}
+@session Professional Development Talks | 
+@talk IoT and Big Data technologies for context-driven applications | Mohamed Bakhouya {Mohamed Bakhouya Dblpdcxbace}
+@talk What ethics do you need to follow in your profession and your career? | Phyllis R. Nelson {Phyllis R. Nelson Dblpidxdgad}
+@talk How to write a good paper? | Timothy Wood {Timothy Wood Dblpwxtimothywood}
+@talk How to land an academic job? | Miaoqing Huang {Miaoqing Huang Dblpefxfijh}
+@talk What do you need to prepare to secure a position in industry? | K. R. Jayaram {K. R. Jayaram Dblpcbxcjid}
+@session Posters |
+Towards Integration of Multi-Agent Planning with Self-Organising Collective Processes | Giorgio Audrito {Giorgio Audrito Dblpbdfxgdag}; Roberto Casadei {Roberto Casadei Dblpbidxfbfj}; Gianluca Torta {Gianluca Torta Dblpebxdiaa}

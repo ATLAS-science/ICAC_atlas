@@ -1,0 +1,56 @@
+# ICAC 2014
+# source: https://dblp.org/ (conf/icac/2014)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the IEEE and ACM proceedings; 2013 and 2014 against the programme of USENIX): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# programme: https://www.usenix.org/conference/icac14/technical-sessions (read 2026-12-21)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 29 papers of the proceedings placed in their sessions, 7 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Tutorials | 
+@talk Autonomic Computing and Its Applications | Daniel A. Menascé {Daniel A. Menascé Dblpmxdamenasce}
+@talk Autonomic Cloud Workload Optimization: Placement in OpenStack | Iqbal I. Mohomed; Asser N. Tantawi {Asser N. Tantawi Dblpfhxcbbg}
+@session Keynote | Xiaoyun Zhu {Xiaoyun Zhu Dblpaaxgdhd}
+@keynote Machine Learning Solves Only Half of the Puzzle | Yuanyuan Zhou
+@session Model-Driven Management and Self-Adaptation | Dilma Da Silva {Dilma Da Silva Dblpadxgegd}
+Storage Workload Isolation via Tier Warming: How Models Can Help | Ji Xue {Ji Xue Dblpbehxgbce}; Feng Yan {Feng Yan Dblpgcxdjgayb}; Alma Riska {Alma Riska Dblpiixeafj}; Evgenia Smirni {Evgenia Smirni Dblpsxevgeniasmirni}
+Model-driven Elasticity and DoS Attack Mitigation in Cloud Environments | Cornel Barna {Cornel Barna Dblpjdxfbgb}; Mark Shtern {Mark Shtern Dblpiixeaei}; Mike Smit {Mike Smit Dblphgxdhgh}; Hamoun Ghanbari {Hamoun Ghanbari Dblpffxhih}; Marin Litoiu {Marin Litoiu Dblpffxiih}
+Integrating Adaptation Mechanisms Using Control Theory Centric Architecture Models: A Case Study | Filip Krikava {Filip Krikava Dblpafxbafii}; Philippe Collet {Philippe Collet Dblpiexbjgh}; Romain Rouvoy {Romain Rouvoy Dblpfcxcada}
+@session Cloud Resource Management | Christopher Stewart {Christopher Stewart Dblpjjxbhji}
+ShuttleDB: Database-Aware Elasticity in the Cloud | Sean Kenneth Barker {Sean Kenneth Barker Dblpbfxjcfg}; Yun Chi {Yun Chi Dblpifxfefh}; Hakan Hacigümüs {Hakan Hacigümüs Dblpfjxcegf}; Prashant J. Shenoy {Prashant J. Shenoy Dblpsxprashantjshenoy}; Emmanuel Cecchet {Emmanuel Cecchet Dblpfixbha}
+Matrix: Achieving Predictable Virtual Machine Performance in the Clouds | Ron Chi-Lung Chiang {Ron Chi-Lung Chiang Dblphgxjaic}; Jinho Hwang {Jinho Hwang Dblpgixecf}; H. Howie Huang {H. Howie Huang Dblpdjxfga}; Timothy Wood {Timothy Wood Dblpwxtimothywood}
+Adaptive, Model-driven Autoscaling for Cloud Applications | Anshul Gandhi {Anshul Gandhi Dblpgcxcead}; Parijat Dube {Parijat Dube Dblphhxchh}; Alexei A. Karve {Alexei A. Karve Dblphbxhgia}; Andrzej Kochut {Andrzej Kochut Dblpfexgiie}; Li Zhang {Li Zhang Dblpijxfjjcyc}
+Exploring Graph Analytics for Cloud Troubleshooting | Chengwei Wang {Chengwei Wang Dblphixbhga}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}; Brian Laub {Brian Laub Dblpbfaxfjaj}; Mukil Kesavan {Mukil Kesavan Dblpedxfded}; Ada Gavrilovska {Ada Gavrilovska Dblphgxdccj}
+@session Network and System Management | Cristian Lumezanu {Cristian Lumezanu Dblpcdxdjja}
+Inferring Origin Flow Patterns in Wi-Fi with Deep Learning | Youngjune Gwon {Youngjune Gwon Dblpfbxchid}; H. T. Kung {H. T. Kung Dblpkxhtkung}
+Guarded Modules: Adaptively Extending the VMM's Privilege Into the Guest | Kyle C. Hale {Kyle C. Hale Dblpbdixjeed}; Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}
+Active Control of Memory for Java Virtual Machines and Applications | Norman Bobroff {Norman Bobroff Dblpedxdgih}; Peter Westerink {Peter Westerink Dblpcdxbhjf}; Liana Fong {Liana Fong Dblpidxedic}
+Is Your Web Server Suffering from Undue Stress due to Duplicate Requests? | Fahad A. Arshad {Fahad A. Arshad Dblpccxcfbc}; Amiya Kumar Maji {Amiya Kumar Maji Dblpifxihic}; Sidharth Mudgal {Sidharth Mudgal Dblpbfaxfjad}; Saurabh Bagchi {Saurabh Bagchi Dblpfhxjf}
+@session Keynote | Giuliano Casale {Giuliano Casale Dblpbgxcdgf}
+@keynote The Enterprise and Big Data Systems: Yesterday, Today, and Tomorrow | Lucy Cherkasova {Lucy Cherkasova Dblpiixebda}
+@session MBDS (Management of Big Data Systems) Panel | Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+@panel Management of Big Data Systems | Lucy Cherkasova {Lucy Cherkasova Dblpiixebda}; Hubertus Franke {Hubertus Franke Dblpbhxdefd}; Alex Moundalexis; Christopher Stewart {Christopher Stewart Dblpjjxbhji}
+@session MBDS (Management of Big Data Systems) Track | Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+A Model-Based Namespace Metadata Benchmark for HDFS | Cristina L. Abad {Cristina L. Abad Dblpiixcic}; Yi Lu {Yi Lu Dblpyxyilub}; Roy H. Campbell {Roy H. Campbell Dblpcxroyhcampbell}; Nathan Roberts {Nathan Roberts Dblpbcaxcfgj}
+Towards Combining Online & Offline Management for Big Data Applications | Brian Laub {Brian Laub Dblpbfaxfjaj}; Chengwei Wang {Chengwei Wang Dblphixbhga}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}; Chad Huneycutt {Chad Huneycutt Dblpdcxfhea}
+An Enterprise Dynamic Thresholding System | Mazda A. Marvasti {Mazda A. Marvasti Dblpbcxfbjf}; Arnak V. Poghosyan {Arnak V. Poghosyan Dblpbddxdhgf}; Ashot N. Harutyunyan {Ashot N. Harutyunyan Dblphixcihb}; Naira Grigoryan {Naira Grigoryan Dblpcfxjccf}
+User-Centric Heterogeneity-Aware MapReduce Job Provisioning in the Public Cloud | Eric Pettijohn {Eric Pettijohn Dblpbfaxfjjb}; Yanfei Guo {Yanfei Guo Dblpbbhxijfh}; Palden Lama {Palden Lama Dblpgexidif}; Xiaobo Zhou {Xiaobo Zhou Dblpbdxgdjfyc}
+@session SCPS (Self-Organizing Cyber-Physical Systems) Track | Sokwoo Rhee {Sokwoo Rhee Dblpebxghi}
+@invited SmartAmerica Challenge and Cyber-Physical Systems | Geoff Mulligan {Geoff Mulligan Dblpijxehdh}
+Exploiting Temporal Diversity of Water Efficiency to Make Data Center Less "Thirsty" | Mohammad A. Islam {Mohammad A. Islam Dblpeixdjae}; Kishwar Ahmed {Kishwar Ahmed Dblpbedxahfe}; Shaolei Ren {Shaolei Ren Dblpgaxefei}; Gang Quan {Gang Quan Dblpfdxfghi}
+Real-time Edge Analytics for Cyber Physical Systems using Compression Rates | Sokratis Kartakis {Sokratis Kartakis Dblpifxcgaa}; Julie A. McCann {Julie A. McCann Dblpmxjulieamccann}
+Self-Optimizing Citizen-Centric Mobile Urban Sensing Systems | Usman Adeel {Usman Adeel Dblpbcjxjcib}; Shusen Yang {Shusen Yang Dblpgbxdadc}; Julie A. McCann {Julie A. McCann Dblpmxjulieamccann}
+Gait Recognition using Encodings with Flexible Similarity Metrics | Michael B. Crouse {Michael B. Crouse Dblpiixbadhd}; Kevin Chen {Kevin Chen Dblpdjxbdad}; H. T. Kung {H. T. Kung Dblpkxhtkung}
+@session Keynote | Xiaohui Gu {Xiaohui Gu Dblpffxgiei}
+@keynote Conquering Big Data with Spark and BDAS | Ion Stoica {Ion Stoica Dblpsxionstoica}
+@session Scheduling, Pricing, and Incentive | Evangelia Kalyvianaki {Evangelia Kalyvianaki Dblpfcxcghf}
+On-demand, Spot, or Both: Dynamic Resource Allocation for Executing Batch Jobs in the Cloud | Ishai Menache {Ishai Menache Dblpgfxfcia}; Ohad Shamir {Ohad Shamir Dblpbcxfijh}; Navendu Jain {Navendu Jain Dblpjexefch}
+Real-Time Scheduling of Skewed MapReduce Jobs in Heterogeneous Environments | Nikos Zacheilas {Nikos Zacheilas Dblpbgaxbabj}; Vana Kalogeraki {Vana Kalogeraki Dblpkxvanakalogeraki}
+Colocation Demand Response: Why Do I Turn Off My Servers? | Shaolei Ren {Shaolei Ren Dblpgaxefei}; Mohammad A. Islam {Mohammad A. Islam Dblpeixdjae}
+@session Resource and Workload Management | Howie Huang {H. Howie Huang Dblpdjxfga}
+Self-Tuning Intel Transactional Synchronization Extensions | Nuno Diegues {Nuno Diegues Dblpbbhxdgdi}; Paolo Romano {Paolo Romano Dblprxpaoloromanoa}
+CloudPowerCap: Integrating Power Budget and Resource Management across a Virtualized Server Cluster | Yong Fu {Yong Fu Dblpagxgjhf}; Anne M. Holler {Anne M. Holler Dblpfaxfacj}; Chenyang Lu {Chenyang Lu Dblpiixgid}
+A Comprehensive Resource Management Solution for Web-based Systems | Filippo Seracini {Filippo Seracini Dblpbbixehfd}; Massimiliano Menarini {Massimiliano Menarini Dblpehxgdii}; Ingolf Krueger {Ingolf Krueger Dblpkxingolfkruger}; Luciano Baresi {Luciano Baresi Dblpbxlucianobaresi}; Sam Guinea {Sam Guinea Dblpahxchhc}; Giovanni Quattrocchi {Giovanni Quattrocchi Dblpbfaxgacj}
+PCP: A Generalized Approach to Optimizing Performance Under Power Constraints through Resource Management | Henry Hoffmann {Henry Hoffmann Dblphxhenryhoffmann}; Martina Maggio {Martina Maggio Dblpacxifhf}
+@session Energy in Data Centers | Paolo Costa {Paolo Costa Dblpehxgbbj}
+Coordinating Liquid and Free Air Cooling with Workload Allocation for Data Center Power Minimization | Li Li {Li Li Dblpfdxcbijyge}; Wenli Zheng {Wenli Zheng Dblpbehxbaad}; Xiaodong Wang {Xiaodong Wang Dblpahxbacbyh}; Xiaorui Wang {Xiaorui Wang Dblpbixfgdh}
+Managing Green Datacenters Powered by Hybrid Renewable Energy Systems | Chao Li {Chao Li Dblpggxbjayj}; Rui Wang {Rui Wang Dblpwxruiwangbe}; Tao Li {Tao Li Dblphfxegabyg}; Depei Qian {Depei Qian Dblpaixeaac}; Jingling Yuan {Jingling Yuan Dblpejxcgid}
+WattValet: Heterogenous Energy Storage Management in Data Centers for Improved Power Capping | Shen Li {Shen Li Dblpccxbidfyc}; Shaohan Hu {Shaohan Hu Dblpddxibhd}; Shiguang Wang {Shiguang Wang Dblpbddxdifa}; Siyu Gu {Siyu Gu Dblpafxjjaa}; Chenji Pan {Chenji Pan Dblpbbjxbbhg}; Tarek F. Abdelzaher {Tarek F. Abdelzaher Dblpaxtarekfabdelzaher}

@@ -1,0 +1,368 @@
+{
+ "year": 2011,
+ "source": "https://web.archive.org/web/20120130050154/http://www3.cis.fiu.edu/conferences/icac2011/program.shtm",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Tarek F. Abdelzaher {Tarek F. Abdelzaher Dblpaxtarekfabdelzaher}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Autonomic computing: the first decade",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multicore Systems",
+   "chairs": [
+    "Dario Pompili {Dario Pompili Dblpehxdcbc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Applying autonomic principles for workload management in multi-core systems on chip",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Smart data structures: an online machine learning approach to multicore data structures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Power Management",
+   "chairs": [
+    "Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "How much power oversubscription is safe and allowed in data centers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Memory power management via dynamic voltage/frequency scaling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "iPOEM: a GPS tool for integrated management in virtualized data centers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed Systems",
+   "chairs": [
+    "Maria Kihl {Maria Kihl Dblpgcxbabc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A self-organizing P2P system with multi-dimensional structure",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SILENCE: distributed adaptive sampling for sensor-based autonomic systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Budget-constrained bulk data transfer via internet and shipping networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Testing and Diagnostics",
+   "chairs": [
+    "Ludmila Cherkasova {Ludmila Cherkasova Dblpiixebda}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards data center self-diagnosis using a mobile robot",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomic load-testing framework",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Malware Detection and Clean-up",
+   "chairs": [
+    "Srikumar Venugopal {Srikumar Venugopal Dblpaaxedje}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Inoculation against malware infection using kernel-level software sensors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Safe side effects commitment for OS-level virtualization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance Modeling and Profiling",
+   "chairs": [
+    "Xiaoyun Zhu {Xiaoyun Zhu Dblpaaxgdhd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A bayesian approach to online performance modeling for database appliances using gaussian models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automated control for elastic n-tier workloads based on empirical modeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A flexible architecture integrating monitoring and analytics for managing large-scale data centers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Untangling mixed information to calibrate resource utilization in virtual machines",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster and Demo Session",
+   "chairs": [
+    "Michael Beigl {Michael Beigl Dblpjhxebhi}"
+   ],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Replication mechanisms for a distributed time series storage and retrieval service",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Server overload detection and prediction using pattern classification",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "A robot as mobile sensor and agent in data center energy management",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Composite service optimization through decentralized coordination",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "SmartTecO: context-based ambient sensing and monitoring for optimizing energy consumption",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Self-organizing spatial publish subscribe",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Evolving network protocols",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Self-aware QoS management in virtualized infrastructures",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Uniform and model-driven engineering of feedback control systems",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "QUAASY: QUality Assurance of Adaptive SYstems",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "A self-management framework for efficient resource discovery in pervasive environments",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Leveraging self-description to visualise autonomic networks",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Realizing self-x properties by an automated planner",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Simulated annealing-based diffusive load balancing on many-core SoC",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Extending WS-Policy4MASC language and MiniZnMASC middleware with BMM business motivation",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Adaptive virtual resource management with fuzzy model predictive control",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Towards quantitative analysis of data intensive computing: a case study of Hadoop",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Self-Configuration in Hard Realtime Systems",
+     "authors": [
+      "Moritz Neukirchner {Moritz Neukirchner Dblpfaxibii}",
+      "Steffen Stein {Steffen Stein Dblpjfxgdeh}",
+      "Harald Schrom {Harald Schrom Dblpdbxibja}",
+      "Rolf Ernst {Rolf Ernst Dblpexrolfernst}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Augmented Service in the Factory of the Future",
+     "authors": [
+      "Matthias Berning {Matthias Berning Dblpgdxhdfg}",
+      "Till Riedel {Till Riedel Dblphfxfii}",
+      "Yong Ding {Yong Ding Dblpefxefajyb}",
+      "Takashi Miyaki {Takashi Miyaki Dblpaaxgdah}",
+      "Michael Beigl {Michael Beigl Dblpjhxebhi}",
+      "Nicolaie L. Fantana"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Organic computing - quo vadis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short Paper Session",
+   "chairs": [
+    "Lei Liu"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Self-adaptive software system monitoring for performance anomaly localization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Decision making in autonomic computing systems: comparison of approaches and techniques",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using reinforcement learning for controlling an elastic web application hosting platform",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bootstrapped migration for Linux OS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomous multi-processor-SoC optimization with distributed learning classifier systems XCS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A control theory based approach for self-healing of un-handled runtime exceptions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Clustering performance anomalies in web applications based on root causes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Resource Management",
+   "chairs": [
+    "Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A multi-objective approach to virtual machine management in datacenters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ARIA: automatic resource inference and allocation for mapreduce environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Maestro: quality-of-service in large disk arrays",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enhancing virtualized application performance through dynamic adaptive paging mode selection",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaaxedje": "00/4394",
+  "Dblpaaxgdah": "00/6307",
+  "Dblpaaxgdhd": "00/6373",
+  "Dblpaxtarekfabdelzaher": "a/TarekFAbdelzaher",
+  "Dblpbaxdcah": "10/3207",
+  "Dblpdbxibja": "31/8190",
+  "Dblpefxefajyb": "45/4509-1",
+  "Dblpehxdcbc": "47/3212",
+  "Dblpexrolfernst": "e/RolfErnst",
+  "Dblpfaxibii": "50/8188",
+  "Dblpgcxbabc": "62/1012",
+  "Dblpgdxhdfg": "63/7356",
+  "Dblphfxfii": "75/588",
+  "Dblpiixebda": "88/4130",
+  "Dblpjfxgdeh": "95/6347",
+  "Dblpjhxebhi": "97/4178",
+  "Dblpsxhartmutschmeck": "s/HartmutSchmeck",
+  "Dblpsxkarstenschwan": "s/KarstenSchwan"
+ }
+}

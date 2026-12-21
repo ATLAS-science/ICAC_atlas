@@ -1,0 +1,71 @@
+# ACSOS 2022
+# source: https://dblp.org/ (conf/acsos/2022, conf/acsos/2022c)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the IEEE and ACM proceedings; 2013 and 2014 against the programme of USENIX): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# The book also holds the workshops held with the conference; they are left out here.
+# programme: https://2022.acsos.org/program/program-acsos-2022/ (read 2026-12-21)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 34 papers of the proceedings placed in their sessions, 14 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Tutorials | 
+@talk Reinforcement Learning for Sustainability: Adapting in large-scale heterogeneous dynamic environments | Ivana Dusparic {Ivana Dusparic Dblphhxhcd}
+@talk Designing Self-Adaptive Software Systems with Control Theory: An Overview | Alessandro V. Papadopoulos {Alessandro V. Papadopoulos Dblpjcxjfjg}
+@talk Digital Twins for Autonomous Intelligent Systems: From Development to Deployment | Lukas Esterle {Lukas Esterle Dblpbjxbadch}; Henrik Ejersbo {Henrik Ejersbo Dblpcjgxdida}; Mirgita Frasheri {Mirgita Frasheri Dblpbjjxjefd}; Cláudio Gomes {Cláudio Gomes Dblpjgxhbdg}; Hugo Daniel Macedo {Hugo Daniel Macedo Dblpegxbjei}; Peter Gorm Larsen {Peter Gorm Larsen Dblpeaxggha}
+@session Keynote | Sven Tomforde {Sven Tomforde Dblpfixdiab}
+@keynote Self-Organisation Rooted in Deep Social Knowledge: Towards Contributive Justice and Civic Dignity in the Digital Society | Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}
+@session Explainability and Trustworthiness | Peter R. Lewis {Peter R. Lewis Dblpcexeeia}
+Explaining Online Reinforcement Learning Decisions of Self-Adaptive Systems | Felix Feit {Felix Feit Dblpdacxeddg}; Andreas Metzger {Andreas Metzger Dblpdcxcffi}; Klaus Pohl {Klaus Pohl Dblppxklauspohl}
+A generic and modular reference architecture for self-explainable smart homes | Étienne Houzé {Étienne Houzé Dblpchhxadag}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Jean-Louis Dessalles {Jean-Louis Dessalles Dblpbgxdide}; David Menga {David Menga Dblphjxggaf}
+A Modular and Composable Approach to Develop Trusted Artificial Intelligence | Michael Austin Langford {Michael Austin Langford Dblpcedxefdc}; Betty H. C. Cheng {Betty H. C. Cheng Dblpjdxceea}
+@panel Panel Discussion: Explainability and Trustworthiness | Ivana Dusparic {Ivana Dusparic Dblphhxhcd}; Andreas Metzger {Andreas Metzger Dblpdcxcffi}
+@session Microservices and Cyber-Physical Systems | Valeria Cardellini {Valeria Cardellini Dblpcxvaleriacardellini}
+BLOC: Balancing Load with Overload Control In the Microservices Architecture | Ratnadeep Bhattacharya {Ratnadeep Bhattacharya Dblpcfhxgacf}; Timothy Wood {Timothy Wood Dblpwxtimothywood}
+Reducing the Tail Latency of Microservices Applications via Optimal Configuration Tuning | Gagan Somashekar {Gagan Somashekar Dblpcffxafbc}; Amoghavarsha Suresh {Amoghavarsha Suresh Dblpbebxeeaa}; Saurabh Tyagi {Saurabh Tyagi Dblpddcxhgab}; Vikas Dhyani {Vikas Dhyani Dblpddcxhdgg}; Krishna Chaitanya Donkada {Krishna Chaitanya Donkada Dblpddcxhfgb}; Anurag Pradhan {Anurag Pradhan Dblpddcxhgfg}; Anshul Gandhi {Anshul Gandhi Dblpgcxcead}
+Towards High-Quality Battery Life for Autonomous Mobile Robot Fleets | Akshar Shravan Chavan {Akshar Shravan Chavan Dblpddcxidgc}; Marco Brocanelli {Marco Brocanelli Dblpbebxfgif}
+Detecting and Mitigating Jamming Attacks in IoT Networks Using Self-Adaptation | Maxim Reynvoet {Maxim Reynvoet Dblpddcxidaj}; Omid Gheibi {Omid Gheibi Dblpcdjxihee}; Federico Quin {Federico Quin Dblpcedxefda}; Danny Weyns {Danny Weyns Dblpwxdannyweyns}
+@panel Panel Discussion: Microservices and Cyber-Physical Systems | Sebastian Götz {Sebastian Götz Dblpifxibje}; Timothy Wood {Timothy Wood Dblpwxtimothywood}; Christopher Stewart {Christopher Stewart Dblpjjxbhji}
+@session ACSOS In Practice | 
+@talk Automating Invoice Processing at scale at Plate IQ | Krishna Janakiraman {Krishna Janakiraman Dblpebxgdeh}
+@talk Foundation Models at the Edge | Mudhakar Srivatsa {Mudhakar Srivatsa Dblpbgxghee}
+@talk Autonomy in Industrial Systems: Are we there yet? | Thanikesavan Sivanthi {Thanikesavan Sivanthi Dblpbhxbada}
+@talk Key Research Challenges for Improving Deep Vision Applications at Edge | Rui Han {Rui Han Dblpihxhfbd}
+@session Keynote | Peter R. Lewis {Peter R. Lewis Dblpcexeeia}
+@keynote Failure - a hallmark of biological adaptive systems, and a design guide for artificial adaptive systems | Lana Sinapayen {Lana Sinapayen Dblpbhdxgdfi}
+@session Hybrid and Reinforcement Learning | Lukas Esterle {Lukas Esterle Dblpbjxbadch}
+SHIL: Self-Supervised Hybrid Learning for Security Attack Detection in Containerized Applications | Yuhang Lin {Yuhang Lin Dblpbccxfijfyb}; Olufogorehan Tunde-Onadele {Olufogorehan Tunde-Onadele Dblpcegxhdgc}; Xiaohui Gu {Xiaohui Gu Dblpffxgiei}; Jingzhu He {Jingzhu He Dblpcbjxgdge}; Hugo Latapie {Hugo Latapie Dblpbicxbjdf}
+Adaptive Control of Data Center Cooling using Deep Reinforcement Learning | Albin Heimerson {Albin Heimerson Dblpcjfxgdbi}; Johannes Sjölund {Johannes Sjölund Dblpcddxcbed}; Rickard Brännvall {Rickard Brännvall Dblpcfhxfggc}; Jonas Gustafsson {Jonas Gustafsson Dblpbcdxfdec}; Johan Eker {Johan Eker Dblpfixcfac}
+Towards Antifragility in Contested Environments: Using Adversarial Search to Learn, Predict, and Counter Open-Ended Threats | Saad Sajid Hashmi {Saad Sajid Hashmi Dblpbgbxjdie}; Hoa Khanh Dam {Hoa Khanh Dam Dblphfxebje}; Peter Smet {Peter Smet Dblpgcxbafe}; Mohan Baruwal Chhetri {Mohan Baruwal Chhetri Dblpeixgebb}
+@panel Panel Discussion: Hybrid and Reinforcement Learning | David W. King {David W. King Dblpcbcxfgbd}; Marco Brocanelli {Marco Brocanelli Dblpbebxfgif}; Stefano Iannucci {Stefano Iannucci Dblpbgxidcg}
+@session Frameworks and Languages for Adaptive Machine Learning | Genaína Nunes Rodrigues {Genaína Nunes Rodrigues Dblpdexge}
+Rango: An Intuitive Rule Language for Learning Classifier Systems in Cyber-Physical Systems | Melanie Feist {Melanie Feist Dblpdbjxjfeh}; Martin Breitbach {Martin Breitbach Dblpbjcxhfdd}; Heiko Trötsch {Heiko Trötsch Dblpcjdxjhcb}; Christian Becker {Christian Becker Dblpbxchristianbecker}; Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}
+Towards a Framework for Adapting Machine Learning Components | Maria Casimiro {Maria Casimiro Dblpcebxfafj}; Paolo Romano {Paolo Romano Dblprxpaoloromanoa}; David Garlan {David Garlan Dblpabxccab}; Luís Rodrigues {Luís E. T. Rodrigues Dblprxlrodrigues}
+FedACA: An Adaptive Communication-Efficient Asynchronous Framework for Federated Learning | Shuang Zhou {Shuang Zhou Dblpdbjxdbde}; Yuankai Huo {Yuankai Huo Dblpgjxbaaeh}; Shunxing Bao {Shunxing Bao Dblpbiexibfb}; Bennett A. Landman {Bennett A. Landman Dblphexbcag}; Aniruddha Gokhale {Aniruddha S. Gokhale Dblpidxcih}
+@panel Panel Discussion: Frameworks and Languages for Adaptive Machine Learning | David W. King {David W. King Dblpcbcxfgbd}; Anwesha Das {Anwesha Das Dblpbbixjgagyb}; Gilbert L. Peterson {Gilbert L. Peterson Dblpfjxhcc}
+@session Artifacts in ACSOS | 
+ML-DEECo: a Machine-Learning-Enabled Framework for Self-organizing Components | Michal Töpfer {Michal Töpfer Dblpchgxhcjj}; Milad Abdullah {Milad Abdullah Dblpddbxffgj}; Martin Krulis {Martin Krulis Dblpejxiega}; Tomás Bures {Tomás Bures Dblpdixbfac}; Petr Hnetynka {Petr Hnetynka Dblpddxgdjh}
+@session Posters and Demos | 
+Towards Adaptive, Real-Time Monitoring of Food Quality Using Smart Sensors | Elia Henrichs {Elia Henrichs Dblpdahxegch}; Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}
+Specifying Reactive Robotic Applications With Reference Attribute Motion Grammars | Johannes Mey {Johannes Mey Dblpbhcxihdf}; René Schöne {René Schöne Dblpafxbhaa}; Ariel Podlubne {Ariel Podlubne Dblpbiaxcgaj}; Uwe Aßmann {Uwe Aßmann Dblpecxjji}
+Towards Resilient Execution of Adaptation in Decentralized Self-Adaptive Software Systems | Daniel Matusek {Daniel Matusek Dblpchexbiac}
+@session Evaluation and Reviews of Adaptive Systems | Antonio Bucchiarone {Antonio Bucchiarone Dblphixgbg}
+On Evaluating Self-Adaptive and Self-Healing Systems using Chaos Engineering | Moeen Ali Naqvi {Moeen Ali Naqvi Dblpcidxedba}; Sehrish Malik {Sehrish Malik Dblpbhbxghhi}; Merve Astekin {Merve Astekin Dblpbcbxbjci}; Leon Moonen {Leon Moonen Dblpmxleonmoonen}
+A Systematic Review of Fault Tolerance Techniques for Adaptive and Context-Aware Systems | Kathiani Elisa de Souza {Kathiani Elisa de Souza Dblpbjbxejdc}; Fabiano Cutigi Ferrari {Fabiano Cutigi Ferrari Dblpeixfaah}
+Towards an Evaluation Framework for Autonomous Systems | Andrea Bombarda {Andrea Bombarda Dblpcfaxbhfd}; Silvia Bonfanti {Silvia Bonfanti Dblpbgfxehaf}; Martina De Sanctis {Martina De Sanctis Dblpbcbxbjfe}; Angelo Gargantini {Angelo Gargantini Dblpcfxeegd}; Patrizio Pelliccione {Patrizio Pelliccione Dblppxpatriziopelliccione}; Elvinia Riccobene {Elvinia Riccobene Dblpgaxcjad}; Patrizia Scandurra {Patrizia Scandurra Dblpdixfcgd}
+@panel Panel Discussion: Evaluation and Reviews of Adaptive Systems | Danilo Pianini {Danilo Pianini Dblpdfxjaie}; Andreas Metzger {Andreas Metzger Dblpdcxcffi}; Genaína Nunes Rodrigues {Genaína Nunes Rodrigues Dblpdexge}
+@session Collective Intelligence | Phyllis R. Nelson {Phyllis R. Nelson Dblpidxdgad}
+Addressing Collective Computations Efficiency: Towards a Platform-level Reinforcement Learning Approach | Gianluca Aguzzi {Gianluca Aguzzi Dblpcjexedbe}; Roberto Casadei {Roberto Casadei Dblpbidxfbfj}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}
+Self-stabilising Priority-Based Multi-Leader Election and Network Partitioning | Danilo Pianini {Danilo Pianini Dblpdfxjaie}; Roberto Casadei {Roberto Casadei Dblpbidxfbfj}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}
+The Impact of Multi-scale Control Topology on Asset Distribution in Dynamic Environments | Payam Zahadat {Payam Zahadat Dblphaxiffg}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}
+On the Dynamic Evolution of Distributed Computational Aggregates | Giorgio Audrito {Giorgio Audrito Dblpbdfxgdag}; Roberto Casadei {Roberto Casadei Dblpbidxfbfj}; Gianluca Torta {Gianluca Torta Dblpebxdiaa}
+@panel Panel Discussion: Collective Intelligence | Evangelos Pournaras {Evangelos Pournaras Dblpdcxdhff}; Christopher Stewart {Christopher Stewart Dblpjjxbhji}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Miaoqing Huang {Miaoqing Huang Dblpefxfijh}
+@session Panel | 
+@panel Hot Topics and Current Trends in ACSOS Research | Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf} [moderator]; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Lukas Esterle {Lukas Esterle Dblpbjxbadch}; Christopher Landauer {Christopher Landauer Dblpdcxbef}; David W. King {David W. King Dblpcbcxfgbd}; Danilo Pianini {Danilo Pianini Dblpdfxjaie}
+@session Doctoral Symposium | 
+@talk How to Write an Engaging Paper | Timothy Wood {Timothy Wood Dblpwxtimothywood}
+Self-Integration and Self-Organisation of Autonomous Surface Vessels in Traffic Busy Waterways | Ghassan Al-Falouji {Ghassan Al-Falouji Dblpcgexgdef}
+Heterogeneous Multi-Source Deep Adaptive Knowledge-Aware Learning for E-Mobility | Mohammad Wazed Ali {Mohammad Wazed Ali Dblpddcxhheb}
+Balancing Three Important Goals for Runtimes - Isolation, High Performance, and Resource Efficiency | Xiaosu Lyu {Xiaosu Lyu Dblpdaexjjei}
+Load Balancing for Microservice Service Meshes | Ratnadeep Bhattacharya {Ratnadeep Bhattacharya Dblpcfhxgacf}
+@session Theory and Control | Ganapathy Mani {Ganapathy Mani Dblpbdbxhjif}
+Automatic Differentiation over Fluid Models for Holistic Load Balancing | Albin Heimerson {Albin Heimerson Dblpcjfxgdbi}; Johan Ruuskanen {Johan Ruuskanen Dblpcdhxhhfa}; Johan Eker {Johan Eker Dblpfixcfac}
+Of Diamonds, Rings, and Bracelets: Local Values of the Response Parameter can Increase the Synchronization Probability in Pulse-Coupled Oscillators | Arke Vogell {Arke Vogell Dblpdbaxgggg}; Udo Schilcher {Udo Schilcher Dblpecxcgjf}; Jorge F. Schmidt {Jorge F. Schmidt Dblpdfxjfhi}; Christian Bettstetter {Christian Bettstetter Dblpgfxfaid}
+Performance Variability and Causality in Complex Systems | Anwesha Das {Anwesha Das Dblpbbixjgagyb}; Daniel Ratner {Daniel Ratner Dblpbjxgeec}; Alex Aiken {Alex Aiken Dblpaxaaiken}

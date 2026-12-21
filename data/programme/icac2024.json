@@ -1,0 +1,417 @@
+{
+ "year": 2024,
+ "source": "https://2024.acsos.org/program/program-acsos-2024/",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Runtime Verification of Autonomous Systems utilizing Digital Twins as a Service",
+     "authors": [
+      "Morten Haahr Kristensen {Morten Haahr Kristensen Dblpdecxjabi}",
+      "Alberto Bonizzi {Alberto Bonizzi Dblpdjcxgfgc}",
+      "Claudio Gomes {Cláudio Gomes Dblpjgxhbdg}",
+      "Simon Thrane Hansen {Simon Thrane Hansen Dblpcidxgieb}",
+      "Carlos Isasa {Carlos Isasa Dblpeccxegff}",
+      "Hannes Iven {Hannes Iven Dblpdjcxgfdg}",
+      "Eduard Kamburjan {Eduard Kamburjan Dblpbhhxhdid}",
+      "Peter Gorm Larsen {Peter Gorm Larsen Dblpeaxggha}",
+      "Martin Leucker {Martin Leucker Dblplxmartinleucker}",
+      "Prasad Talasila {Prasad Talasila Dblpcbcxfdgg}",
+      "Valdemar Tang {Valdemar Trøjgård Tang Dblpdjcxgffa}",
+      "Stefano Tonetta {Stefano Tonetta Dblptxstefanotonetta}",
+      "Lars B. Vosteen {Lars Bernd Vosteen Dblpdgbxagbe}",
+      "Thomas Wright {Thomas Wright Dblpfjxfecg}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Complex systems, self-organisation, and simulation",
+     "authors": [
+      "Simon Dobson {Simon Dobson Dblpdxsimonadobson}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Under Control: A Control Theory Introduction for Computer Scientists",
+     "authors": [
+      "Quentin Guilloteau {Quentin Guilloteau Dblpdagxhefh}",
+      "Sophie Cerf {Sophie Cerf Dblpbjcxcjhf}",
+      "Raphaël Bleuse {Raphaël Bleuse Dblpbecxchca}",
+      "Bogdan Robu {Bogdan Robu Dblphexibde}",
+      "Eric Rutten {Éric Rutten Dblpjhxbcdg}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Reliable Distributed Systems: Building future intelligent and autonomous systems",
+     "authors": [
+      "Arne Hamann {Arne Hamann Dblpiexcijj}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Robotics and Self-Adaptation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "EnCoMP: Enhanced Covert Maneuver Planning with Adaptive Target-Aware Visibility Estimation using Offline Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "REBA: Robotic Emotional-Based Awareness",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ReBeT: Architecture-based Self-adaptation of Robotic Systems through Behavior Trees",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Traffic Forecasting and Event-Driven Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Evaluating the Benefits of Model Retraining for Self-Aware Vehicle Traffic Forecasting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterization of Parallelism Techniques for Decision Tree Ensembles",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Load Balancing and Generalized Split State Reconciliation in Event Driven Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "ACSOS In Practice",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Navigating AI Adoption Challenges for Self-Adaptive Systems",
+     "authors": [
+      "Arjun Chandra {Arjun Chandra Dblpeexdcdg}",
+      "Thanikesavan Sivanthi {Thanikesavan Sivanthi Dblpbhxbada}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Doctoral Symposium",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Adaptive Multi-Agent Programming with Promises",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Adaptive Autonomous Aerial System for Dynamic Field Animal Ecology Studies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Supporting Autonomic Computing via BDI Tooling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Intelligent Pulverised Collective-Adaptive Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Many-Objective Centralized Adaptation Planning: Towards Hybrid Self-Adaptive and Self-Organizing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multiplatform Self-Organizing Systems Through a Kotlin-MP Implementation of Aggregate Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Interference-Resilient Multi-Tenant Microservices via Spatio-Temporal Models of Self-Configuration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Self-Adaptive Cooperative Learning in Collective Systems",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "Reproducible Experiments or Didn't Happen",
+     "authors": [
+      "Danilo Pianini {Danilo Pianini Dblpdfxjaie}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Sync and swarm: From metronomes to drones",
+     "authors": [
+      "Christian Bettstetter {Christian Bettstetter Dblpgfxfaid}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Adaptive Coordination in Multi-Agent Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Sustainability-aware Online Task and Charge Allocation for Autonomous Ground Robot Fleets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Decentralized Multi-Drone Coordination for Wildlife Video Acquisition",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Assembly and Synchronization: Crafting Music with Multi-Agent Embodied Oscillators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Multi-Agent System for Dynamic Preference Learning: Application to Mobility",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Emergence and Self-Organization",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Information-Theoretic Analysis of Leadership in Self-Organised Collective Action",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Aggregate Vascular Morphogenesis Controller for Engineered Self-Organising Spatial Structures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Proximity-based Self-Federated Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Diversity & Inclusion Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Diversity & Inclusion Panel",
+     "authors": [
+      "Chloe M. Barnes {Chloe M. Barnes Dblpcegxdceg}",
+      "Rebekka Wohlrab {Rebekka Wohlrab Dblpbfbxgaif}",
+      "Ada Diaconescu {Ada Diaconescu Dblphfxbegb}",
+      "Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Posters and Demos",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Formal Methods for Attack Detection in Autonomous Driving Systems: The FORESEEN Project",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Towards a Self-Adaptive, Real-Time Monitoring System for Food Quality Assessment",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Automatic Adaptation Rule Optimization via Large Language Models",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "ExpEngine: A Tool for Data Analytics Workflow Optimization Through User-Driven Experimentation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Verifying Autonomous Systems",
+     "authors": [
+      "Louise A. Dennis {Louise A. Dennis Dblpfixbhfa}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Distributed Systems and Cloud Computing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Flexible Self-organisation for the Cloud-Edge Continuum: a Macro-programming Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Storage Selection for Mitigating Tail Latency in Serverless Pipelines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FairCIM: Fair Interference Mitigation by DNN Switching for Latency-Sensitive Inference Jobs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Causal Analysis and Predictive Control",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CIRCE: a Scalable Methodology for Causal Explanations in Cyber-Physical Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Model Predictive Control of Internet Servers using Quantum Annealing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ClearCausal: Cross Layer Causal Analysis for Automatic Microservice Performance Debugging",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "ACSOS Expert Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Building Trust in Self* Systems",
+     "authors": [
+      "Amanda Muller {Amanda Muller Dblpdcjxfhcc}",
+      "Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}",
+      "Peter R. Lewis {Peter R. Lewis Dblpcexeeia}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Adaptation and Reliability in Middleware and Cloud",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Exploiting Controllers to Adapt Message-Oriented Middleware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Adaptive Systems Challenges in Delivering Object-Based Media",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Employing Software Diversity in Cloud Microservices to Engineer Reliable and Performant Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Artifacts",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SALSA: Swarm Algorithm Simulator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Overcooked Plus: A Comprehensive Cooking Scenario TestBed for Enhancing the Evaluation of Autonomous Planning Algorithms",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbecxchca": "142/2720",
+  "Dblpbfbxgaif": "151/6085",
+  "Dblpbhhxhdid": "177/7383",
+  "Dblpbhxbada": "17/1030",
+  "Dblpbjcxcjhf": "192/2975",
+  "Dblpcbcxfdgg": "212/5366",
+  "Dblpcegxdceg": "246/3246",
+  "Dblpcexeeia": "24/4480",
+  "Dblpcidxgieb": "283/6841",
+  "Dblpdagxhefh": "306/7457",
+  "Dblpdcjxfhcc": "329/5722",
+  "Dblpdecxjabi": "342/9018",
+  "Dblpdfxjaie": "35/9084",
+  "Dblpdgbxagbe": "361/0614",
+  "Dblpdjcxgfdg": "392/6536",
+  "Dblpdjcxgffa": "392/6550",
+  "Dblpdjcxgfgc": "392/6562",
+  "Dblpdxsimonadobson": "d/SimonADobson",
+  "Dblpeaxggha": "40/6670",
+  "Dblpeccxegff": "422/4655",
+  "Dblpeexdcdg": "44/3236",
+  "Dblpfixbhfa": "58/1750",
+  "Dblpfjxfecg": "59/5426",
+  "Dblpgfxfaid": "65/5083",
+  "Dblphexibde": "74/8134",
+  "Dblphfxbegb": "75/1461",
+  "Dblpiexcijj": "84/2899",
+  "Dblpjgxhbdg": "96/7136",
+  "Dblpjhxbcdg": "97/1236",
+  "Dblplxmartinleucker": "l/MartinLeucker",
+  "Dblppxjeremyvpitt": "p/JeremyVPitt",
+  "Dblptxstefanotonetta": "t/StefanoTonetta"
+ }
+}

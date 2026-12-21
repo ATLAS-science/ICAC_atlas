@@ -1,0 +1,354 @@
+{
+ "year": 2023,
+ "source": "https://2023.acsos.org/program/program-acsos-2023/",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Viewing Autonomic Computing through the Lens of Embodied Artificial Intelligence",
+     "authors": [
+      "Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cloud Computing and Scalability",
+   "chairs": [
+    "Christian Becker {Christian Becker Dblpbxchristianbecker}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "μOpt: An Efficient Optimal Autoscaler for Microservice Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Energy Efficient Scheduling for Serverless Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Prediction-driven resource provisioning for serverless container runtimes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Diversity & Inclusion Session",
+   "chairs": [
+    "Sedef Akinli Koçak {Sedef Akinli Koçak Dblpbdexecji}",
+    "Mohammadreza Rasolroveicy {Mohammadreza Rasolroveicy Dblpcgdxhebj}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Visa Hurdles and Travel Bans: Is There Anything We Can Do?",
+     "authors": [
+      "Payam Zahadat {Payam Zahadat Dblphaxiffg}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "AI Education for Under Representative Groups",
+     "authors": [
+      "Shingai Manjengwa"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Learning and Multi-Agent Systems",
+   "chairs": [
+    "Ada Diaconescu {Ada Diaconescu Dblphfxbegb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Field-informed Reinforcement Learning of Collective Tasks with Graph Neural Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online ML Self-adaptation in Face of Traps",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CoverNav: Cover Following Navigation Planning in Unstructured Outdoor Environment with Deep Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evolving Processing Pipelines for Industrial Imaging with Cartesian Genetic Programming",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "ACSOS Expert Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Leveraging Generative AI to Build Adaptive Systems",
+     "authors": [
+      "Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf} [moderator]",
+      "Hausi A. Müller {Hausi A. Müller Dblpmxhausiamuller} [moderator]",
+      "Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}",
+      "Ian Watts {Ian Watts Dblpbjbxgccc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Smart Cities in the Fourth Industrial Revolution Era",
+     "authors": [
+      "Mihaela Ulieru {Mihaela Ulieru Dblpigxgid}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Doctoral Symposium",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Road Toward Reflective Normative Agents",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploring the Potential of Self-Organizing Applications in Energy Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Investigation of Fundamental Algorithms for Cooperative Exploration of Mobile Agents in Search and Rescue Scenarios",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Leveraging Large Language Models for Auto-remediation in Microservices Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Swarm Control Approach Combining Leader and Predator Agents",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards an Uncertainty-aware Decision Engine for Proactive Self-Protecting Software",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Performance Management of Large-Scale Microservices Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning and Self-Organisation",
+   "chairs": [
+    "Chloe M. Barnes {Chloe M. Barnes Dblpcegxdceg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Learning Stigmergic Communication for Self-organising Coordination",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Θ-Learning: An Algorithm for the Self-Organisation of Collective Self-Governance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Radii of Emergent Patterns in Swarmalator Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "ACSOS In Practice",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "In Practice Panel",
+     "authors": [
+      "David W. King {David W. King Dblpcbcxfgbd} [moderator]",
+      "André Antunes de Sá",
+      "Brian Kempa {Brian Kempa Dblpchdxahjc}",
+      "Sven Brueckner {Sven Brueckner Dblpbxsvenbrueckner}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Self-Organisation and Emergence",
+   "chairs": [
+    "Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards the decentralized coordination of multiple self-adaptive systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Organisation Programming: A Functional Reactive Macro Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SMOTEC: An Edge Computing Testbed for Adaptive Smart Mobility Experimentation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Posters",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Reviving Software Diversity in Microservices to Optimize the Performance of Software Systems",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Demonstration of a Real-world Self-adaptive Robot Path-finding using Discrete Controller Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Local Estimation vs Global Information: the Benefits of Slower Timescales",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Programming (and Learning) Self-Adaptive & Self-Organizing Behaviour with ScaFi: for Swarms, Edge-Cloud Ecosystems, and More",
+     "authors": [
+      "Roberto Casadei {Roberto Casadei Dblpbidxfbfj}",
+      "Gianluca Aguzzi {Gianluca Aguzzi Dblpcjexedbe}",
+      "Danilo Pianini {Danilo Pianini Dblpdfxjaie}",
+      "Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Approaches in using Generative AI for Automation solutions",
+     "authors": [
+      "Allen Chan {Allen Chan Dblpiaxedjb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Engineering Trustworthy AI Systems",
+     "authors": [
+      "Foutse Khomh {Foutse Khomh Dblpdcxbeh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Systems, Resilience, and Security",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Orchestrating the Execution of Serverless Functions in Hybrid Clouds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SaVE: Self-aware Vehicular Edge Computing with Efficient Resource Allocation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Worst-Case Impact Assessment of Multi-Alarm Stealth Attacks Against Control Systems with CUSUM-Based Anomaly Detection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Prolego: Time-Series Analysis for Predicting Failures in Complex Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Future and Emerging Applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Continuous learning and cooperative prediction for traffic dynamics by Adaptive Multi-Agent Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Framework for Autonomic Computing for In Situ Imageomics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Arms Race in Theory-of-Mind: Deception Drives the Emergence of Higher-level Theory-of-Mind in Agent Societies",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbaxdcah": "10/3207",
+  "Dblpbdexecji": "134/4298",
+  "Dblpbidxfbfj": "183/5159",
+  "Dblpbjbxgccc": "191/6222",
+  "Dblpbxchristianbecker": "b/ChristianBecker",
+  "Dblpbxsvenbrueckner": "b/SvenBrueckner",
+  "Dblpcbcxfgbd": "212/5613",
+  "Dblpcegxdceg": "246/3246",
+  "Dblpcgdxhebj": "263/7419",
+  "Dblpchdxahjc": "273/0792",
+  "Dblpcjexedbe": "294/4314",
+  "Dblpdcxbeh": "32/147",
+  "Dblpdfxjaie": "35/9084",
+  "Dblphaxiffg": "70/8556",
+  "Dblphfxbegb": "75/1461",
+  "Dblpiaxedjb": "80/4391",
+  "Dblpifxgajf": "85/6095",
+  "Dblpigxgid": "86/683",
+  "Dblpmxhausiamuller": "m/HausiAMuller",
+  "Dblppxjeremyvpitt": "p/JeremyVPitt",
+  "Dblpvxmirkoviroli": "v/MirkoViroli"
+ }
+}

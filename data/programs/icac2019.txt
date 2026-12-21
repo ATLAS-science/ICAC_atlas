@@ -1,0 +1,46 @@
+# ICAC 2019
+# source: https://dblp.org/ (conf/icac/2019)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the IEEE and ACM proceedings; 2013 and 2014 against the programme of USENIX): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# programme: https://icac2019.cs.umu.se/program/ (read 2026-12-21)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 22 papers of the proceedings placed in their sessions, 5 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   The six tutorials are not in: their speakers were not found.
+@session Keynote | Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}
+@keynote Capacity Efficiency in the Cloud | Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}
+@session Keynote | Simon Dobson {Simon Dobson Dblpdxsimonadobson}
+@keynote The Future of Technology Will Not Be Technological | Indranil Gupta {Indranil Gupta Dblpacxgbdf}
+@session Keynote | José A. B. Fortes {José A. B. Fortes Dblpjxjoseabfortes}
+@keynote Software Engineering for ML/AI | Patrizio Pelliccione {Patrizio Pelliccione Dblppxpatriziopelliccione}
+@session Industry talk | Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}
+@invited End-to-end orchestration automation in distributed cloud | Robert Szabo
+@session Industry Panel | 
+@panel Towards the era of Autonomous Systems | Alessandro V. Papadopoulos {Alessandro V. Papadopoulos Dblpjcxjfjg} [moderator]; Azimeh Sefidcon {Azimeh Sefidcon Dblpbbfxeged}; Johan Tordsson {Johan Tordsson Dblpadxcfec}; Robert Birke {Robert Birke Dblpajxceji}; K. R. Jayaram {K. R. Jayaram Dblpcbxcjid}; Christian Grante {Christian Grante Dblpfcxdjdb}
+@session Cyber-physical systems | Connor Imes {Connor Imes Dblpbfexebhe}
+GreenRoute: A Generalizable Fuel-Saving Vehicular Navigation Service | Yiran Zhao {Yiran Zhao Dblpbeixbjbiyb}; Shuochao Yao {Shuochao Yao Dblpbeixbjca}; Dongxin Liu {Dongxin Liu Dblpbdcxjdaf}; Huajie Shao {Huajie Shao Dblpbhjxebhd}; Shengzhong Liu {Shengzhong Liu Dblpbggxfece}
+Autonomic Computing Challenges in Fully Autonomous Precision Agriculture | Jayson Boubin {Jayson Boubin Dblpbicxecjd}; John Chumley {John Chumley Dblpcejxcfde}; Christopher Stewart {Christopher Stewart Dblpjjxbhji}; Sami Khanal {Sami Khanal Dblpcacxiajb}
+Self-Improving Autonomic Systems for Antifragile Cyber Defence: Challenges and Opportunities | Mohan Baruwal Chhetri {Mohan Baruwal Chhetri Dblpeixgebb}; Anton V. Uzunov {Anton V. Uzunov Dblpbbgxgfhj}; Bao Quoc Vo {Bao Quoc Vo Dblpcgxgg}; Surya Nepal {Surya Nepal Dblpccxdjdj}; Ryszard Kowalczyk {Ryszard Kowalczyk Dblpbexcjfh}
+Workflow Variability for Autonomic IoT Systems | Damian Arellanes {Damian Arellanes Dblpbhdxiajh}; Kung-Kiu Lau {Kung-Kiu Lau Dblplxkungkiulau}
+@session Resource management and cloud 1 | Asser N. Tantawi {Asser N. Tantawi Dblpfhxcbbg}
+CoPPer: Soft Real-Time Application Performance Using Hardware Power Capping | Connor Imes {Connor Imes Dblpbfexebhe}; Huazhe Zhang {Huazhe Zhang Dblpbddxdgdc}; Kevin Zhao {Kevin Zhao Dblpfaxjejd}; Henry Hoffmann {Henry Hoffmann Dblphxhenryhoffmann}
+Chisel: Reshaping Queries to Trim Latency in Key-Value Stores | Robert Birke {Robert Birke Dblpajxceji}; Juan F. Pérez {Juan F. Pérez Dblpgbxhfdf}; Sonia Ben Mokhtar {Sonia Ben Mokhtar Dblpbxsoniabenmokhtar}; Navaneeth Rameshan {Navaneeth Rameshan Dblpdixiehd}; Lydia Y. Chen {Lydia Y. Chen Dblpjdxcijg}
+Quality-Elasticity: Improved Resource Utilization, Throughput, and Response Times Via Adjusting Output Quality to Current Operating Conditions | Lars Larsson {Lars Larsson Dblpacxidhgyb}; William Tärneberg {William Tärneberg Dblpbfixjjah}; Cristian Klein {Cristian Klein Dblpcexhbbf}; Erik Elmroth {Erik Elmroth Dblpdgxcgja}
+Online Power Consumption Estimation for Functions in Cloud Applications | Norbert Schmitt {Norbert Schmitt Dblpcexddhd}; Lukas Iffländer {Lukas Iffländer Dblpbejxjcah}; André Bauer {André Bauer Dblpbhxdbhi}; Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}
+@session Internet of Things | Betty H. C. Cheng {Betty H. C. Cheng Dblpjdxceea}
+EMU-IoT - A Virtual Internet of Things Lab | Brian Ramprasad {Brian Ramprasad Dblpcbixjgjg}; Marios Fokaefs {Marios Fokaefs Dblpabxgjg}; Joydeep Mukherjee {Joydeep Mukherjee Dblpabxjgii}; Marin Litoiu {Marin Litoiu Dblpffxiih}
+The Elastic Node: An Experimentation Platform for Hardware Accelerator Research in the Internet of Things | Gregor Schiele {Gregor Schiele Dblpjhxefje}; Alwyn Burger {Alwyn Burger Dblpbiaxbhbd}; Christopher Cichiwskyj {Christopher Cichiwskyj Dblpbiaxbhbg}
+Model Checking a Self-Adaptive Camera Network with Physical Disturbances | Gautham Nayak Seetanadi {Gautham Nayak Seetanadi Dblpcbdxidcj}; Karl-Erik Årzén {Karl-Erik Årzén Dblpgbxgafg}; Martina Maggio {Martina Maggio Dblpacxifhf}
+@session Deep learning | Geir Horn {Geir Horn Dblpdhxcjec}
+Adaptively Accelerating Map-Reduce/Spark with GPUs: A Case Study | K. R. Jayaram {K. R. Jayaram Dblpcbxcjid}; Anshul Gandhi {Anshul Gandhi Dblpgcxcead}; Hongyi Xin {Hongyi Xin Dblpcgxbbada}; Shu Tao {Shu Tao Dblpgexeaff}
+Enhancing Learning-Enabled Software Systems to Address Environmental Uncertainty | Michael Austin Langford {Michael Austin Langford Dblpcedxefdc}; Betty H. C. Cheng {Betty H. C. Cheng Dblpjdxceea}
+Speeding up Deep Learning with Transient Servers | Shijian Li {Shijian Li Dblpbbxcjai}; Robert J. Walls {Robert J. Walls Dblpbhxjefi}; Lijie Xu {Lijie Xu Dblpgfxfffd}; Tian Guo {Tian Guo Dblpffxdfcdyb}
+Forecasting a Storm: Divining Optimal Configurations using Genetic Algorithms and Supervised Learning | Michael Trotter {Michael Trotter Dblpbijxgiee}; Timothy Wood {Timothy Wood Dblpwxtimothywood}; Jinho Hwang {Jinho Hwang Dblpgixecf}
+@session Analytical methods | Nikolas Herbst {Nikolas Herbst Dblpbdaxeaie}
+Affine Scalarization of Two-Dimensional Utility Using the Pareto Front | Geir Horn {Geir Horn Dblpdhxcjec}; Marta Rózanska {Marta Rózanska Dblpcejxcfdg}
+Characterizing Disk Health Degradation and Proactively Protecting Against Disk Failures for Reliable Storage Systems | Song Huang {Song Huang Dblpcjxbfj}; Shuwen Liang {Shuwen Liang Dblpbfaxicjb}; Song Fu {Song Fu Dblpfhxcddf}; Weisong Shi {Weisong Shi Dblpsxweisongshi}; Devesh Tiwari {Devesh Tiwari Dblphgxjaid}; Hsing-bung Chen {Hsing-bung Chen Dblpchxbdci}
+Autonomic Forecasting Method Selection: Examination and Ways Ahead | Marwin Züfle {Marwin Züfle Dblpcegxjfej}; André Bauer {André Bauer Dblpbhxdbhi}; Veronika Lesch {Veronika Lesch Dblpcbhxhcbc}; Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}; Nikolas Herbst {Nikolas Herbst Dblpbdaxeaie}; Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}; Valentin Curtef {Valentin Curtef Dblpcejxcfdj}
+@session Resource management and cloud 2 | Christopher Stewart {Christopher Stewart Dblpjjxbhji}
+Capacity-Driven Scaling Schedules Derivation for Coordinated Elasticity of Containers and Virtual Machines | Yesika M. Ramírez {Yesika M. Ramírez Dblpbhexghjf}; Vladimir Podolskiy {Vladimir Podolskiy Dblpcafxiaib}; Michael Gerndt {Michael Gerndt Dblpgxmichaelgerndt}
+Autonomic Cloud Placement of Mixed Workload: An Adaptive Bin Packing Algorithm | Asser N. Tantawi {Asser N. Tantawi Dblpfhxcbbg}; Malgorzata Steinder {Malgorzata Steinder Dblpcixjia}
+Express-Lane Scheduling and Multithreading to Minimize the Tail Latency of Microservices | Amirhossein Mirhosseini {Amirhossein Mirhosseini Dblpbgbxaije}; Brendan L. West {Brendan L. West Dblpcebxedad}; Geoffrey W. Blake {Geoffrey W. Blake Dblphcxhieg}; Thomas F. Wenisch {Thomas F. Wenisch Dblpabxbcic}
+Characterizing Service Level Objectives for Cloud Services: Realities and Myths | Jianru Ding {Jianru Ding Dblpcejxcfdi}; Ruiqi Cao {Ruiqi Cao Dblpcejxcfdh}; Indrajeet Saravanan {Indrajeet Saravanan Dblpcchxagie}; Nathaniel Morris {Nathaniel Morris Dblpbgexgceg}; Christopher Stewart {Christopher Stewart Dblpjjxbhji}

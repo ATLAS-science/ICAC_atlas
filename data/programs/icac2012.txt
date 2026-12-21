@@ -1,0 +1,44 @@
+# ICAC 2012
+# source: https://dblp.org/ (conf/icac/2012)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the IEEE and ACM proceedings; 2013 and 2014 against the programme of USENIX): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# programme: https://web.archive.org/web/20121108165026/http://icac2012.cs.fiu.edu/program.shtm (read 2026-12-21)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 27 papers of the proceedings placed in their sessions, 0 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynote | Dongyan Xu {Dongyan Xu Dblpfjxffdj}
+@keynote Symbiosis in scale out networking and data management | Amin Vahdat {Amin Vahdat Dblpvxaminvahdat}
+@session Virtualization | Xiaoyun Zhu {Xiaoyun Zhu Dblpaaxgdhd}
+Net-cohort: detecting and managing VM ensembles in virtualized data centers | Liting Hu {Liting Hu Dblpbaxgegc}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}; Ajay Gulati {Ajay Gulati Dblpihxbgab}; Junjie Zhang {Junjie Zhang Dblpjjxgcedye}; Chengwei Wang {Chengwei Wang Dblphixbhga}
+Application-aware cross-layer virtual machine resource management | Lixi Wang {Lixi Wang Dblpajxbaadc}; Jing Xu {Jing Xu Dblpahxbjfbybc}; Ming Zhao {Ming Zhao Dblpzxmingzhaoc}
+Shifting GEARS to enable guest-context virtual services | Kyle C. Hale {Kyle C. Hale Dblpbdixjeed}; Lei Xia {Lei Xia Dblpdgxbjhyb}; Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}
+@session Performance and Resource Management | Michael A. Kozuch
+When average is not average: large response time fluctuations in n-tier systems | Qingyang Wang {Qingyang Wang Dblphfxbaaiyb}; Yasuhiko Kanemasa {Yasuhiko Kanemasa Dblpbaxbaij}; Motoyuki Kawaba {Motoyuki Kawaba Dblpbcxgieh}; Calton Pu {Calton Pu Dblppxcaltonpu}
+Provisioning multi-tier cloud applications using statistical bounds on sojourn time | Upendra Sharma {Upendra Sharma Dblpfixdjef}; Prashant J. Shenoy {Prashant J. Shenoy Dblpsxprashantjshenoy}; Donald F. Towsley {Donald F. Towsley Dblptxdonaldftowsley}
+Automated profiling and resource management of pig programs for meeting service level objectives | Zhuoyao Zhang {Zhuoyao Zhang Dblpbaxhaj}; Ludmila Cherkasova {Ludmila Cherkasova Dblpiixebda}; Abhishek Verma {Abhishek Verma Dblpfexdfbc}; Boon Thau Loo {Boon Thau Loo Dblphfxdbai}
+AROMA: automated resource allocation and configuration of mapreduce environment in the cloud | Palden Lama {Palden Lama Dblpgexidif}; Xiaobo Zhou {Xiaobo Zhou Dblpbdxgdjfyc}
+@session Short Papers I | Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}
+Locomotion@location: when the rubber hits the road | Gerold Hoelzl {Gerold Hoelzl Dblpghxjghf}; Marc Kurz {Marc Kurz Dblpghxifhe}; Peter Halbmayer {Peter Halbmayer Dblpecxgdac}; Juergen Erhart {Juergen Erhart Dblpbecxbhjh}; Michael Matscheko {Michael Matscheko Dblpdixfbb}; Alois Ferscha {Alois Ferscha Dblpfxaloisferscha}; Susanne Eisel {Susanne Eisel Dblpbecxbhji}; Johann Kaltenleithner {Johann Kaltenleithner Dblpbecxbhjj}
+An autonomic resource provisioning framework for mobile computing grids | Hariharasudhan Viswanathan {Hariharasudhan Viswanathan Dblpfdxbbadi}; Eun Kyung Lee {Eun Kyung Lee Dblpdbxjhcg}; Ivan Rodero {Ivan Rodero Dblpifxbdci}; Dario Pompili {Dario Pompili Dblpehxdcbc}
+A self-tuning self-optimizing approach for automated network anomaly detection systems | Dennis Ippoliti {Dennis Ippoliti Dblpbdxdegf}; Xiaobo Zhou {Xiaobo Zhou Dblpbdxgdjfyc}
+Event correlation for operations management of largescale IT systems | Chetan Gupta {Chetan Gupta Dblphfxefjgyb}
+PowerTracer: tracing requests in multi-tier services to diagnose energy inefficiency | Gang Lu {Gang Lu Dblpegxgja}; Jianfeng Zhan {Jianfeng Zhan Dblpbcxceif}; Haining Wang {Haining Wang Dblpibxeadgyb}; Lin Yuan {Lin Yuan Dblpidxgahb}; Chuliang Weng {Chuliang Weng Dblpibxgiaj}
+@session Keynote | Vanish Talwar {Vanish Talwar Dblpfjxdfba}
+@keynote Automated machine learning for autonomic computing | Subutai Ahmad {Subutai Ahmad Dblpaaxghgh}
+@session Control-Based Approaches | Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}
+Budget-based control for interactive services with adaptive execution | Yuxiong He {Yuxiong He Dblpfaxbhe}; Zihao Ye {Zihao Ye Dblpbcgxafah}; Qiang Fu {Qiang Fu Dblpbhxbdfcybf}; Sameh Elnikety {Sameh Elnikety Dblpbixbjgh}
+On the design of decentralized control architectures for workload consolidation in large-scale server clusters | Rui Wang {Rui Wang Dblpagxccjd}; Nagarajan Kandasamy {Nagarajan Kandasamy Dblpgdxgfdh}
+Transactional auto scaler: elastic scaling of in-memory transactional data grids | Diego Didona {Diego Didona Dblpijxbbbee}; Paolo Romano {Paolo Romano Dblprxpaoloromanoa}; Sebastiano Peluso {Sebastiano Peluso Dblphixbbbee}; Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+@session Energy | Yuan Chen {Yuan Chen Dblpffxgjfiyb}
+Adaptive green hosting | Nan Deng {Nan Deng Dblpdaxihhj}; Christopher Stewart {Christopher Stewart Dblpjjxbhji}; Daniel Gmach {Daniel Gmach Dblpgxdanielgmach}; Martin F. Arlitt {Martin F. Arlitt Dblphgxgddj}; Jaimie Kelley {Jaimie Kelley Dblpbdjxbdeb}
+Dynamic energy-aware capacity provisioning for cloud computing environments | Qi Zhang {Qi Zhang Dblpfcxdcdyi}; Mohamed Faten Zhani {Mohamed Faten Zhani Dblpjcxdceh}; Shuo Zhang {Shuo Zhang Dblpidxdhbe}; Quanyan Zhu {Quanyan Zhu Dblpadxgcah}; Raouf Boutaba {Raouf Boutaba Dblpbxraoufboutaba}; Joseph L. Hellerstein {Joseph L. Hellerstein Dblpdcxcefj}
+@session Short Papers II | Ming Zhao {Ming Zhao Dblpzxmingzhaoc}
+VESPA: multi-layered self-protection for cloud resources | Aurélien Wailly {Aurélien Wailly Dblpbecxcacb}; Marc Lacoste {Marc Lacoste Dblpghxcbhb}; Hervé Debar {Hervé Debar Dblpigxejgb}
+Usage patterns in multi-tenant data centers: a temporal perspective | Robert Birke {Robert Birke Dblpajxceji}; Lydia Y. Chen {Lydia Y. Chen Dblpjdxcijg}; Evgenia Smirni {Evgenia Smirni Dblpsxevgeniasmirni}
+Toward fast eventual consistency with performance guarantees | Feng Yan {Feng Yan Dblpgcxdjgayb}; Alma Riska {Alma Riska Dblpiixeafj}; Evgenia Smirni {Evgenia Smirni Dblpsxevgeniasmirni}
+Optimal autoscaling in a IaaS cloud | Hamoun Ghanbari {Hamoun Ghanbari Dblpffxhih}; Bradley Simmons {Bradley Simmons Dblphaxcbfe}; Marin Litoiu {Marin Litoiu Dblpffxiih}; Cornel Barna {Cornel Barna Dblpjdxfbgb}; Gabriel Iszlai {Gabriel Iszlai Dblpbexbai}
+@session Keynote | Dejan S. Milojicic {Dejan S. Milojicic Dblpfdxhcg}
+@keynote High efficiency at web scale | Eitan Frachtenberg {Eitan Frachtenberg Dblpjaxjdj}
+@session Diagnosis and Monitoring | Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+3-Dimensional root cause diagnosis via co-analysis | Ziming Zheng {Ziming Zheng Dblpddxcbcd}; Li Yu {Li Yu Dblphaxfjbdyg}; Zhiling Lan {Zhiling Lan Dblpahxcaah}; Terry R. Jones {Terry R. Jones Dblpbbixfded}
+UBL: unsupervised behavior learning for predicting performance anomalies in virtualized cloud systems | Daniel Joseph Dean {Daniel Joseph Dean Dblpbecxbaid}; Hiep Nguyen {Hiep Nguyen Dblpcfxide}; Xiaohui Gu {Xiaohui Gu Dblpffxgiei}
+Evaluating compressive sampling strategies for performance monitoring of data centers | Tingshan Huang {Tingshan Huang Dblpejxhiid}; Nagarajan Kandasamy {Nagarajan Kandasamy Dblpgdxgfdh}; Harish Sethu {Harish Sethu Dblpjexfgag}

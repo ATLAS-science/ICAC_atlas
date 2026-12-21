@@ -1,0 +1,328 @@
+{
+ "year": 2005,
+ "source": "https://web.archive.org/web/20070102052104/http://www.caip.rutgers.edu/~parashar/icac2005/program.html",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Semantic Web Services for Autonomic Computing: A Conceptual Model, Language, and Execution Environment",
+     "authors": [
+      "Dumitru Roman {Dumitru Roman Dblpejxhadb}",
+      "Michal Zaremba {Michal Zaremba Dblpaaxdcee}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "AC Toolkit Tutorial",
+     "authors": [
+      "Balan Subramanian {Balan Subramanian Dblpbhxgjeg}",
+      "Jim Cybrynski"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Reinforcement Learning: A Users' Guide",
+     "authors": [
+      "William D. Smart {William D. Smart Dblpfexbded}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Looking Forward to the Future",
+     "authors": [
+      "Richard F. Rashid"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Autonomic Middleware",
+   "chairs": [
+    "Philip K. McKinley {Philip K. McKinley Dblpmxphilipkmckinley}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distributed Stream Management using Utility-Driven Self-Adaptive Middleware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Autonomic Virtual Applications in the In-VIGO System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design and Evaluation of an Autonomic Workflow Engine",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Experience with Collaborating Managers: Node Group Manager and Provisioning Manager",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed Systems",
+   "chairs": [
+    "Fabrice Saffre {Fabrice Saffre Dblpdixgjig}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Decentralised Autonomic Computing: Analysing Self-Organising Emergent Behaviour using Advanced Numerical Methods",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Governor: Autonomic Throttling for Aggressive Idle Resource Scavenging",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Transparent Shaping and Web Services to Support Self-Management of Composite Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Industry Session",
+   "chairs": [
+    "Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Autonomic Management using WSDM, An Interoperability Demonstration by IBM and HP",
+     "authors": [
+      "Heather Kreger {Heather Kreger Dblpbexefde}",
+      "Bryan Murray {Bryan Murray Dblpeecxidia}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Model-Driven Automation",
+     "authors": [
+      "Kumar Goswami"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Platform Support for Autonomic Computing",
+     "authors": [
+      "Milan Milenkovic {Milan Milenkovic Dblphjxbici}",
+      "L. Durham {Lenitra Megail Durham Dblpdhxjbha}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "A Grassroots Approach to Autonomic Computing",
+     "authors": [
+      "Özalp Babaoglu {Özalp Babaoglu Dblpbxobabaoglu}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Monitoring and Self-Healing",
+   "chairs": [
+    "Dejan S. Milojicic {Dejan S. Milojicic Dblpfdxhcg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Combining Visualization and Statistical Analysis to Improve Operator Confidence and Efficiency for Failure Detection and Localization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quickly Finding Known Software Problems via Automated Symptom Matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-resolution Abnormal Trace Detection Using Varied-length N-grams and Automata",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implementing Large-Scale Autonomic Server Monitoring Using Process Query Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Management of Systems and Components",
+   "chairs": [
+    "Milan Milenkovic {Milan Milenkovic Dblphjxbici}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Information Valuation for Information Lifecycle Management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Design of an Autonomic Element for Server Management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable Management",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Grand Challenges of Autonomic Computing",
+     "authors": [
+      "Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah} [moderator]",
+      "Özalp Babaoglu {Özalp Babaoglu Dblpbxobabaoglu}",
+      "Alva L. Couch {Alva L. Couch Dblpbfxdjja}",
+      "Gregory R. Ganger {Gregory R. Ganger Dblpgxgregoryrganger}",
+      "Peter Stone {Peter Stone Dblpsxpeterstone}",
+      "Mazin S. Yousif {Mazin S. Yousif Dblphaxgehf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Banquet keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Autonomic Computing: Progress and Future Directions",
+     "authors": [
+      "Alan G. Ganek {Alan G. Ganek Dblpgaxdhaf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Performance and Learning",
+   "chairs": [
+    "Peter Stone {Peter Stone Dblpsxpeterstone}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamic Black-Box Performance Model Estimation for Self-Tuning Regulators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Policy Schedule Advisor for Performance Management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Automation Policies for Pervasive Computing Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automated and Adaptive Threshold Setting: Enabling Technology for Autonomy and Self-Management",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Resource Allocation",
+   "chairs": [
+    "Mazin S. Yousif {Mazin S. Yousif Dblphaxgehf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamic Provisioning of Multi-tier Internet Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Resource Allocation for Autonomic Data Centers using Analytic Performance Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Self-Configuring Hardware for Distributed Computer Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Boosting Data Center Performance Through Non-Uniform Power Allocation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Security and Architecture",
+   "chairs": [
+    "Yi-Min Wang {Yi-Min Wang Dblpjbxbdfg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Intrusion-Tolerant and Self-Recoverable Network Service System Using A Security Enhanced Chip Multiprocessor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Management of Conflicting Obligations in Self-Protecting Policy-Based Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Uniform Programming Abstraction for Effecting Autonomic Adaptations onto Software Systems",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaaxdcee": "00/3244",
+  "Dblpbaxdcah": "10/3207",
+  "Dblpbexefde": "14/4534",
+  "Dblpbfxdjja": "15/3990",
+  "Dblpbhxgjeg": "17/6946",
+  "Dblpbxobabaoglu": "b/OBabaoglu",
+  "Dblpdhxjbha": "37/9170",
+  "Dblpdixgjig": "38/6986",
+  "Dblpeecxidia": "442/8380",
+  "Dblpejxhadb": "49/7031",
+  "Dblpfdxhcg": "53/726",
+  "Dblpfexbded": "54/1343",
+  "Dblpgaxdhaf": "60/3705",
+  "Dblpgxgregoryrganger": "g/GregoryRGanger",
+  "Dblphaxgehf": "70/6475",
+  "Dblphjxbici": "79/1828",
+  "Dblpjbxbdfg": "91/1356",
+  "Dblpmxphilipkmckinley": "m/PhilipKMcKinley",
+  "Dblpsxkarstenschwan": "s/KarstenSchwan",
+  "Dblpsxpeterstone": "s/PeterStone"
+ }
+}

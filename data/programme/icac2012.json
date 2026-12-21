@@ -1,0 +1,234 @@
+{
+ "year": 2012,
+ "source": "https://web.archive.org/web/20121108165026/http://icac2012.cs.fiu.edu/program.shtm",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Dongyan Xu {Dongyan Xu Dblpfjxffdj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Symbiosis in scale out networking and data management",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Virtualization",
+   "chairs": [
+    "Xiaoyun Zhu {Xiaoyun Zhu Dblpaaxgdhd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Net-cohort: detecting and managing VM ensembles in virtualized data centers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Application-aware cross-layer virtual machine resource management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Shifting GEARS to enable guest-context virtual services",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance and Resource Management",
+   "chairs": [
+    "Michael A. Kozuch"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "When average is not average: large response time fluctuations in n-tier systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Provisioning multi-tier cloud applications using statistical bounds on sojourn time",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automated profiling and resource management of pig programs for meeting service level objectives",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AROMA: automated resource allocation and configuration of mapreduce environment in the cloud",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short Papers I",
+   "chairs": [
+    "Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Locomotion@location: when the rubber hits the road",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An autonomic resource provisioning framework for mobile computing grids",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A self-tuning self-optimizing approach for automated network anomaly detection systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Event correlation for operations management of largescale IT systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PowerTracer: tracing requests in multi-tier services to diagnose energy inefficiency",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Vanish Talwar {Vanish Talwar Dblpfjxdfba}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automated machine learning for autonomic computing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Control-Based Approaches",
+   "chairs": [
+    "Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Budget-based control for interactive services with adaptive execution",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the design of decentralized control architectures for workload consolidation in large-scale server clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transactional auto scaler: elastic scaling of in-memory transactional data grids",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Energy",
+   "chairs": [
+    "Yuan Chen {Yuan Chen Dblpffxgjfiyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Adaptive green hosting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic energy-aware capacity provisioning for cloud computing environments",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short Papers II",
+   "chairs": [
+    "Ming Zhao {Ming Zhao Dblpzxmingzhaoc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "VESPA: multi-layered self-protection for cloud resources",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Usage patterns in multi-tenant data centers: a temporal perspective",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Toward fast eventual consistency with performance guarantees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimal autoscaling in a IaaS cloud",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Dejan S. Milojicic {Dejan S. Milojicic Dblpfdxhcg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "High efficiency at web scale",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Diagnosis and Monitoring",
+   "chairs": [
+    "Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "3-Dimensional root cause diagnosis via co-analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "UBL: unsupervised behavior learning for predicting performance anomalies in virtualized cloud systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating compressive sampling strategies for performance monitoring of data centers",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaaxgdhd": "00/6373",
+  "Dblpbaxdcah": "10/3207",
+  "Dblpfdxhcg": "53/726",
+  "Dblpffxgjfiyb": "55/6958-1",
+  "Dblpfjxdfba": "59/3510",
+  "Dblpfjxffdj": "59/5539",
+  "Dblpjfxcaea": "95/2040",
+  "Dblpsxkarstenschwan": "s/KarstenSchwan",
+  "Dblpzxmingzhaoc": "z/MingZhao2"
+ }
+}

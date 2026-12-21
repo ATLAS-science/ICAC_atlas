@@ -1,0 +1,65 @@
+# ACSOS 2023
+# source: https://dblp.org/ (conf/acsos/2023, conf/acsos/2023c)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the IEEE and ACM proceedings; 2013 and 2014 against the programme of USENIX): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# The book also holds the workshops held with the conference; they are left out here.
+# front matter, not a paper: Message from the Program Chairs ACSOS 2023
+# front matter, not a paper: Message from the General Chairs ACSOS 2023
+# front matter, not a paper: Message from the Workshop Chairs ACSOS 2023
+# programme: https://2023.acsos.org/program/program-acsos-2023/ (read 2026-12-21)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 31 papers of the proceedings placed in their sessions, 8 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynote | 
+@keynote Viewing Autonomic Computing through the Lens of Embodied Artificial Intelligence | Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}
+@session Cloud Computing and Scalability | Christian Becker {Christian Becker Dblpbxchristianbecker}
+μOpt: An Efficient Optimal Autoscaler for Microservice Applications | Emilio Incerto {Emilio Incerto Dblpbgixdbdh}; Roberto Pizziol {Roberto Pizziol Dblpdgcxjcbc}; Mirco Tribastone {Mirco Tribastone Dblphbxfedg}
+Energy Efficient Scheduling for Serverless Systems | Michail Tsenos {Michail Tsenos Dblpcgixcjdg}; Aristotelis Peri {Aristotelis Peri Dblpdcexfhdd}; Vana Kalogeraki {Vana Kalogeraki Dblpkxvanakalogeraki}
+Prediction-driven resource provisioning for serverless container runtimes | Dimitrios Tomaras {Dimitrios Tomaras Dblpbfgxggfi}; Michail Tsenos {Michail Tsenos Dblpcgixcjdg}; Vana Kalogeraki {Vana Kalogeraki Dblpkxvanakalogeraki}
+@session Diversity & Inclusion Session | Sedef Akinli Koçak {Sedef Akinli Koçak Dblpbdexecji}; Mohammadreza Rasolroveicy {Mohammadreza Rasolroveicy Dblpcgdxhebj}
+@talk Visa Hurdles and Travel Bans: Is There Anything We Can Do? | Payam Zahadat {Payam Zahadat Dblphaxiffg}
+@talk AI Education for Under Representative Groups | Shingai Manjengwa
+@session Learning and Multi-Agent Systems | Ada Diaconescu {Ada Diaconescu Dblphfxbegb}
+Field-informed Reinforcement Learning of Collective Tasks with Graph Neural Networks | Gianluca Aguzzi {Gianluca Aguzzi Dblpcjexedbe}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}; Lukas Esterle {Lukas Esterle Dblpbjxbadch}
+Online ML Self-adaptation in Face of Traps | Michal Töpfer {Michal Töpfer Dblpchgxhcjj}; Frantisek Plásil {Frantisek Plásil Dblpacxfdhh}; Tomás Bures {Tomás Bures Dblpdixbfac}; Petr Hnetynka {Petr Hnetynka Dblpddxgdjh}; Martin Krulis {Martin Krulis Dblpejxiega}; Danny Weyns {Danny Weyns Dblpwxdannyweyns}
+CoverNav: Cover Following Navigation Planning in Unstructured Outdoor Environment with Deep Reinforcement Learning | Jumman Hossain {Jumman Hossain Dblpdcgxfcca}; Abu Zaher Md Faridee {Abu Zaher Md Faridee Dblpcbexfaih}; Nirmalya Roy {Nirmalya Roy Dblphjxbfcg}; Anjan Basak {Anjan Basak Dblpdfexiccb}; Derrik E. Asher {Derrik E. Asher Dblpfcxiffg}
+Evolving Processing Pipelines for Industrial Imaging with Cartesian Genetic Programming | Andreas Margraf {Andreas Margraf Dblpcbdxbhhh}; Henning Cui {Henning Cui Dblpdddxbaaf}; Anthony Stein {Anthony Stein Dblpbegxficf}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+@session ACSOS Expert Panel | 
+@panel Leveraging Generative AI to Build Adaptive Systems | Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf} [moderator]; Hausi A. Müller {Hausi A. Müller Dblpmxhausiamuller} [moderator]; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Ian Watts {Ian Watts Dblpbjbxgccc}
+@session Keynote | 
+@keynote Smart Cities in the Fourth Industrial Revolution Era | Mihaela Ulieru {Mihaela Ulieru Dblpigxgid}
+@session Doctoral Symposium | 
+A Road Toward Reflective Normative Agents | Nathan Lloyd {Nathan Lloyd Dblpdgfxchad}
+Exploring the Potential of Self-Organizing Applications in Energy Networks | Kristina Wogatai {Kristina Wogatai Dblpceexiagj}
+Investigation of Fundamental Algorithms for Cooperative Exploration of Mobile Agents in Search and Rescue Scenarios | O. Nelson Andres Sanchez {O. Nelson Andres Sanchez Dblpcafxdici}
+Leveraging Large Language Models for Auto-remediation in Microservices Architecture | Komal Sarda {Komal Sarda Dblpdgexjicj}
+Swarm Control Approach Combining Leader and Predator Agents | Aiyi Li {Aiyi Li Dblpdcaxidcd}
+Towards an Uncertainty-aware Decision Engine for Proactive Self-Protecting Software | Ryan Liu {Ryan Liu Dblpcgixghca}
+Towards Performance Management of Large-Scale Microservices Applications | Gagan Somashekar {Gagan Somashekar Dblpcffxafbc}
+@session Learning and Self-Organisation | Chloe M. Barnes {Chloe M. Barnes Dblpcegxdceg}
+Learning Stigmergic Communication for Self-organising Coordination | Stefano Mariani {Stefano Mariani Dblpgfxjgeyb}; Franco Zambonelli {Franco Zambonelli Dblpfexdbea}
+Θ-Learning: An Algorithm for the Self-Organisation of Collective Self-Governance | Asimina Mertzani {Asimina Mertzani Dblpdccxhijh}; Josiah Ober {Josiah Ober Dblpcahxdfaf}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}
+Radii of Emergent Patterns in Swarmalator Systems | Udo Schilcher {Udo Schilcher Dblpecxcgjf}; Christoph W. Rauter {Christoph W. Rauter Dblpdgcxjfai}; Christian Bettstetter {Christian Bettstetter Dblpgfxfaid}
+@session ACSOS In Practice | 
+@panel In Practice Panel | David W. King {David W. King Dblpcbcxfgbd} [moderator]; André Antunes de Sá; Brian Kempa {Brian Kempa Dblpchdxahjc}; Sven Brueckner {Sven Brueckner Dblpbxsvenbrueckner}
+@session Self-Organisation and Emergence | Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}
+Towards the decentralized coordination of multiple self-adaptive systems | Paul-Andrei Dragan {Paul-Andrei Dragan Dblpdcexjhcf}; Andreas Metzger {Andreas Metzger Dblpdcxcffi}; Klaus Pohl {Klaus Pohl Dblppxklauspohl}
+Self-Organisation Programming: A Functional Reactive Macro Approach | Roberto Casadei {Roberto Casadei Dblpbidxfbfj}; Francesco Dente {Francesco Dente Dblpdiaxachg}; Gianluca Aguzzi {Gianluca Aguzzi Dblpcjexedbe}; Danilo Pianini {Danilo Pianini Dblpdfxjaie}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}
+SMOTEC: An Edge Computing Testbed for Adaptive Smart Mobility Experimentation | Zeinab Nezami {Zeinab Nezami Dblpcehxgfjf}; Evangelos Pournaras {Evangelos Pournaras Dblpdcxdhff}; Amir Borzouie {Amir Borzouie Dblpdfcxffjf}; Jie Xu {Jie Xu Dblpdhxfbcg}
+@session Posters | 
+Reviving Software Diversity in Microservices to Optimize the Performance of Software Systems | Prabjot Dhaliwal {Prabjot Dhaliwal Dblpdgfxcgcd}; Hamzeh Khazaei {Hamzeh Khazaei Dblpjexjjec}
+Demonstration of a Real-world Self-adaptive Robot Path-finding using Discrete Controller Synthesis | Jialong Li {Jialong Li Dblpcafxjheiyb}; Takuto Yamauchi {Takuto Yamauchi Dblpcigxdbji}; Nianyu Li {Nianyu Li Dblpccdxcgag}; Zhengyin Chen {Zhengyin Chen Dblpcebxibee}; Mingyue Zhang {Mingyue Zhang Dblpbchxcbefyc}; Takanori Hirano {Takanori Hirano Dblpjhxjjgh}; Kenji Tei {Kenji Tei Dblpgixdedf}
+Local Estimation vs Global Information: the Benefits of Slower Timescales | Payam Zahadat {Payam Zahadat Dblphaxiffg}
+@session Tutorials | 
+@talk Programming (and Learning) Self-Adaptive & Self-Organising Behaviour with ScaFi: for Swarms, Edge-Cloud Ecosystems, and More | Roberto Casadei {Roberto Casadei Dblpbidxfbfj}; Gianluca Aguzzi {Gianluca Aguzzi Dblpcjexedbe}; Danilo Pianini {Danilo Pianini Dblpdfxjaie}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}
+@talk Approaches in using Generative AI for Automation solutions | Allen Chan {Allen Chan Dblpiaxedjb}
+@session Keynote | 
+@keynote Engineering Trustworthy AI Systems | Foutse Khomh {Foutse Khomh Dblpdcxbeh}
+@session Systems, Resilience, and Security | 
+Orchestrating the Execution of Serverless Functions in Hybrid Clouds | Aristotelis Peri {Aristotelis Peri Dblpdcexfhdd}; Michail Tsenos {Michail Tsenos Dblpcgixcjdg}; Vana Kalogeraki {Vana Kalogeraki Dblpkxvanakalogeraki}
+SaVE: Self-aware Vehicular Edge Computing with Efficient Resource Allocation | Aamir Akbar {Aamir Akbar Dblpcabxgejh}; Samir B. Belhaouari {Samir B. Belhaouari Dblpecxjbga}
+Worst-Case Impact Assessment of Multi-Alarm Stealth Attacks Against Control Systems with CUSUM-Based Anomaly Detection | Gabriele Gualandi {Gabriele Gualandi Dblpbiexhhfb}; Alessandro V. Papadopoulos {Alessandro V. Papadopoulos Dblpjcxjfjg}
+Prolego: Time-Series Analysis for Predicting Failures in Complex Systems | Anwesha Das {Anwesha Das Dblpbbixjgagyb}; Alex Aiken {Alex Aiken Dblpaxaaiken}
+@session Future and Emerging Applications | 
+Continuous learning and cooperative prediction for traffic dynamics by Adaptive Multi-Agent Systems | Ha-Nhi Ngo {Ha-Nhi Ngo Dblpdafxccec}; Elsy Kaddoum {Elsy Kaddoum Dblpfexccjc}; Marie-Pierre Gleizes {Marie-Pierre Gleizes Dblpecxdcce}; Jonathan Bonnet {Jonathan Bonnet Dblpbgixhcde}; Anaïs Goursolle {Anaïs Goursolle Dblpdafxcfff}
+A Framework for Autonomic Computing for In Situ Imageomics | Jenna Kline {Jenna Kline Dblpdgcxjebd}; Christopher Stewart {Christopher Stewart Dblpjjxbhji}; Tanya Y. Berger-Wolf {Tanya Y. Berger-Wolf Dblpbxtybergerwolf}; Michelle Ramirez {Michelle Ramirez Dblpcjfxidib}; Samuel Stevens {Samuel Stevens Dblpchjxgdfgyb}; Reshma Ramesh Babu {Reshma Ramesh Babu Dblpdgcxjafg}; Namrata Banerji {Namrata Banerji Dblpdgcxjebi}; Alec Sheets {Alec Sheets Dblpdgcxjefi}; Sowbaranika Balasubramaniam {Sowbaranika Balasubramaniam Dblpdgcxjbce}; Elizabeth G. Campolongo {Elizabeth G. Campolongo Dblpdgcxcjgg}; Matthew J. Thompson {Matthew J. Thompson Dblpcijxgeff}; Charles V. Stewart {Charles V. Stewart Dblpedxehb}; Maksim Kholiavchenko {Maksim Kholiavchenko Dblpcbhxcdbe}; Daniel I. Rubenstein {Daniel I. Rubenstein Dblpjjxjjji}; Nina Van Tiel {Nina Van Tiel Dblpdgcxjeef}; Jackson Miliko {Jackson Miliko Dblpdgcxjbeg}
+An Arms Race in Theory-of-Mind: Deception Drives the Emergence of Higher-level Theory-of-Mind in Agent Societies | Stefan Sarkadi {Stefan Sarkadi Dblpcccxhidd}

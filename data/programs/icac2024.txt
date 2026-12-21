@@ -1,0 +1,73 @@
+# ACSOS 2024
+# source: https://dblp.org/ (conf/acsos/2024, conf/acsos/2024c)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the IEEE and ACM proceedings; 2013 and 2014 against the programme of USENIX): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# The book also holds the workshops held with the conference; they are left out here.
+# front matter, not a paper: Message from the Program Chairs: ACSOS-C 2024
+# front matter, not a paper: Message from the Doctoral Symposium Chairs: ACSOS-C 2024
+# programme: https://2024.acsos.org/program/program-acsos-2024/ (read 2026-12-21)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 39 papers of the proceedings placed in their sessions, 7 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Tutorials | 
+@talk Runtime Verification of Autonomous Systems Utilizing Digital Twins as a Service | Morten Haahr Kristensen {Morten Haahr Kristensen Dblpdecxjabi}; Alberto Bonizzi {Alberto Bonizzi Dblpdjcxgfgc}; Cláudio Gomes {Cláudio Gomes Dblpjgxhbdg}; Simon Thrane Hansen {Simon Thrane Hansen Dblpcidxgieb}; Carlos Ignacio Isasa Martin {Carlos Ignacio Isasa Martin Dblpdffxffgi}; Hannes Iven {Hannes Iven Dblpdjcxgfdg}; Eduard Kamburjan {Eduard Kamburjan Dblpbhhxhdid}; Peter Gorm Larsen {Peter Gorm Larsen Dblpeaxggha}; Martin Leucker {Martin Leucker Dblplxmartinleucker}; Prasad Talasila {Prasad Talasila Dblpcbcxfdgg}; Valdemar Trøjgård Tang {Valdemar Trøjgård Tang Dblpdjcxgffa}; Stefano Tonetta {Stefano Tonetta Dblptxstefanotonetta}; Lars Bernd Vosteen {Lars Bernd Vosteen Dblpdgbxagbe}; Thomas Wright {Thomas Wright Dblpfjxfecg}
+@talk Complex Systems, Self-Organisation, and Simulation | Simon Dobson {Simon Dobson Dblpdxsimonadobson}
+@talk Under Control: A Control Theory Introduction for Computer Scientists | Quentin Guilloteau {Quentin Guilloteau Dblpdagxhefh}; Sophie Cerf {Sophie Cerf Dblpbjcxcjhf}; Raphaël Bleuse {Raphaël Bleuse Dblpbecxchca}; Bogdan Robu {Bogdan Robu Dblphexibde}; Éric Rutten {Éric Rutten Dblpjhxbcdg}
+@session Keynote | 
+@keynote Reliable Distributed Systems: Building future intelligent and autonomous systems | Arne Hamann {Arne Hamann Dblpiexcijj}
+@session Robotics and Self-Adaptation | 
+EnCoMP: Enhanced Covert Maneuver Planning with Adaptive Target-Aware Visibility Estimation using Offline Reinforcement Learning | Jumman Hossain {Jumman Hossain Dblpdcgxfcca}; Abu Zaher Md Faridee {Abu Zaher Md Faridee Dblpcbexfaih}; Nirmalya Roy {Nirmalya Roy Dblphjxbfcg}; Derrik E. Asher {Derrik E. Asher Dblpfcxiffg}; Jade Freeman {Jade Freeman Dblpdaexcccf}; Timothy Gregory {Timothy Gregory Dblpcbixjghc}; Theron Trout {Theron Trout Dblphgxdiaj}
+REBA: Robotic Emotional-Based Awareness | Pandelis Kriadis {Pandelis Kriadis Dblpdjcxgeei}; Simos Gerasimou {Simos Gerasimou Dblpbbhxgbec}
+ReBeT: Architecture-based Self-adaptation of Robotic Systems through Behavior Trees | Elvin Alberts {Elvin Alberts Dblpdcdxajfi}; Ilias Gerostathopoulos {Ilias Gerostathopoulos Dblpbdaxejfj}; Vincenzo Stoico {Vincenzo Stoico Dblpcbhxhcgc}; Patricia Lago {Patricia Lago Dblpeaxfdfh}
+@session Traffic Forecasting and Event-Driven Systems | 
+Evaluating the Benefits of Model Retraining for Self-Aware Vehicle Traffic Forecasting | Marius Hadry {Marius Hadry Dblpcjexaagi}; Daniel Grillmeyer {Daniel Grillmeyer Dblpdhexgcee}; Martin Becker {Martin Becker Dblpcbxddca}; Maximilian König {Maximilian König Dblpcfhxfjje}; Veronika Lesch {Veronika Lesch Dblpcbhxhcbc}; Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}
+Characterization of Parallelism Techniques for Decision Tree Ensembles | Eduardo Romero-Gainza {Eduardo Romero-Gainza Dblpdacxfeha}; Christopher Stewart {Christopher Stewart Dblpjjxbhji}; Austin O'Quinn {Austin O'Quinn Dblpdjcxgeba}
+Load Balancing and Generalized Split State Reconciliation in Event Driven Systems | Ratnadeep Bhattacharya {Ratnadeep Bhattacharya Dblpcfhxgacf}; Timothy Wood {Timothy Wood Dblpwxtimothywood}
+@session ACSOS In Practice | 
+@panel Navigating AI Adoption Challenges for Self-Adaptive Systems | Arjun Chandra {Arjun Chandra Dblpeexdcdg}; Thanikesavan Sivanthi {Thanikesavan Sivanthi Dblpbhxbada}
+@session Doctoral Symposium | 
+Adaptive Multi-Agent Programming with Promises | Oleks Shturmov {Oleks Shturmov Dblpdjcxgfba}
+An Adaptive Autonomous Aerial System for Dynamic Field Animal Ecology Studies | Jenna Kline {Jenna Kline Dblpdgcxjebd}
+Supporting Autonomic Computing via BDI Tooling | Martina Baiardi {Martina Baiardi Dblpdfgxefif}
+Intelligent Pulverised Collective-Adaptive Systems | Nicolas Farabegoli {Nicolas Farabegoli Dblpdibxfdae}
+Many-Objective Centralized Adaptation Planning: Towards Hybrid Self-Adaptive and Self-Organizing Systems | Pia Schweizer {Pia Schweizer Dblpdjcxgfdb}
+Multiplatform Self-Organizing Systems Through a Kotlin-MP Implementation of Aggregate Computing | Angela Cortecchia {Angela Cortecchia Dblpdjcxgefc}
+Towards Interference-Resilient Multi-Tenant Microservices via Spatio-Temporal Models of Self-Configuration | Iqra Zafar {Iqra Zafar Dblpcdgxjhbb}
+Towards Self-Adaptive Cooperative Learning in Collective Systems | Davide Domini {Davide Domini Dblpdejxgcgh}
+@talk Reproducible Experiments or Didn't Happen | Danilo Pianini {Danilo Pianini Dblpdfxjaie}
+@session Keynote | 
+@keynote Sync and swarm: From metronomes to drones | Christian Bettstetter {Christian Bettstetter Dblpgfxfaid}
+@session Adaptive Coordination in Multi-Agent Systems | 
+Sustainability-aware Online Task and Charge Allocation for Autonomous Ground Robot Fleets | Syeda Tanjila Atik {Syeda Tanjila Atik Dblpcdcxaagi}; Daniel Grosu {Daniel Grosu Dblpgxdanielgrosu}; Marco Brocanelli {Marco Brocanelli Dblpbebxfgif}
+Decentralized Multi-Drone Coordination for Wildlife Video Acquisition | Denys Grushchak {Denys Grushchak Dblpdjcxgebh}; Jenna Kline {Jenna Kline Dblpdgcxjebd}; Danilo Pianini {Danilo Pianini Dblpdfxjaie}; Nicolas Farabegoli {Nicolas Farabegoli Dblpdibxfdae}; Gianluca Aguzzi {Gianluca Aguzzi Dblpcjexedbe}; Martina Baiardi {Martina Baiardi Dblpdfgxefif}; Christopher Stewart {Christopher Stewart Dblpjjxbhji}
+Self-Assembly and Synchronization: Crafting Music with Multi-Agent Embodied Oscillators | Pedro Pablo Lucas {Pedro Pablo Lucas Dblpcfaxfbdi}; Alexander Szorkovszky {Alexander Szorkovszky Dblpdccxccbc}; Stefano Fasciani {Stefano Fasciani Dblpbfjxedci}; Kyrre Glette {Kyrre Glette Dblpacxebgh}
+Adaptive Multi-Agent System for Dynamic Preference Learning: Application to Mobility | Alexandre Perles {Alexandre Perles Dblpbhbxggbd}; Elsy Kaddoum {Elsy Kaddoum Dblpfexccjc}; Valérie Camps {Valérie Camps Dblpgcxbeif}
+@session Emergence and Self-Organization | 
+An Information-Theoretic Analysis of Leadership in Self-Organised Collective Action | Matthew Scott {Matthew Scott Dblpjcxbbabaye}; Madalina Sas {Madalina Sas Dblpcifxgggi}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}
+An Aggregate Vascular Morphogenesis Controller for Engineered Self-Organising Spatial Structures | Angela Cortecchia {Angela Cortecchia Dblpdjcxgefc}; Danilo Pianini {Danilo Pianini Dblpdfxjaie}; Giovanni Ciatto {Giovanni Ciatto Dblpcacxagih}; Roberto Casadei {Roberto Casadei Dblpbidxfbfj}
+Proximity-based Self-Federated Learning | Davide Domini {Davide Domini Dblpdejxgcgh}; Gianluca Aguzzi {Gianluca Aguzzi Dblpcjexedbe}; Nicolas Farabegoli {Nicolas Farabegoli Dblpdibxfdae}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}; Lukas Esterle {Lukas Esterle Dblpbjxbadch}
+@session Diversity & Inclusion Panel | 
+@panel Diversity & Inclusion Panel | Chloe M. Barnes {Chloe M. Barnes Dblpcegxdceg}; Rebekka Wohlrab {Rebekka Wohlrab Dblpbfbxgaif}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}
+@session Posters and Demos | 
+Formal Methods for Attack Detection in Autonomous Driving Systems: The FORESEEN Project | Cinzia Bernardeschi {Cinzia Bernardeschi Dblphbxbhgc}; Giuseppe Lettieri {Giuseppe Lettieri Dblpchxeccc}; Alessio Vivani {Alessio Vivani Dblpdijxdfhb}; Alessio Bechini {Alessio Bechini Dblpdgxegec}; Alessio Vecchio {Alessio Vecchio Dblpfhxgibg}; Federico Rossi {Federico Rossi Dblphixcahayd}; Christian Quadri {Christian Quadri Dblpcdxbaged}; Alessia Galdeman {Alessia Galdeman Dblpcecxjfbi}; Adriano Fagiolini {Adriano Fagiolini Dblpacxcdef}; Salvatore Pedone {Salvatore Pedone Dblpchixihcc}; Antonella Santone {Antonella Santone Dblpjixgha}; Vittoria Nardone {Vittoria Nardone Dblpbggxbafe}; Francesco Mercaldo {Francesco Mercaldo Dblpbddxehbb}; Simona Correra {Simona Correra Dblpdibxidfc}; Giulia Varriano {Giulia Varriano Dblpdcbxiigi}
+Towards a Self-Adaptive, Real-Time Monitoring System for Food Quality Assessment | Elia Henrichs {Elia Henrichs Dblpdahxegch}; Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}
+Automatic Adaptation Rule Optimization via Large Language Models | Yusei Ishimizu {Yusei Ishimizu Dblpdicxejih}; Jialong Li {Jialong Li Dblpcafxjheiyb}; Jinglue Xu {Jinglue Xu Dblpdfbxgbff}; Jinyu Cai {Jinyu Cai Dblpccdxjech}; Hitoshi Iba {Hitoshi Iba Dblpfixccdj}; Kenji Tei {Kenji Tei Dblpgixdedf}
+ExpEngine: A Tool for Data Analytics Workflow Optimization Through User-Driven Experimentation | Keerthiga Rajenthiram {Keerthiga Rajenthiram Dblpdhhxgfbe}; Milad Abdullah {Milad Abdullah Dblpddbxffgj}; Ilias Gerostathopoulos {Ilias Gerostathopoulos Dblpbdaxejfj}; Petr Hnetynka {Petr Hnetynka Dblpddxgdjh}; Tomás Bures {Tomás Bures Dblpdixbfac}
+@session Keynote | 
+@keynote Verifying Autonomous Systems | Louise A. Dennis {Louise A. Dennis Dblpfixbhfa}
+@session Distributed Systems and Cloud Computing | 
+Flexible Self-organisation for the Cloud-Edge Continuum: a Macro-programming Approach | Nicolas Farabegoli {Nicolas Farabegoli Dblpdibxfdae}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}; Roberto Casadei {Roberto Casadei Dblpbidxfbfj}
+Dynamic Storage Selection for Mitigating Tail Latency in Serverless Pipelines | Michail Tsenos {Michail Tsenos Dblpcgixcjdg}; Aristotelis Peri {Aristotelis Peri Dblpdcexfhdd}; Vana Kalogeraki {Vana Kalogeraki Dblpkxvanakalogeraki}
+FairCIM: Fair Interference Mitigation by DNN Switching for Latency-Sensitive Inference Jobs | Seyed Morteza Nabavinejad {Seyed Morteza Nabavinejad Dblpbhfxhgbb}; Sherief Reda {Sherief Reda Dblpbbxgfci}; Tian Guo {Tian Guo Dblpffxdfcdyb}
+@session Causal Analysis and Predictive Control | 
+CIRCE: a Scalable Methodology for Causal Explanations in Cyber-Physical Systems | Samuel Reyd {Samuel Reyd Dblpddexaiic}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Jean-Louis Dessalles {Jean-Louis Dessalles Dblpbgxdide}
+Model Predictive Control of Internet Servers using Quantum Annealing | Efthymios Papageorgiou {Efthymios Papageorgiou Dblpdjcxgegh}; George T. Stamatiou {George T. Stamatiou Dblpdacxhagb}; Kostas Magoutis {Kostas Magoutis Dblpjjxdgcb}
+ClearCausal: Cross Layer Causal Analysis for Automatic Microservice Performance Debugging | Olufogorehan Tunde-Onadele {Olufogorehan Tunde-Onadele Dblpcegxhdgc}; Feiran Alex Qin {Feiran Alex Qin Dblpeebxhaih}; Xiaohui Gu {Xiaohui Gu Dblpffxgiei}; Yuhang Lin {Yuhang Lin Dblpbccxfijfyb}
+@session ACSOS Expert Panel | 
+@panel Building Trust in Self* Systems | Amanda Muller {Amanda Muller Dblpdcjxfhcc}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Peter R. Lewis {Peter R. Lewis Dblpcexeeia}
+@session Adaptation and Reliability in Middleware and Cloud | 
+Exploiting Controllers to Adapt Message-Oriented Middleware | Nelson S. Rosa {Nelson S. Rosa Dblprxnelsonsoutorosa}; David J. M. Cavalcanti {David J. M. Cavalcanti Dblpbcixfcdb}
+Self-Adaptive Systems Challenges in Delivering Object-Based Media | Barry Porter {Barry Porter Dblpfjxebga}; Paul Dean {Paul Dean Dblphhxddcb}; Nicholas J. P. Race {Nicholas J. P. Race Dblprxnicholasjprace}; Mark Lomas {Mark Lomas Dblpbdgxdefa}; Rajiv Ramdhany {Rajiv Ramdhany Dblpihxgbfh}
+Employing Software Diversity in Cloud Microservices to Engineer Reliable and Performant Systems | Nazanin Akhtarian {Nazanin Akhtarian Dblpdidxdgad}; Hamzeh Khazaei {Hamzeh Khazaei Dblpjexjjec}; Marin Litoiu {Marin Litoiu Dblpffxiih}
+@session Artifacts | 
+SALSA: Swarm Algorithm Simulator | Joel Beedle {Joel Beedle Dblpdjcxgfbe}; Calum Imrie {Calum Imrie Dblpcacxjfch}; Radu Calinescu {Radu Calinescu Dblpbfxcbje}
+Overcooked Plus: A Comprehensive Cooking Scenario TestBed for Enhancing the Evaluation of Autonomous Planning Algorithms | Jinyu Cai {Jinyu Cai Dblpccdxjech}; Jialong Li {Jialong Li Dblpcafxjheiyb}; Nianyu Li {Nianyu Li Dblpccdxcgag}; Mingyue Zhang {Mingyue Zhang Dblpbchxcbefyc}; Ruijia Yang {Ruijia Yang Dblpbjgxhicg}; Kenji Tei {Kenji Tei Dblpgixdedf}

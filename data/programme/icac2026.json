@@ -1,0 +1,498 @@
+{
+ "year": 2026,
+ "source": "https://2026.acsos.org/program/program-acsos-2026/",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Bridging Centralized and Decentralized Control in Robot Swarms through Self-Organizing Hierarchies",
+     "authors": [
+      "Marco Dorigo"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Bridging Classical and Quantum Computing: Lessons, Challenges, and Opportunities",
+     "authors": [
+      "Ivona Brandic {Ivona Brandic Dblphbxcbdg}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Adaptive Serverless Computing Across the Cloud-Edge Continuum",
+     "authors": [
+      "Valeria Cardellini {Valeria Cardellini Dblpcxvaleriacardellini}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Being a researcher - in turbulent times (doctoral symposium keynote)",
+     "authors": [
+      "Carlo Ghezzi {Carlo Ghezzi Dblpgxcarloghezzi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Causal Foundations and Methods for Autonomic Systems: A Tutorial",
+     "authors": []
+    },
+    {
+     "kind": "talk",
+     "title": "Reinforcement Learning for Intelligent Resource Management Across the Computing Continuum",
+     "authors": [
+      "Danilo Ardagna {Danilo Ardagna Dblpbdxbjjb}",
+      "Federica Filippini {Federica Filippini Dblpcigxhhef}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Complex systems, self-organisation, and simulation",
+     "authors": [
+      "Simon Dobson {Simon Dobson Dblpdxsimonadobson}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Simulating Runtime Decisions for Cloud Self-Adaptive Systems",
+     "authors": [
+      "Maria Salama {Maria Salama Dblpbcbxciid}",
+      "Rami Bahsoon {Rami Bahsoon Dblpgbxeega}",
+      "Rajkumar Buyya {Rajkumar Buyya Dblpbxrajkumarbuyya}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "LLMs and Agentic Self-Adaptation",
+   "chairs": [
+    "Marin Litoiu {Marin Litoiu Dblpffxiih}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Large Language Models for Self-Adaptive Systems: Feedback-Loop Integration and Agentic Adaptation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Haski: Hallucination-Aware Agentic Self-Adaptive Knowledge Injection Via Reinforcement Learning in Large Language Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "OPA - Observe, Preprocess, and Act: A Multi-Agent Framework for Data Preprocessing and Predictive Intelligence",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Assurance, Safety and Resilience",
+   "chairs": [
+    "Houssam Hajj Hassan {Houssam Hajj Hassan Dblpdadxhggc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Self-Adaptive Distributed Runtime Monitoring for Autonomous Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Who Is Responsible? Self-Adaptation Under Multiple Concurrent Failures with Unknown Faults in Complex Robotic Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "When Should a Robot Stop Learning and Start Reasoning?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Extending Decision Maps for Sustainable Safety and Security in Self-Adaptive Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approved Too Late: Verdict Staleness in LLM-Guarded Self-Adaptive Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Edge-Cloud-Space Continuum and Resource Management",
+   "chairs": [
+    "Timothy Wood {Timothy Wood Dblpwxtimothywood}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "LoftNN: Distributed Training of Deep Learning Models in the Edge-Cloud-Space Continuum",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomic GNN-Based Shortest-Path Routing in LEO Networks via Imitation and Transfer Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic, Distributed, and Optimized: Orchestrating Live Migrating Computations in the Continuum",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hero: Hybrid Edge Routing for In-Browser Small Language Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Survival of the Cheapest: Cost-Aware Hardware Adaptation for Adversarial Robustness",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Collaborative Perception and Autonomous Navigation",
+   "chairs": [
+    "Nathan Lloyd {Nathan Lloyd Dblpdgfxchad}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Multi-Agent LLM Architecture for Robust Self-Explainability in Autonomous Ferry Navigation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Collaborative Perception for Decentralised Navigation in Heterogeneous Maritime Fleets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CoAdapt: An LLM-Based Framework for Adaptive Collaborative Perception in IIoT Robotic Swarms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Uncertainty, Learning and Runtime Decision-Making",
+   "chairs": [
+    "Nelly Bencomo {Nelly Bencomo Dblpjgxggih}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Information-Driven Adaptation and Entropy-Regularised Planning Under Non-Stationarity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stacking-Based Meta-Learning for Runtime Model Selection in Self-Adaptive Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Runtime Stability-Aware Adaptation for Self-Adaptive Systems Using Symbiotic Simulation: A Cloud Architecture Evaluation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Many Facets of Uncertainty Reduction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Calibrating Quadruped Startup Variance for Reliable Anomaly Detection and Self-Adaptation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Self-Awareness, Cognition and Explainability",
+   "chairs": [
+    "Astrid Nieße {Astrid Nieße Dblpbcdxdfci}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Self-Adaptation Using Emotional Conditioning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "In Search of \"Normality\": Producing Relevant Counterfactual Explanations for Complex Behaviors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Vision Papers",
+   "chairs": [
+    "Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Decentralized Multi-agent Reinforcement Learning for Resilient Critical Infrastructures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Aware Scientific Workflow Orchestration based on a Blackboard Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Vision for Semantic Resource Elasticity in Autonomic Cyber-Physical Edge Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mitigating Uncertainty Interactions in GenAI-based Adaptive Systems: Vision, Challenges and Preliminary Guidelines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "What the Sheep Can Teach the Shepherd: A Vision for Self-Organizing Drone Swarms Informed by Collective Animal Behavior",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Doctoral Symposium",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards Energy-Aware Self-Adaptation for Human Activity Recognition Using a Pareto-Front",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Collective Robotic Operating Systems through Aggregate Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modular Graph Neural Cellular Automata for Spatiotemporal Forecasting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Contrastive Explanations for Multi-objective Policies in Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enabling Industrial Autonomy: Digital Transformation of Automation Systems into Autonomous Cyber-Physical Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Co-Simulating Regional Energy and EV Charging Futures under Deep Uncertainty",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enabling Flexible Assembly in Self-Organizing Manufacturing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomic and Decentralized Infrastructure Management Framework for the Computing Continuum",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Extending Rule-Based Approaches Towards Unanticipated Failures for Self-Healing Robots",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Engineering Trustworthiness into Self-Adaptive Robotic Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Organizing Federated Learning in Collective Adaptive Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Organizing Agricultural Robot Swarms under Human Supervision: An Observer/Controller Architecture for Decentralized Field Operations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Adaptive Coordination for Heterogeneous Multi-objective Multi-Agent Systems in an Uncertain Dynamic Environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Decentralized Propagation for Situational Awareness in Heterogeneous Multi-Agent Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Time-Limited Adaptation Loops for Electrical Flexibility in Data Centers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Can LLM-Based Agents Have Self-Knowledge: A Dialogue Between Philosophy and Artificial Intelligence",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Self-Adaptive Coordination Framework for Multi-Agent Transportation Systems in Sustainable Industrial Symbiosis Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Toward Practical and Adaptive Machine Learning for Sustainable In-Situ Monitoring in LPBF",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Decentralised Coordination and Collective Learning",
+   "chairs": [
+    "Lukas Esterle {Lukas Esterle Dblpbjxbadch}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "C²FL: Clustered Continual Federated Learning Under Spatial and Temporal Drift",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Optimization Trilemma: Efficiency, Comfort and Fairness in Decentralized Multi-Agent Coordination",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-Target Tracking Via Field-Based Distributed Particle Filtering",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Swarms and Emergent Collective Behaviour",
+   "chairs": [
+    "Roberto Casadei {Roberto Casadei Dblpbidxfbfj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "NorMAL: Self-Adaptive Norm Learning and Objective Optimization in Decentralized Multi-Agent Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Conditional Autoencoder-Based Meta-Agents for Trajectory Prediction of Boid Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "When the Swarm Changes Its Mind: Multi-Task Learning-Based Anomaly Detection in Decentralized Auv Missions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Elliptical Patterns in Swarmalator Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How Does Your Swarm Scale? Finite-Size Scaling Diagnostics for Self-Organizing Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Self-Organisation in Real-World Systems",
+   "chairs": [
+    "Phyllis R. Nelson {Phyllis R. Nelson Dblpidxdgad}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automated Orchestration in a Real-World Self-Organizing Manufacturing Cell",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Multi-Objective Swarm-Inspired Approach for Intelligent Electric Vehicle Charging",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Artifacts",
+   "chairs": [
+    "Gianluca Aguzzi {Gianluca Aguzzi Dblpcjexedbe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Maneuver-Indexed Testbed for Context-Aware Adaptive Wildlife Drones",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ARGONAUT: Interactive Visual Exploration for Distributed Optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "BedreFlyt Artifact: A Self-Adaptive Digital Twin Software System for Hospital Resource Allocation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MARGIN-SAS: A Tool-Supported Framework for Non-Inferiority-Based Evaluation of QoS Trade-offs in Self-Adaptive Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Wildlife Protection Game: An Artifact for Evaluation of Antifragility for Autonomy in Adversarial Environments",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbcbxciid": "121/2883",
+  "Dblpbcdxdfci": "123/3528",
+  "Dblpbdxbjjb": "13/1991",
+  "Dblpbidxfbfj": "183/5159",
+  "Dblpbjxbadch": "19/10327",
+  "Dblpbxrajkumarbuyya": "b/RajkumarBuyya",
+  "Dblpcigxhhef": "286/7745",
+  "Dblpcjexedbe": "294/4314",
+  "Dblpcxvaleriacardellini": "c/ValeriaCardellini",
+  "Dblpdadxhggc": "303/7662",
+  "Dblpdgfxchad": "365/2703",
+  "Dblpdxsimonadobson": "d/SimonADobson",
+  "Dblpffxiih": "55/887",
+  "Dblpgbxeega": "61/4460",
+  "Dblpgxcarloghezzi": "g/CarloGhezzi",
+  "Dblphbxcbdg": "71/2136",
+  "Dblpidxdgad": "83/3603",
+  "Dblpjgxggih": "96/6687",
+  "Dblpvxmirkoviroli": "v/MirkoViroli",
+  "Dblpwxtimothywood": "w/TimothyWood"
+ }
+}

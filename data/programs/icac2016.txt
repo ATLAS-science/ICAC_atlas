@@ -1,0 +1,60 @@
+# ICAC 2016
+# source: https://dblp.org/ (conf/icac/2016)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the IEEE and ACM proceedings; 2013 and 2014 against the programme of USENIX): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# The book also holds the workshops held with the conference; they are left out here.
+# front matter, not a paper: In Memoriam: Karsten Schwan
+# programme: https://web.archive.org/web/20170805005507/http://icac2016.uni-wuerzburg.de/program/ (read 2026-12-21)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 29 papers of the proceedings placed in their sessions, 0 talks only in the programme, 10 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynote | Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}
+@keynote ROSETTA: The Challenge of Escorting a Comet and Landing on Its Surface | Klaus Schilling {Klaus Schilling Dblphdxdjhc}
+@session Keynote | Holger Giese {Holger Giese Dblpbdxbdei}
+@keynote Addressing Assurance for Self-Adaptive Systems in the Face of Uncertainty | Betty H. C. Cheng {Betty H. C. Cheng Dblpjdxceea}
+@session Infrastructure for Autonomic Computing | Christopher Stewart {Christopher Stewart Dblpjjxbhji}
+NetKV: Scalable, Self-Managing, Load Balancing as a Network Function | Wei Zhang {Wei Zhang Dblpbaxeggbyfc}; Timothy Wood {Timothy Wood Dblpwxtimothywood}; Jinho Hwang {Jinho Hwang Dblpgixecf}
+FESAS IDE: An Integrated Development Environment for Autonomic Computing | Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}; Felix Maximilian Roth {Felix Maximilian Roth Dblpbfgxfhia}; Christian Becker {Christian Becker Dblpbxchristianbecker}; Markus Weckesser {Markus Weckesser Dblpbhexjcfg}; Malte Lochau {Malte Lochau Dblpccxdeee}; Andy Schürr {Andy Schürr Dblpsxandyschurr}
+On Efficiency and Scalability of Software-Defined Infrastructure for Adaptive Applications | Nasim Beigi Mohammadi {Nasim Beigi Mohammadi Dblpbcjxbaef}; Hamzeh Khazaei {Hamzeh Khazaei Dblpjexjjec}; Mark Shtern {Mark Shtern Dblpiixeaei}; Cornel Barna {Cornel Barna Dblpjdxfbgb}; Marin Litoiu {Marin Litoiu Dblpffxiih}
+Adaptive Block and Batch Sizing for Batched Stream Processing System | Quan Zhang {Quan Zhang Dblpagxccedyb}; Yang Song {Yang Song Dblpcexeehayf}; Ramani Routray {Ramani Routray Dblpcbxfiif}; Weisong Shi {Weisong Shi Dblpsxweisongshi}
+@session Data Parallelism | Robert Birke {Robert Birke Dblpajxceji}
+Prophet: Scheduling Executors with Time-Varying Resource Demands on Data-Parallel Computation Frameworks | Guoyao Xu {Guoyao Xu Dblpbebxffjd}; Cheng-Zhong Xu {Cheng-Zhong Xu Dblpbibxchgfyb}; Song Jiang {Song Jiang Dblpaixcdhyb}
+Hadoop Performance Self-Tuning Using a Fuzzy-Prediction Approach | Gil Jae Lee {Gil Jae Lee Dblpbigxbbdj}; José A. B. Fortes {José A. B. Fortes Dblpjxjoseabfortes}
+ChEsS: Cost-Effective Scheduling Across Multiple Heterogeneous Mapreduce Clusters | Nikos Zacheilas {Nikos Zacheilas Dblpbgaxbabj}; Vana Kalogeraki {Vana Kalogeraki Dblpkxvanakalogeraki}
+@session Keynote | Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}
+@keynote Building Autonomic Systems for IT Service Management | Yixin Diao {Yixin Diao Dblpeixghbj}
+@session Optimizing Clouds | Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}
+A Distributed Framework for Carbon and Cost Aware Geographical Job Scheduling in a Hybrid Data Center Infrastructure | A. Hasan Mahmud {A. Hasan Mahmud Dblpbdfxbefi}; S. S. Iyengar {S. S. Iyengar Dblpixssitharamaiyengar}
+Autonomic Resource Management for Optimized Power and Performance in Multi-tenant Clouds | Selome Kostentinos Tesfatsion {Selome Kostentinos Tesfatsion Dblpbicxjgei}; Eddie Wadbro {Eddie Wadbro Dblpbexdejh}; Johan Tordsson {Johan Tordsson Dblpadxcfec}
+Effective Capacity Modulation as an Explicit Control Knob for Public Cloud Profitability | Cheng Wang {Cheng Wang Dblpfexcagcybe}; Bhuvan Urgaonkar {Bhuvan Urgaonkar Dblpgbxgeda}; Aayush Gupta {Aayush Gupta Dblpccxeifb}; Lydia Y. Chen {Lydia Y. Chen Dblpjdxcijg}; Robert Birke {Robert Birke Dblpajxceji}; George Kesidis {George Kesidis Dblphjxffhb}
+Solution Biasing for Optimized Cloud Workload Placement | Asser N. Tantawi {Asser N. Tantawi Dblpfhxcbbg}
+Optimizing Failure Prediction to Maximize Availability | Igor Kaitovic {Igor Kaitovic Dblpbgxhjag}; Miroslaw Malek {Miroslaw Malek Dblpmxmiroslawmalek}
+@session Virtual Machines | Timothy Wood {Timothy Wood Dblpwxtimothywood}
+Augmenting Elasticity Controllers for Improved Accuracy | Navaneeth Rameshan {Navaneeth Rameshan Dblpdixiehd}; Ying Liu {Ying Liu Dblpjbxbbcyi}; Leandro Navarro {Leandro Navarro Dblpnxlnavarrom}; Vladimir Vlassov {Vladimir Vlassov Dblpehxbdig}
+HyperLink: Virtual Machine Introspection and Memory Forensic Analysis without Kernel Source Code | Jidong Xiao {Jidong Xiao Dblpbbjxhgfe}; Lei Lu {Lei Lu Dblpegxbea}; Haining Wang {Haining Wang Dblpibxeadgyb}; Xiaoyun Zhu {Xiaoyun Zhu Dblpaaxgdhd}
+@session Doctoral Symposium | Christian Becker {Christian Becker Dblpbxchristianbecker}
+Sharing Devices between Applications with Autonomic Conflict Management | Rania Ben Hadj {Rania Ben Hadj Dblpbigxbcec}; Stéphanie Chollet {Stéphanie Chollet Dblpabxddfi}; Philippe Lalanda {Philippe Lalanda Dblpdexefab}; Catherine Hamon {Catherine Hamon Dblpchxdghc}
+Self-Aware Model-Driven Pervasive Systems | Eva Gerbert-Gaillard {Eva Gerbert-Gaillard Dblpbhaxadeg}; Philippe Lalanda {Philippe Lalanda Dblpdexefab}
+@session Keynote | Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}
+@keynote Cyber-Physical Control of Road Freight Transport | Karl Henrik Johansson {Karl Henrik Johansson Dblpibxddcd}
+@session Dealing with Uncertainties | Dario Pompili {Dario Pompili Dblpehxdcbc}
+An Evaluation of Two Trust-Based Autonomic/Organic Grid Computing Systems for Volunteer-Based Distributed Rendering | Jan Kantert {Jan Kantert Dblpbebxgaeg}; Christian Reinbold {Christian Reinbold Dblpbigxbccg}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}
+Efficient Decision-Making under Uncertainty for Proactive Self-Adaptation | Gabriel A. Moreno {Gabriel A. Moreno Dblpbaxefid}; Javier Cámara {Javier Cámara Dblpbdxcihc}; David Garlan {David Garlan Dblpabxccab}; Bradley R. Schmerl {Bradley R. Schmerl Dblpbfxdefd}
+A Probabilistic Approach to Autonomic Security Management | Stefano Iannucci {Stefano Iannucci Dblpbgxidcg}; Sherif Abdelwahed {Sherif Abdelwahed Dblpaxsherifabdelwahed}
+Dealing with Unforeseen Situations in the Context of Self-Adaptive Urban Traffic Control: How to Bridge the Gap | Anthony Stein {Anthony Stein Dblpbegxficf}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Dominik Rauh {Dominik Rauh Dblpbhhxhcfc}; Jörg Hähner {Jörg Hähner Dblpejxefid}
+Sprint Ability: How Well Does Your Software Exploit Bursts in Processing Capacity? | Nathaniel Morris {Nathaniel Morris Dblpbgexgceg}; Siva Meenakshi Renganathan {Siva Meenakshi Renganathan Dblpbiexbhag}; Christopher Stewart {Christopher Stewart Dblpjjxbhji}; Robert Birke {Robert Birke Dblpajxceji}; Lydia Y. Chen {Lydia Y. Chen Dblpjdxcijg}
+@session Measurements and Detections | Sherif Abdelwahed {Sherif Abdelwahed Dblpaxsherifabdelwahed}
+Adaptive Power Profiling for Many-Core HPC Architectures | Jaimie Kelley {Jaimie Kelley Dblpbdjxbdeb}; Christopher Stewart {Christopher Stewart Dblpjjxbhji}; Devesh Tiwari {Devesh Tiwari Dblphgxjaid}; Saurabh Gupta {Saurabh Gupta Dblpagxfiedyc}
+Autonomic Parallelism and Thread Mapping Control on Software Transactional Memory | Naweiluo Zhou {Naweiluo Zhou Dblpbifxhfdb}; Gwenaël Delaval {Gwenaël Delaval Dblpgaxfjcc}; Bogdan Robu {Bogdan Robu Dblphexibde}; Éric Rutten {Éric Rutten Dblpjhxbcdg}; Jean-François Méhaut {Jean-François Méhaut Dblpgdxebdd}
+PInfer: Learning to Infer Concurrent Request Paths from System Kernel Events | Hongteng Xu {Hongteng Xu Dblpdixbaibg}; Xia Ning {Xia Ning Dblpcixbhbh}; Hui Zhang {Hui Zhang Dblpzxhuizhangaaac}; Junghwan Rhee {Junghwan Rhee Dblpchxfjdc}; Guofei Jiang {Guofei Jiang Dblpehxeecc}
+Real-Time Epileptic Seizure Detection from EEG Signals via Random Subspace Ensemble Learning | Mohammad-Parsa Hosseini {Mohammad-Parsa Hosseini Dblpbigxbbei}; Abolfazl Hajisami {Abolfazl Hajisami Dblpdgxjhgj}; Dario Pompili {Dario Pompili Dblpehxdcbc}
+@session Posters |
+Autonomous Function Composition and Evolution for Adaptive Information Network | Shunji Okamoto {Shunji Okamoto Dblpbfjxhcha}; Naoki Wakamiya {Naoki Wakamiya Dblpdexccgj}
+Exploiting Fuzzy Clustering and Case-Based Reasoning for Autonomic Managers | Cynthia Khan {Cynthia Khan Dblpbigxbcgh}; Malik Jahan Khan {Malik Jahan Khan Dblphdxhgee}
+Fungus Detection System | Muhammad Waseem Tahir {Muhammad Waseem Tahir Dblpbigxbbjd}; Nayyer Abbas Zaidi {Nayyer Abbas Zaidi Dblpbehxjjfh}; Roland Blank {Roland Blank Dblpbiixghji}; Poornachandra Papireddy Vinayaka {Poornachandra Papireddy Vinayaka Dblpbigxbcbc}; Walter Lang {Walter Lang Dblpdjxghbh}
+Towards Autonomic Intrusion Response Systems | Stefano Iannucci {Stefano Iannucci Dblpbgxidcg}; Sherif Abdelwahed {Sherif Abdelwahed Dblpaxsherifabdelwahed}
+A Runtime Framework for Machine-Augmented Software Design Using Unsupervised Self-Learning | Roberto Rodrigues Filho {Roberto Rodrigues Filho Dblpbghxiaad}; Barry Porter {Barry Porter Dblpfjxebga}
+Self-Adaptive Capacity Controller: A Reinforcement Learning Approach | Luis Tomás {Luis Tomás Dblpabxbhbd}; Seyed Saeid Masoumzadeh {Seyed Saeid Masoumzadeh Dblpcbxjejd}; Helmut Hlavacs {Helmut Hlavacs Dblpeixdaab}
+Early Work on Characterizing Performance Anomalies in Hadoop | Puja Gupta {Puja Gupta Dblpgaxccge}; Christopher Stewart {Christopher Stewart Dblpjjxbhji}
+Towards Dynamic Epistemic Learning of Actions in Autonomic Multi-agent Systems | Shuai Wang {Shuai Wang Dblpecxbfadybe}; Kaixin Hu {Kaixin Hu Dblpbigxbbgh}
+Demonstrating a Runtime Machine-Centric Emergent Software Architecture Framework | Roberto Rodrigues Filho {Roberto Rodrigues Filho Dblpbghxiaad}; Barry Porter {Barry Porter Dblpfjxebga}
+Autonomic Management of Pervasive Context | Colin Aygalinc {Colin Aygalinc Dblpbhaxabgi}; Eva Gerbert-Gaillard {Eva Gerbert-Gaillard Dblpbhaxadeg}; Germán Vega {Germán Vega Dblpajxcagc}; Philippe Lalanda {Philippe Lalanda Dblpdexefab}

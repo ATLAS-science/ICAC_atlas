@@ -1,0 +1,327 @@
+{
+ "year": 2014,
+ "source": "https://www.usenix.org/conference/icac14/technical-sessions",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Autonomic Computing and Its Applications",
+     "authors": [
+      "Daniel A. Menascé {Daniel A. Menascé Dblpmxdamenasce}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Autonomic Cloud Workload Optimization: Placement in OpenStack",
+     "authors": [
+      "Iqbal I. Mohomed",
+      "Asser N. Tantawi {Asser N. Tantawi Dblpfhxcbbg}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Xiaoyun Zhu {Xiaoyun Zhu Dblpaaxgdhd}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Machine Learning Solves Only Half of the Puzzle",
+     "authors": [
+      "Yuanyuan Zhou"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Model-Driven Management and Self-Adaptation",
+   "chairs": [
+    "Dilma Da Silva {Dilma Da Silva Dblpadxgegd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Storage Workload Isolation via Tier Warming: How Models Can Help",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Model-driven Elasticity and DoS Attack Mitigation in Cloud Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Integrating Adaptation Mechanisms Using Control Theory Centric Architecture Models: A Case Study",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Cloud Resource Management",
+   "chairs": [
+    "Christopher Stewart {Christopher Stewart Dblpjjxbhji}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ShuttleDB: Database-Aware Elasticity in the Cloud",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Matrix: Achieving Predictable Virtual Machine Performance in the Clouds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive, Model-driven Autoscaling for Cloud Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploring Graph Analytics for Cloud Troubleshooting",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Network and System Management",
+   "chairs": [
+    "Cristian Lumezanu {Cristian Lumezanu Dblpcdxdjja}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Inferring Origin Flow Patterns in Wi-Fi with Deep Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Guarded Modules: Adaptively Extending the VMM's Privilege Into the Guest",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Active Control of Memory for Java Virtual Machines and Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Is Your Web Server Suffering from Undue Stress due to Duplicate Requests?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Giuliano Casale {Giuliano Casale Dblpbgxcdgf}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Enterprise and Big Data Systems: Yesterday, Today, and Tomorrow",
+     "authors": [
+      "Lucy Cherkasova {Lucy Cherkasova Dblpiixebda}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "MBDS (Management of Big Data Systems) Panel",
+   "chairs": [
+    "Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}"
+   ],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Management of Big Data Systems",
+     "authors": [
+      "Lucy Cherkasova {Lucy Cherkasova Dblpiixebda}",
+      "Hubertus Franke {Hubertus Franke Dblpbhxdefd}",
+      "Alex Moundalexis",
+      "Christopher Stewart {Christopher Stewart Dblpjjxbhji}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "MBDS (Management of Big Data Systems) Track",
+   "chairs": [
+    "Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Model-Based Namespace Metadata Benchmark for HDFS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Combining Online & Offline Management for Big Data Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Enterprise Dynamic Thresholding System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "User-Centric Heterogeneity-Aware MapReduce Job Provisioning in the Public Cloud",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "SCPS (Self-Organizing Cyber-Physical Systems) Track",
+   "chairs": [
+    "Sokwoo Rhee {Sokwoo Rhee Dblpebxghi}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "SmartAmerica Challenge and Cyber-Physical Systems",
+     "authors": [
+      "Geoff Mulligan {Geoff Mulligan Dblpijxehdh}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Temporal Diversity of Water Efficiency to Make Data Center Less \"Thirsty\"",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Real-time Edge Analytics for Cyber Physical Systems using Compression Rates",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Optimizing Citizen-Centric Mobile Urban Sensing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Gait Recognition using Encodings with Flexible Similarity Metrics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Xiaohui Gu {Xiaohui Gu Dblpffxgiei}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Conquering Big Data with Spark and BDAS",
+     "authors": [
+      "Ion Stoica {Ion Stoica Dblpsxionstoica}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Scheduling, Pricing, and Incentive",
+   "chairs": [
+    "Evangelia Kalyvianaki {Evangelia Kalyvianaki Dblpfcxcghf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On-demand, Spot, or Both: Dynamic Resource Allocation for Executing Batch Jobs in the Cloud",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Real-Time Scheduling of Skewed MapReduce Jobs in Heterogeneous Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Colocation Demand Response: Why Do I Turn Off My Servers?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Resource and Workload Management",
+   "chairs": [
+    "Howie Huang {H. Howie Huang Dblpdjxfga}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Self-Tuning Intel Transactional Synchronization Extensions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CloudPowerCap: Integrating Power Budget and Resource Management across a Virtualized Server Cluster",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Comprehensive Resource Management Solution for Web-based Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PCP: A Generalized Approach to Optimizing Performance Under Power Constraints through Resource Management",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Energy in Data Centers",
+   "chairs": [
+    "Paolo Costa {Paolo Costa Dblpehxgbbj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Coordinating Liquid and Free Air Cooling with Workload Allocation for Data Center Power Minimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Managing Green Datacenters Powered by Hybrid Renewable Energy Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "WattValet: Heterogenous Energy Storage Management in Data Centers for Improved Power Capping",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaaxgdhd": "00/6373",
+  "Dblpadxgegd": "03/6463",
+  "Dblpbgxcdgf": "16/2365",
+  "Dblpbhxdefd": "17/3453",
+  "Dblpcdxdjja": "23/3990",
+  "Dblpdjxfga": "39/560",
+  "Dblpebxghi": "41/678",
+  "Dblpehxgbbj": "47/6119",
+  "Dblpfcxcghf": "52/2675",
+  "Dblpffxgiei": "55/6848",
+  "Dblpfhxcbbg": "57/2116",
+  "Dblpiixebda": "88/4130",
+  "Dblpijxehdh": "89/4737",
+  "Dblpjjxbhji": "99/1798",
+  "Dblpmxdamenasce": "m/DAMenasce",
+  "Dblpsxionstoica": "s/IonStoica",
+  "Dblpsxkarstenschwan": "s/KarstenSchwan"
+ }
+}

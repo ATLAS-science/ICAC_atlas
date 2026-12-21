@@ -1,0 +1,380 @@
+{
+ "year": 2013,
+ "source": "https://www.usenix.org/conference/icac13/technical-sessions",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Xiaoyun Zhu {Xiaoyun Zhu Dblpaaxgdhd}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Perspectives on Virtualized Resource Management",
+     "authors": [
+      "Carl Waldspurger"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cloud Management",
+   "chairs": [
+    "Jia Rao {Jia Rao Dblpdixgbi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Application Placement and Demand Distribution in a Global Elastic Cloud: A Unified Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "To Reserve or Not to Reserve: Optimal Online Multi-Instance Acquisition in IaaS Clouds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Elasticity in Cloud Computing: What It Is, and What It Is Not",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "K-Scope: Online Performance Tracking for Dynamic Cloud Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "System Resource Management",
+   "chairs": [
+    "Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Adaptive Performance-Aware Distributed Memory Caching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Processor Heterogeneity in Interactive Services",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomic Management of Dynamically Partially Reconfigurable FPGA Architectures Using Discrete Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FMEM: A Fine-grained Memory Estimator for MapReduce Jobs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Virtual Machine Management",
+   "chairs": [
+    "Ming Zhao {Ming Zhao Dblpzxmingzhaoc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "AGILE: Elastic Distributed Resource Scaling for Infrastructure-as-a-Service",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PACMan: Performance Aware Virtual Machine Consolidation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Working Set-based Physical Memory Ballooning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Coriolis: Scalable VM Clustering in Clouds",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Calton Pu {Calton Pu Dblppxcaltonpu}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Recent Advances on Structured Data and the Web",
+     "authors": [
+      "Alon Halevy"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "MapReduce Workloads and Key-Value Stores",
+   "chairs": [
+    "Christopher Stewart {Christopher Stewart Dblpjjxbhji}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "iShuffle: Improving Hadoop Performance with Shuffle-on-Write",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AUTOPLACER: Scalable Self-Tuning Data Placement in Distributed Key-value Stores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Information Passing for Early State Pruning in MapReduce Data Processing Workflows",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Management of Big Data Systems Track",
+   "chairs": [
+    "Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}",
+    "Vanish Talwar {Vanish Talwar Dblpfjxdfba}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "To Auto Scale or Not to Auto Scale",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Big Data Exploration Via Automated Orchestration of Analytic Workflows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ThroughputScheduler: Learning to Schedule on Heterogeneous Hadoop Clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Real-Time User-Centric Management of Time-Intensive Analytics Using Convergence of Local Functions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "AutoTune: Optimizing Execution Concurrency and Resource Usage in MapReduce Workflows",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Self-Aware Internet of Things Track",
+   "chairs": [
+    "Levent Gürgen {Levent Gürgen Dblpfbxeafi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Self-healing and Optimizing of the HIP-based M2M Overlay Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Between Neighbors: Neighbor Discovery Analysis in EH-IoTs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards a Generic Architecture and Methodology for Multi-goal, Highly-distributed and Dynamic Autonomic Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning Deployment Trade-offs for Self-Optimization of Internet of Things Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Management of Big Data Systems Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Management of Big Data Systems",
+     "authors": [
+      "Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan} [moderator]",
+      "Vanish Talwar {Vanish Talwar Dblpfjxdfba} [moderator]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ph.D. Forum",
+   "chairs": [
+    "Rean Griffith {Rean Griffith Dblpdcxgajb}"
+   ],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Agent-based Autonomic Cloud Computing Infrastructure",
+     "authors": [
+      "Daniela Loreti {Daniela Loreti Dblpbfbxicfd}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Application Performance Driven Auto-Tuning of Resource Control",
+     "authors": [
+      "Lei Lu {Lei Lu Dblpegxbea}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Toward Automating Disk Power Savings with Performance Guarantees",
+     "authors": [
+      "Feng Yan {Feng Yan Dblpgcxdjgayb}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "A Framework for Engineering Self-Adaptive Systems",
+     "authors": [
+      "Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Self-adaptive Parallelism Mapping in Dynamic Environments",
+     "authors": [
+      "Murali Emani {Murali Emani Dblpbchxjfje}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Opportunities for Autonomic Behavior in Mobile Cloud Computing",
+     "authors": [
+      "Dilma Da Silva {Dilma Da Silva Dblpadxgegd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Self-Protect/Self-Healing",
+   "chairs": [
+    "Xiaohui Gu {Xiaohui Gu Dblpffxgiei}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Autonomic Fail-over for a Software-Defined Container Computer Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fault Management in Map-Reduce Through Early Detection of Anomalous Nodes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reliability and Timeliness Analysis of Fault-tolerant Distributed Publish/Subscribe Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mitigating Anonymity Challenges in Automated Testing and Debugging Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scheduling",
+   "chairs": [
+    "Yuxiong He {Yuxiong He Dblpfaxbhe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Zoolander: Efficiently Meeting Very Strict, Low-Latency SLOs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Preemptive ReduceTask Scheduling for Fair and Fast Job Completion",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "QoS-Aware Admission Control in Heterogeneous Datacenters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance Inconsistency in Large Scale Data Processing Clusters",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Power/Temperature-Aware Management",
+   "chairs": [
+    "Anders Robertsson {Anders Robertsson Dblpgjxcceh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Temperature Aware Workload Management in Geo-distributed Datacenters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Power-Aware Throughput Control for Database Management Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Wireless Inference-based Notification (WIN) without Packet Decoding",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaaxgdhd": "00/6373",
+  "Dblpadxgegd": "03/6463",
+  "Dblpbaxdcah": "10/3207",
+  "Dblpbchxjfje": "127/9594",
+  "Dblpbdaxjhbf": "130/9715",
+  "Dblpbfbxicfd": "151/8253",
+  "Dblpdcxgajb": "32/6091",
+  "Dblpdixgbi": "38/618",
+  "Dblpegxbea": "46/140",
+  "Dblpfaxbhe": "50/174",
+  "Dblpfbxeafi": "51/4058",
+  "Dblpffxgiei": "55/6848",
+  "Dblpfjxdfba": "59/3510",
+  "Dblpgcxdjgayb": "62/3960-1",
+  "Dblpgjxcceh": "69/2247",
+  "Dblpjjxbhji": "99/1798",
+  "Dblpkxsamuelkounev": "k/SamuelKounev",
+  "Dblppxcaltonpu": "p/CaltonPu",
+  "Dblpsxkarstenschwan": "s/KarstenSchwan",
+  "Dblpzxmingzhaoc": "z/MingZhao2"
+ }
+}

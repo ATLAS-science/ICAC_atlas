@@ -1,0 +1,55 @@
+# ICAC 2017
+# source: https://dblp.org/ (conf/icac/2017)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the IEEE and ACM proceedings; 2013 and 2014 against the programme of USENIX): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# The book also holds the workshops held with the conference; they are left out here.
+# programme: https://web.archive.org/web/20171118225058/http://icac2017.ece.ohio-state.edu/program/program/ (read 2026-12-21)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 28 papers of the proceedings placed in their sessions, 3 talks only in the programme, 8 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+Soft-Goal Approximation Context Awareness of Goal-Driven Self-Adaptive Systems | Aurelien Vialon {Aurelien Vialon Dblpcaexdghf}; Kenji Tei {Kenji Tei Dblpgixdedf}; Samir Aknine {Samir Aknine Dblpgixbche}
+@session Keynotes | 
+@keynote The Role of models@run.time in Autonomic Systems: Keynote | Nelly Bencomo {Nelly Bencomo Dblpjgxggih}
+@keynote Smart Columbus Update | Mark Patton {Mark Patton Dblpdgxegig}
+@keynote Connected and Automated Vehicles: The Future of Surface Transportation? | Ragunathan Rajkumar {Ragunathan Rajkumar Dblpbgxdg}
+@keynote Building Warehouse-scale Computers | John Wilkes {John Wilkes Dblpwxjohnwilkes}
+@session Self-Managing Platforms for Data Processing | Zichen Xu {Zichen Xu Dblpfhxhjjcyb}
+Social Fusion: Integrating Twitter and Instagram for Event Monitoring | Prasanna Giridhar {Prasanna Giridhar Dblpbfaxhaeg}; Shiguang Wang {Shiguang Wang Dblpbddxdifa}; Tarek F. Abdelzaher {Tarek F. Abdelzaher Dblpaxtarekfabdelzaher}; Md. Tanvir Al Amin {Md. Tanvir Al Amin Dblpfbxhiib}; Lance M. Kaplan {Lance M. Kaplan Dblpehxebah}
+Self-Corrective Dynamic Networks via Decentralized Reverse Computations | Evangelos Pournaras {Evangelos Pournaras Dblpdcxdhff}; Jovan Nikolic {Jovan Nikolic Dblpbjjxhbbc}
+Self-Tuning Resource Demand Estimation | Johannes Grohmann {Johannes Grohmann Dblpcaexdidf}; Nikolas Herbst {Nikolas Herbst Dblpbdaxeaie}; Simon Spinner {Simon Spinner Dblpbfxihdb}; Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}
+ExpREsS: EneRgy Efficient Scheduling of Mixed Stream and Batch Processing Workloads | Stathis Maroulis {Stathis Maroulis Dblpbjexhhed}; Nikos Zacheilas {Nikos Zacheilas Dblpbgaxbabj}; Vana Kalogeraki {Vana Kalogeraki Dblpkxvanakalogeraki}
+Wide-Area Spark Streaming: Automated Routing and Batch Sizing | Wenxin Li {Wenxin Li Dblpccxcabayb}; Di Niu {Di Niu Dblpicxejfdyc}; Yinan Liu {Yinan Liu Dblpadxfgai}; Shuhao Liu {Shuhao Liu Dblpbcjxbacfyb}; Baochun Li {Baochun Li Dblplxbaochunli}
+@session Candidates for the Karsten Schwan Best Paper Award | Christopher Stewart {Christopher Stewart Dblpjjxbhji}
+AccStream: Accuracy-Aware Overload Management for Stream Processing Systems | Haiyang Sun {Haiyang Sun Dblphixfgcyd}; Robert Birke {Robert Birke Dblpajxceji}; Walter Binder {Walter Binder Dblpafxdgjf}; Mathias Björkqvist {Mathias Björkqvist Dblpgixidcc}; Lydia Y. Chen {Lydia Y. Chen Dblpjdxcijg}
+Hierarchical Self-Tuning of Concurrency and Resource Units in Data-Analytics Frameworks | Gil Jae Lee {Gil Jae Lee Dblpbigxbbdj}; José A. B. Fortes {José A. B. Fortes Dblpjxjoseabfortes}
+Efficient Utility-Driven Self-Healing Employing Adaptation Rules for Large Dynamic Architectures | Sona Ghahremani {Sona Ghahremani Dblpbjbxdbhb}; Holger Giese {Holger Giese Dblpbdxbdei}; Thomas Vogel {Thomas Vogel Dblpgdxffigyb}
+@session Autonomic Computing for Autonomous Systems | José A. B. Fortes {José A. B. Fortes Dblpjxjoseabfortes}
+Deep Learning with Edge Computing for Localization of Epileptogenicity Using Multimodal rs-fMRI and EEG Big Data | Mohammad-Parsa Hosseini {Mohammad-Parsa Hosseini Dblpbigxbbei}; Tuyen X. Tran {Tuyen X. Tran Dblpbddxeifb}; Dario Pompili {Dario Pompili Dblpehxdcbc}; Kost V. Elisevich {Kost V. Elisevich Dblpfjxdehc}; Hamid Soltanian-Zadeh {Hamid Soltanian-Zadeh Dblpsxhamidsoltanianzadeh}
+Smartphone Radio Interface Management for Longer Battery Lifetime | Marco Brocanelli {Marco Brocanelli Dblpbebxfgif}; Xiaorui Wang {Xiaorui Wang Dblpbixfgdh}
+A Reinforcement Learning-Based Framework for the Generation and Evolution of Adaptation Rules | Tianqi Zhao {Tianqi Zhao Dblpbffxbjbh}; Wei Zhang {Wei Zhang Dblpbaxeggbye}; Haiyan Zhao {Haiyan Zhao Dblpcdxcgeeyb}; Zhi Jin {Zhi Jin Dblpccxdfbayb}
+Coverage Optimization with Connectivity Preservation for UAV Swarms Applying Chaotic Dynamics | Martin Rosalie {Martin Rosalie Dblpbefxfjaa}; Matthias R. Brust {Matthias R. Brust Dblpbxmatthiasrbrust}; Grégoire Danoy {Grégoire Danoy Dblphgxfadb}; Serge Chaumette {Serge Chaumette Dblpdixifj}; Pascal Bouvry {Pascal Bouvry Dblpbxpascalbouvry}
+Self-Aware Context in Smart Home Pervasive Platforms | Philippe Lalanda {Philippe Lalanda Dblpdexefab}; Eva Gerbert-Gaillard {Eva Gerbert-Gaillard Dblpbhaxadeg}; Stéphanie Chollet {Stéphanie Chollet Dblpabxddfi}
+@session Self-Driving Clouds | Xiaoyun Zhu {Xiaoyun Zhu Dblpaaxgdhd}
+ESP: A Machine Learning Approach to Predicting Application Interference | Nikita Mishra {Nikita Mishra Dblpbcxjdhh}; John D. Lafferty {John D. Lafferty Dblpegxgicd}; Henry Hoffmann {Henry Hoffmann Dblphxhenryhoffmann}
+DIAL: Reducing Tail Latencies for Cloud Applications via Dynamic Interference-aware Load Balancing | Seyyed Ahmad Javadi {Seyyed Ahmad Javadi Dblpbibxibbf}; Anshul Gandhi {Anshul Gandhi Dblpgcxcead}
+GOVERNOR: Smoother Stream Processing Through Smarter Backpressure | Xin Chen {Xin Chen Dblpcexbfbi}; Ymir Vigfusson {Ymir Vigfusson Dblpdbxbbgb}; Douglas M. Blough {Douglas M. Blough Dblpbxdmblough}; Fang Zheng {Fang Zheng Dblpcjxfadhyd}; Kun-Lung Wu {Kun-Lung Wu Dblpifxdfgg}; Liting Hu {Liting Hu Dblpbaxgegc}
+Network-Adaptive Scheduling of Data-Intensive Parallel Jobs with Dependencies in Clusters | Shaoqi Wang {Shaoqi Wang Dblpbfgxefgg}; Xiaobo Zhou {Xiaobo Zhou Dblpbdxgdjfyc}; Liqiang Zhang {Liqiang Zhang Dblpjgxfffgyc}; Changjun Jiang {Changjun Jiang Dblpdbxfjddyc}
+Reducing Power Use and Enabling Oversubscription in Multi-tenant Data Centers Using Local Price | Sulav Malla {Sulav Malla Dblpcadxicij}; Ken Christensen {Ken Christensen Dblpjgxihi}
+@session Infrastructure Building Blocks of Autonomic Computing | Nan Deng {Nan Deng Dblpdaxihhj}
+CoSmart: Coordinating Smartphone with Desktop Computer for Joint Energy Savings | Kuangyu Zheng {Kuangyu Zheng Dblpbeixbjgi}; Bruce Beitman {Bruce Beitman Dblpcaexdheg}; Xiaorui Wang {Xiaorui Wang Dblpbixfgdh}
+Multiverse: Easy Conversion of Runtime Systems into OS Kernels via Automatic Hybridization | Kyle C. Hale {Kyle C. Hale Dblpbdixjeed}; Conor Hetland {Conor Hetland Dblpbiaxifgb}; Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}
+MONAD: Self-Adaptive Micro-Service Infrastructure for Heterogeneous Scientific Workflows | Phuong Nguyen {Phuong Nguyen Dblphjxjigyc}; Klara Nahrstedt {Klara Nahrstedt Dblpefxdcce}
+Addressing Memory Pressure in Data-intensive Parallel Programs via Container Based Virtualization | Wei Chen {Wei Chen Dblpcxweichendi}; Jia Rao {Jia Rao Dblpdixgbi}; Xiaobo Zhou {Xiaobo Zhou Dblpbdxgdjfyc}
+@session Autonomic Computing in the Wild | Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}
+DARE: A Distributed Adaptation and Failure Recovery Framework for Software Systems | Emad Albassam {Emad Albassam Dblpbfaxdbhj}; Jason Porter {Jason Porter Dblpbjcxjjfb}; Hassan Gomaa {Hassan Gomaa Dblpfdxbdj}; Daniel A. Menascé {Daniel A. Menascé Dblpmxdamenasce}
+Adding Self-Improvement to an Autonomic Traffic Management System | Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}; Julian Otto {Julian Otto Dblpcaexdffj}; Felix Maximilian Roth {Felix Maximilian Roth Dblpbfgxfhia}; Alexander Frömmgen {Alexander Frömmgen Dblpbfaxfefc}; Christian Becker {Christian Becker Dblpbxchristianbecker}
+Vulnerabilities in Lagrange-Based DMPC in the Context of Cyber-Security | Pablo Velarde {Pablo Velarde Dblpbfgxicei}; José María Maestre {José María Maestre Dblphcxibec}; Hideaki Ishii {Hideaki Ishii Dblpehxgdch}; Rudy R. Negenborn {Rudy R. Negenborn Dblpfcxgeh}
+Understanding the Computational Requirements of Virtualized Baseband Units Using a Programmable Cloud Radio Access Network Testbed | Tuyen X. Tran {Tuyen X. Tran Dblpbddxeifb}; Ayman Younis {Ayman Younis Dblpcacxcbeg}; Dario Pompili {Dario Pompili Dblpehxdcbc}
+Ananke: A Q-Learning-Based Portfolio Scheduler for Complex Industrial Workflows | Shenjun Ma {Shenjun Ma Dblpcaexdhdf}; Alexey Ilyushkin {Alexey Ilyushkin Dblpbgfxcbaa}; Alexander Stegehuis {Alexander Stegehuis Dblpcaexdidg}; Alexandru Iosup {Alexandru Iosup Dblpifxceij}
+@session Posters |
+Selective Checkpointing for Minimizing Recovery Efforts of Smartphone Apps | Li Li {Li Li Dblpfdxcbijyge}; Yunhao Bai {Yunhao Bai Dblpcaexdgad}; Xiaorui Wang {Xiaorui Wang Dblpbixfgdh}; Mai Zheng {Mai Zheng Dblpehxdfdh}; Feng Qin {Feng Qin Dblpdbxdeii}
+Cache-Friendly Bitmap Compression on Symmetric Multiprocessors | Alexia Ingerson {Alexia Ingerson Dblpbigxfbdg}; David Chiu {David Chiu Dblpgexebb}; Jason Sawin {Jason Sawin Dblpcgxcjie}
+Elastic Nodes for the Internet of Things: A Middleware-Based Approach | Alwyn Burger {Alwyn Burger Dblpbiaxbhbd}; Christopher Cichiwskyj {Christopher Cichiwskyj Dblpbiaxbhbg}; Gregor Schiele {Gregor Schiele Dblpjhxefje}
+Exploring Fast Artistic Style Merging on Heterogenous Architecture | Peian Wang {Peian Wang Dblpcaexdhfi}; Jinyun Gu {Jinyun Gu Dblpcaexdhhd}; Zichen Xu {Zichen Xu Dblpfhxhjjcyb}
+Towards Autonomous Depth Perception for Surveillance in Real World Environments | Gayatri M. Behara {Gayatri M. Behara Dblpcaexdfji}; Vamsy P. Chodavarapu {Vamsy P. Chodavarapu Dblpjgxbahjf}
+Management of QoS-oriented Adaptation in Automobile Cruise Control Systems | Arun Adiththan {Arun Adiththan Dblpbcgxcfag}; Kaliappa Ravindran {Kaliappa Ravindran Dblpdbxfeai}; S. Ramesh {S. Ramesh Dblprxsramesh}
+Switching ZooKeeper's Consensus Protocol at Runtime | Alexander Frömmgen {Alexander Frömmgen Dblpbfaxfefc}; Stefan Haas {Stefan Haas Dblpefxcdjj}; Martin Pfannemüller {Martin Pfannemüller Dblpbigxbbfb}; Boris Koldehofe {Boris Koldehofe Dblpcfxecab}

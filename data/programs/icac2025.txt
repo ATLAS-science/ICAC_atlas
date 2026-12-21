@@ -1,0 +1,68 @@
+# ACSOS 2025
+# source: https://dblp.org/ (conf/acsos/2025, conf/acsos/2025c)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the IEEE and ACM proceedings; 2013 and 2014 against the programme of USENIX): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# The book also holds the workshops held with the conference; they are left out here.
+# programme: https://2025.acsos.org/program/program-acsos-2025/ (read 2026-12-21)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 39 papers of the proceedings placed in their sessions, 6 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Tutorials | 
+@talk Complex systems, self-organisation, and simulation | Simon Dobson {Simon Dobson Dblpdxsimonadobson}
+@talk From Bio-Inspired Computing Back to Computing-Inspired Biology | Melanie Heck {Melanie Heck Dblpcchxhcee}; Stefan Fischer {Stefan Fischer Dblpfxstefanfischer}; Christian Becker {Christian Becker Dblpbxchristianbecker}
+@session Keynote | Ada Diaconescu {Ada Diaconescu Dblphfxbegb}
+@keynote Trustworthy Federated Learning Systems | Lydia Y. Chen {Lydia Y. Chen Dblpjdxcijg}
+@session Swarm Intelligence and Collective Behavior | Elsy Kaddoum {Elsy Kaddoum Dblpfexccjc}
+A Field-Based Approach for Runtime Replanning in Swarm Robotics Missions | Gianluca Aguzzi {Gianluca Aguzzi Dblpcjexedbe}; Martina Baiardi {Martina Baiardi Dblpdfgxefif}; Angela Cortecchia {Angela Cortecchia Dblpdjcxgefc}; Branko Miloradovic {Branko Miloradovic Dblpbjfxbeaf}; Alessandro Papadopoulos {Alessandro V. Papadopoulos Dblpjcxjfjg}; Danilo Pianini {Danilo Pianini Dblpdfxjaie}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}
+Swarmalators with Discrete-Time Coupling: Which Step Size to Choose? | Udo Schilcher {Udo Schilcher Dblpecxcgjf}; Marcus Schref {Marcus Schref Dblpecaxjhhg}; Christian Bettstetter {Christian Bettstetter Dblpgfxfaid}
+FLAg-SwaP: Distributed Federated Learning Aggregation using Particle Swarm-based Placement | Amir Ali Pour {Amir Ali Pour Dblpdbixiebh}; Sadra Bekrani {Sadra Bekrani Dblpeafxgbgc}; Laya Samizadeh {Laya Samizadeh Dblpeafxhacj}; Julien Gascon-Samson {Julien Gascon-Samson Dblpbdjxaefa}
+@session Posters and Demos | 
+Reducing Onboard Power Consumption in CubeSats via Adaptive Telemetry and Monitoring | Christoforos Vasilakis {Christoforos Vasilakis Dblpdgexcjdi}; Alexandros Tsagkaropoulos {Alexandros Tsagkaropoulos Dblpdgexdaaf}; Angelos Motsios {Angelos Motsios Dblpebexdjee}; Panagiotis Karathanasis {Panagiotis Karathanasis Dblpecaxijja}; Christos Tsigkanos {Christos Tsigkanos Dblpbefxeaci}; Dionysios I. Reisis {Dionysios I. Reisis Dblpejxcccj}
+Towards Verification of Autonomous Machine Learning Systems On-Board Spacecraft | Evgenios Tsigkanos {Evgenios Tsigkanos Dblpdeaxacjb}; Giannis Panagiotopoulos {Giannis Panagiotopoulos Dblpecaxijjb}; Alexander Klaser {Alexander Klaser Dblpecaxjhhd}; Adrian Leu {Adrian Leu Dblphjxebdf}; Mathieu Bernou {Mathieu Bernou Dblpdddxadhc}; Christos Tsigkanos {Christos Tsigkanos Dblpbefxeaci}
+Unified Architecture for Expectations in Adaptive Agents | John R. E. Mills {John R. E. Mills Dblpecaxijih}; Peter R. Lewis {Peter R. Lewis Dblpcexeeia}
+Using Modern Agent Toolkits with Logical Agents | Nathan Lloyd {Nathan Lloyd Dblpdgfxchad}; Peter R. Lewis {Peter R. Lewis Dblpcexeeia}
+A Run-Time Verification Toolkit for Self-Adaptive Systems Supporting Dynamic Model Changes | Ryuichi Iida {Ryuichi Iida Dblpecaxjfch}; Keiichiro Oishi {Keiichiro Oishi Dblpcbexaicc}; Hiroyuki Nakagawa {Hiroyuki Nakagawa Dblphfxgief}
+Sunsift: Solar-Powered Intelligent Sensing Through Informative Sample Selection | Shayan Gerami {Shayan Gerami Dblpecaxjhaa}; Sepehr Tabrizchi {Sepehr Tabrizchi Dblpbidxijgh}; Omer Kurkutlu {Omer Kurkutlu Dblpeafxfaeb}; Rebati Raman Gaire {Rebati Raman Gaire Dblpdbhxgife}; Arman Roohi {Arman Roohi Dblpbgbxibac}
+@session Doctoral Symposium | Ilias Gerostathopoulos {Ilias Gerostathopoulos Dblpbdaxejfj}; Gabriel A. Moreno {Gabriel A. Moreno Dblpbaxefid}
+Cognitive Agents in the Field: A Hybrid Approach Between Agent-Oriented and Aggregate Computation | Martina Baiardi {Martina Baiardi Dblpdfgxefif}
+Adaptive Defense Mechanisms Against Dynamic Poisoning Attacks in Decentralized Federated Learning | Chenyu Hu {Chenyu Hu Dblpcdbxeihj}; Kenji Tei {Kenji Tei Dblpgixdedf}
+Preventing Consent Violations Due to Self-Adaptation at Runtime in Self-Adaptive Systems that Process Personal Data | Paul-Andrei Dragan {Paul-Andrei Dragan Dblpdcexjhcf}; Klaus Pohl {Klaus Pohl Dblppxklauspohl}
+Improving Adaptability in Agents Through Popperian Expectations | John R. E. Mills {John R. E. Mills Dblpecaxijih}; Peter R. Lewis {Peter R. Lewis Dblpcexeeia}
+Open Multi-Scale Self-Explanations for Complex Cyber-Physical Systems | Samuel Reyd {Samuel Reyd Dblpddexaiic}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Jean-Louis Dessalles {Jean-Louis Dessalles Dblpbgxdide}
+Towards Flexible and Integrative Centralized Planning in Self-Adaptive Systems | Pia Schweizer {Pia Schweizer Dblpdjcxgfdb}; Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}
+Development and Evaluation of Self-Organizing Models for Applications in Energy Networks | Kristina Wogatai {Kristina Wogatai Dblpceexiagj}; Wilfried Elmenreich {Wilfried Elmenreich Dblpfbxhf}
+@keynote Doctoral symposium keynote | David Garlan {David Garlan Dblpabxccab}
+@session Vision Papers | Christos Tsigkanos {Christos Tsigkanos Dblpbefxeaci}
+A Reflective Architecture for LLM-Based Systems | Parisa Salmani {Parisa Salmani Dblpdiixhcgj}; Peter R. Lewis {Peter R. Lewis Dblpcexeeia}
+How Much Does it Cost to Adapt a System? | David J. M. Cavalcanti {David J. M. Cavalcanti Dblpbcixfcdb}; Nelson S. Rosa {Nelson S. Rosa Dblprxnelsonsoutorosa}; Wellison R. M. Santos {Wellison R. M. Santos Dblpdbexbbcb}
+@session Artifacts | Christos Tsigkanos {Christos Tsigkanos Dblpbefxeaci}
+AEROGRAM: Adaptive Environment & Rerouting Optimiser with GMM-Augmented LSTM Airspace Model | Cristian-Augustin Susanu {Cristian-Augustin Susanu Dblpecaxjafh}; Claudia Raibulet {Claudia Raibulet Dblpgjxdged}; Ilias Gerostathopoulos {Ilias Gerostathopoulos Dblpbdaxejfj}
+A Customizable Wrapper for Domain-Grounded and Well-Informed Use of Large Language Models in Existing Artifacts | Jialong Li {Jialong Li Dblpcafxjheiyb}; Yusei Ishimizu {Yusei Ishimizu Dblpdicxejih}; Takuto Yamauchi {Takuto Yamauchi Dblpcigxdbji}; Mingyue Zhang {Mingyue Zhang Dblpbchxcbefyc}
+HS-ims: A Platform for Human-Swarm Interactive Music Systems | Pedro Pablo Lucas {Pedro Pablo Lucas Dblpcfaxfbdi}; Alexander Szorkovszky {Alexander Szorkovszky Dblpdccxccbc}; Stefano Fasciani {Stefano Fasciani Dblpbfjxedci}; Kyrre Glette {Kyrre Glette Dblpacxebgh}
+Comprehensible Self-Aware Behavioral Programming | Tom Felber {Tom Felber Dblpdjdxffcj}; Sebastian Götz {Sebastian Götz Dblpifxibje}
+FedLAD: A Modular and Adaptive Testbed for Federated Log Anomaly Detection | Yihan Liao {Yihan Liao Dblpdgixgefg}; Jacky Keung {Jacky Keung Dblpigxhifd}; Zhenyu Mao {Zhenyu Mao Dblpcaxgaih}; Jingyu Zhang {Jingyu Zhang Dblpjcxdghc}; Jialong Li {Jialong Li Dblpcafxjheiyb}
+@session Keynote | Peter R. Lewis {Peter R. Lewis Dblpcexeeia}
+@keynote Towards Guaranteed AI Safety | Jun Sun
+@session Self-Adaptive Systems and Online Learning | Gabriel A. Moreno {Gabriel A. Moreno Dblpbaxefid}
+Neuro-Symbolic Causal Reasoning for Cautious Self-Adaptation Under Distribution Shifts | Christian Medeiros Adriano {Christian Medeiros Adriano Dblpfaxdicb}; Sona Ghahremani {Sona Ghahremani Dblpbjbxdbhb}; Finn Kaiser {Finn Kaiser Dblpecaxjbfc}; Holger Giese {Holger Giese Dblpbdxbdei}
+Antifragility via Online Learning and Monitoring: An IoT Case Study | Vincenzo Scotti {Vincenzo Scotti Dblpcebxaigayb}; Diego Perez-Palacin {Diego Perez-Palacin Dblpcgxhieb}; Valerio Brauzi {Valerio Brauzi Dblpebjxcbei}; Vincenzo Grassi {Vincenzo Grassi Dblpbixhadh}; Raffaela Mirandola {Raffaela Mirandola Dblpiaxbjb}
+Coordinated Online Reinforcement Learning for Self-Adaptive Systems Using Factored Q-Learning | Paul-Andrei Dragan {Paul-Andrei Dragan Dblpdcexjhcf}; Andreas Metzger {Andreas Metzger Dblpdcxcffi}; Klaus Pohl {Klaus Pohl Dblppxklauspohl}
+@session ACSOS Expert Panel | 
+@panel Uncertainty Interaction in Self-Adaptive and Self-organizing Systems | Javier Cámara {Javier Cámara Dblpbdxcihc} [moderator]; Alessandro V. Papadopoulos {Alessandro V. Papadopoulos Dblpjcxjfjg}; Lola Burgueño; David Garlan {David Garlan Dblpabxccab}
+@session ML and Autonomic Systems | Alessandro V. Papadopoulos {Alessandro V. Papadopoulos Dblpjcxjfjg}
+Uncertainty-Driven Monitoring for ML-Based Autonomic Systems | Vladimir Balditsyn {Vladimir Balditsyn Dblpecaxjaad}; Philippe Lalanda {Philippe Lalanda Dblpdexefab}; Germán Vega {Germán Vega Dblpajxcagc}; Stéphanie Chollet {Stéphanie Chollet Dblpabxddfi}
+Robust Communication Through Collective Adaptive Relay Schemes for Maritime Vessels | Martina Baiardi {Martina Baiardi Dblpdfgxefif}; Danilo Pianini {Danilo Pianini Dblpdfxjaie}; Ghassan Al-Falouji {Ghassan Al-Falouji Dblpcgexgdef}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+@session Keynote | Sven Tomforde {Sven Tomforde Dblpfixdiab}
+@keynote Towards a Life with BuddyAI for a Symbiotic Society of Humans and Next Generation AI | Satoshi Kurihara {Satoshi Kurihara Dblpiexcefj}
+@session Complex Systems Analysis and Modeling | Danilo Pianini {Danilo Pianini Dblpdfxjaie}
+Macro-Types in Multi-Scale Feedback Systems: A Conceptual Framework | Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Louisa Jane Di Felice {Louisa Jane Di Felice Dblpcegxdcca}; Patricia Mellodge {Patricia Mellodge Dblpbdbxgbcd}; Payam Zahadat {Payam Zahadat Dblphaxiffg}
+Online Self-Calibration for Agent-Based Modelling | Andrei-Bogdan Balcau {Andrei-Bogdan Balcau Dblpdjaxacae}; Stefan Sarkadi {Stefan Sarkadi Dblpcccxhidd}; Carmine Ventre {Carmine Ventre Dblpdaxgaij}
+Finding Relevant Causes in Complex Systems: a Generic Method Adaptable to Users and Contexts | Samuel Reyd {Samuel Reyd Dblpddexaiic}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Jean-Louis Dessalles {Jean-Louis Dessalles Dblpbgxdide}
+@session Coordination and Distributed Intelligence | Elia Henrichs {Elia Henrichs Dblpdahxegch}
+Less is More: An Analysis of Minimal Information Sharing on the Performance of Robot Swarms | Henry Hickson {Henry Hickson Dblpdhcxefga}; Suet Lee {Suet Lee Dblpddexdabi}; Simon Jones {Simon Jones Dblpjexcfjj}; Tom Didiot-Cook {Tom Didiot-Cook Dblpdhcxefjb}; Sabine Hauert {Sabine Hauert Dblpfexcch}; Alex Mavromatis {Alex Mavromatis Dblpecaxjeda}
+Empirical Expectations and Coordination Games | Nathan Lloyd {Nathan Lloyd Dblpdgfxchad}; Peter R. Lewis {Peter R. Lewis Dblpcexeeia}
+FedMAC: Federated Multi-Algorithm Clustering for Autonomic Systems | Erik Johannes Husom {Erik Johannes Husom Dblpdajxgcda}; Rustem Dautov {Rustem Dautov Dblpbdaxejfa}; Arda Goknil {Arda Goknil Dblpeexefcb}
+LLM-Guided Reconciliation for Explainable Robotic Path Planning: A Case Study | Subhajit Paul {Subhajit Paul Dblpbedxajci}; Ansuman Banerjee {Ansuman Banerjee Dblpedxbjij}
+@session System Management and Performance Optimization | Sona Ghahremani {Sona Ghahremani Dblpbjbxdbhb}
+Identifying Failure Root Causes for Cloud-Native Microservice Applications | Raphael Rouf {Raphael Rouf Dblpdgfxabcd}; Farhoud Jafari Kaleibar {Farhoud Jafari Kaleibar Dblpbihxdaie}; Marin Litoiu {Marin Litoiu Dblpffxiih}; Mohammadreza Rasolroveicy {Mohammadreza Rasolroveicy Dblpcgdxhebj}; Seema Nagar {Seema Nagar Dblpicxccbj}; Prateeti Mohapatra {Prateeti Mohapatra Dblpcfxbfhe}; Pranjal Gupta {Pranjal Gupta Dblpcfjxaeib}; Ian Watts {Ian Watts Dblpbjbxgccc}
+Render Cost Driven Caching for Object-Based Media | Paul Dean {Paul Dean Dblphhxddcb}; Rajiv Ramdhany {Rajiv Ramdhany Dblpihxgbfh}; Barry Porter {Barry Porter Dblpfjxebga}
+Towards Autonomous Goal Management: A Decision Theoretic Approach and Key Challenges | Ivo Fagundes David de Oliveira {Ivo Fagundes David de Oliveira Dblpcddxeade}; Verena Klös {Verena Klös Dblpbdbxgdai}
