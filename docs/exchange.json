@@ -787,18 +787,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:kenji-tei-dblpgixdedf",
-   "name": "Kenji Tei",
-   "aliases": [],
-   "dblp": [
-    "68/3435"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:kenji-yoshihira-dblpdixegh",
    "name": "Kenji Yoshihira",
    "aliases": [],
@@ -998,6 +986,18 @@
    "aliases": [],
    "dblp": [
     "49/4583"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kenji-tei-dblpgixdedf",
+   "name": "Kenji Tei",
+   "aliases": [],
+   "dblp": [
+    "68/3435"
    ],
    "orcid": "",
    "affiliations": [],
@@ -8148,18 +8148,6 @@
    "aliases": [],
    "dblp": [
     "118/9551"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:aurelien-vialon-dblpcaexdghf",
-   "name": "Aurelien Vialon",
-   "aliases": [],
-   "dblp": [
-    "204/3675"
    ],
    "orcid": "",
    "affiliations": [],
@@ -20562,18 +20550,6 @@
    "aliases": [],
    "dblp": [
     "202/8091"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
-   "id": "name:samir-aknine-dblpgixbche",
-   "name": "Samir Aknine",
-   "aliases": [],
-   "dblp": [
-    "68/1274"
    ],
    "orcid": "",
    "affiliations": [],
@@ -42569,35 +42545,13 @@
    "id": "icac2017:000",
    "edition": 14,
    "year": 2017,
-   "kind": "paper",
-   "title": "Soft-Goal Approximation Context Awareness of Goal-Driven Self-Adaptive Systems",
-   "session": "",
-   "people": [
-    {
-     "id": "name:aurelien-vialon-dblpcaexdghf",
-     "as_printed": "Aurelien Vialon"
-    },
-    {
-     "id": "name:kenji-tei-dblpgixdedf",
-     "as_printed": "Kenji Tei"
-    },
-    {
-     "id": "name:samir-aknine-dblpgixbche",
-     "as_printed": "Samir Aknine"
-    }
-   ]
-  },
-  {
-   "id": "icac2017:001",
-   "edition": 14,
-   "year": 2017,
    "kind": "session",
    "title": "Keynotes",
    "session": "",
    "people": []
   },
   {
-   "id": "icac2017:002",
+   "id": "icac2017:001",
    "edition": 14,
    "year": 2017,
    "kind": "keynote",
@@ -42611,7 +42565,7 @@
    ]
   },
   {
-   "id": "icac2017:003",
+   "id": "icac2017:002",
    "edition": 14,
    "year": 2017,
    "kind": "keynote",
@@ -42625,7 +42579,7 @@
    ]
   },
   {
-   "id": "icac2017:004",
+   "id": "icac2017:003",
    "edition": 14,
    "year": 2017,
    "kind": "keynote",
@@ -42639,7 +42593,7 @@
    ]
   },
   {
-   "id": "icac2017:005",
+   "id": "icac2017:004",
    "edition": 14,
    "year": 2017,
    "kind": "keynote",
@@ -42653,7 +42607,7 @@
    ]
   },
   {
-   "id": "icac2017:006",
+   "id": "icac2017:005",
    "edition": 14,
    "year": 2017,
    "kind": "session",
@@ -42668,7 +42622,7 @@
    ]
   },
   {
-   "id": "icac2017:007",
+   "id": "icac2017:006",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -42698,7 +42652,7 @@
    ]
   },
   {
-   "id": "icac2017:008",
+   "id": "icac2017:007",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -42716,7 +42670,7 @@
    ]
   },
   {
-   "id": "icac2017:009",
+   "id": "icac2017:008",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -42742,7 +42696,7 @@
    ]
   },
   {
-   "id": "icac2017:010",
+   "id": "icac2017:009",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -42764,7 +42718,7 @@
    ]
   },
   {
-   "id": "icac2017:011",
+   "id": "icac2017:010",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -42794,7 +42748,7 @@
    ]
   },
   {
-   "id": "icac2017:012",
+   "id": "icac2017:011",
    "edition": 14,
    "year": 2017,
    "kind": "session",
@@ -42809,7 +42763,7 @@
    ]
   },
   {
-   "id": "icac2017:013",
+   "id": "icac2017:012",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -42839,7 +42793,7 @@
    ]
   },
   {
-   "id": "icac2017:014",
+   "id": "icac2017:013",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -42857,7 +42811,7 @@
    ]
   },
   {
-   "id": "icac2017:015",
+   "id": "icac2017:014",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -42879,7 +42833,7 @@
    ]
   },
   {
-   "id": "icac2017:016",
+   "id": "icac2017:015",
    "edition": 14,
    "year": 2017,
    "kind": "session",
@@ -42894,7 +42848,7 @@
    ]
   },
   {
-   "id": "icac2017:017",
+   "id": "icac2017:016",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -42924,7 +42878,7 @@
    ]
   },
   {
-   "id": "icac2017:018",
+   "id": "icac2017:017",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -42942,7 +42896,7 @@
    ]
   },
   {
-   "id": "icac2017:019",
+   "id": "icac2017:018",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -42968,7 +42922,7 @@
    ]
   },
   {
-   "id": "icac2017:020",
+   "id": "icac2017:019",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -42998,7 +42952,7 @@
    ]
   },
   {
-   "id": "icac2017:021",
+   "id": "icac2017:020",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -43020,7 +42974,7 @@
    ]
   },
   {
-   "id": "icac2017:022",
+   "id": "icac2017:021",
    "edition": 14,
    "year": 2017,
    "kind": "session",
@@ -43035,7 +42989,7 @@
    ]
   },
   {
-   "id": "icac2017:023",
+   "id": "icac2017:022",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -43057,7 +43011,7 @@
    ]
   },
   {
-   "id": "icac2017:024",
+   "id": "icac2017:023",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -43075,7 +43029,7 @@
    ]
   },
   {
-   "id": "icac2017:025",
+   "id": "icac2017:024",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -43109,7 +43063,7 @@
    ]
   },
   {
-   "id": "icac2017:026",
+   "id": "icac2017:025",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -43135,7 +43089,7 @@
    ]
   },
   {
-   "id": "icac2017:027",
+   "id": "icac2017:026",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -43153,7 +43107,7 @@
    ]
   },
   {
-   "id": "icac2017:028",
+   "id": "icac2017:027",
    "edition": 14,
    "year": 2017,
    "kind": "session",
@@ -43168,7 +43122,7 @@
    ]
   },
   {
-   "id": "icac2017:029",
+   "id": "icac2017:028",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -43190,7 +43144,7 @@
    ]
   },
   {
-   "id": "icac2017:030",
+   "id": "icac2017:029",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -43212,7 +43166,7 @@
    ]
   },
   {
-   "id": "icac2017:031",
+   "id": "icac2017:030",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -43230,7 +43184,7 @@
    ]
   },
   {
-   "id": "icac2017:032",
+   "id": "icac2017:031",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -43252,7 +43206,7 @@
    ]
   },
   {
-   "id": "icac2017:033",
+   "id": "icac2017:032",
    "edition": 14,
    "year": 2017,
    "kind": "session",
@@ -43267,7 +43221,7 @@
    ]
   },
   {
-   "id": "icac2017:034",
+   "id": "icac2017:033",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -43293,7 +43247,7 @@
    ]
   },
   {
-   "id": "icac2017:035",
+   "id": "icac2017:034",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -43323,7 +43277,7 @@
    ]
   },
   {
-   "id": "icac2017:036",
+   "id": "icac2017:035",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -43349,7 +43303,7 @@
    ]
   },
   {
-   "id": "icac2017:037",
+   "id": "icac2017:036",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -43371,7 +43325,7 @@
    ]
   },
   {
-   "id": "icac2017:038",
+   "id": "icac2017:037",
    "edition": 14,
    "year": 2017,
    "kind": "paper",
@@ -43397,7 +43351,7 @@
    ]
   },
   {
-   "id": "icac2017:039",
+   "id": "icac2017:038",
    "edition": 14,
    "year": 2017,
    "kind": "session",
@@ -43406,7 +43360,7 @@
    "people": []
   },
   {
-   "id": "icac2017:040",
+   "id": "icac2017:039",
    "edition": 14,
    "year": 2017,
    "kind": "poster",
@@ -43436,7 +43390,7 @@
    ]
   },
   {
-   "id": "icac2017:041",
+   "id": "icac2017:040",
    "edition": 14,
    "year": 2017,
    "kind": "poster",
@@ -43458,7 +43412,7 @@
    ]
   },
   {
-   "id": "icac2017:042",
+   "id": "icac2017:041",
    "edition": 14,
    "year": 2017,
    "kind": "poster",
@@ -43480,7 +43434,7 @@
    ]
   },
   {
-   "id": "icac2017:043",
+   "id": "icac2017:042",
    "edition": 14,
    "year": 2017,
    "kind": "poster",
@@ -43502,7 +43456,7 @@
    ]
   },
   {
-   "id": "icac2017:044",
+   "id": "icac2017:043",
    "edition": 14,
    "year": 2017,
    "kind": "poster",
@@ -43520,7 +43474,7 @@
    ]
   },
   {
-   "id": "icac2017:045",
+   "id": "icac2017:044",
    "edition": 14,
    "year": 2017,
    "kind": "poster",
@@ -43542,7 +43496,7 @@
    ]
   },
   {
-   "id": "icac2017:046",
+   "id": "icac2017:045",
    "edition": 14,
    "year": 2017,
    "kind": "poster",

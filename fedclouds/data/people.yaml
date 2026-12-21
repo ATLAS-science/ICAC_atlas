@@ -1,0 +1,43 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alex-snoeren-dblpsxalexcsnoeren, dblp: "s/AlexCSnoeren"}
+  - {id: name:alexander-kudryavtsev-dblpbcjxfeba, dblp: "129/5410"}
+  - {id: name:andy-bavier-dblpjixcieg, dblp: "98/2846"}
+  - {id: name:arutyun-avetisyan-dblpbjxgbd, dblp: "19/613"}
+  - {id: name:cheng-cui-dblpbcfxighf, dblp: "125/8675"}
+  - {id: name:chris-matthews-dblpdcxcfei, dblp: "32/2548"}
+  - {id: name:chui-hui-chiu-dblpbdgxcjea, dblp: "136/2940"}
+  - {id: name:dejan-milojicic-dblpfdxhcg, dblp: "53/726"}
+  - {id: name:fugang-wang-dblpbcxhigj, dblp: "12/7869"}
+  - {id: name:geoffrey-c-fox-dblpfxgeoffreyfox, dblp: "f/GeoffreyFox"}
+  - {id: name:gregor-von-laszewski-dblpcfxbbia, dblp: "25/1180"}
+  - {id: name:hyungro-lee-dblphcxbahig, dblp: "72/10786"}
+  - {id: name:joe-mambretti-dblpbcxgia, dblp: "12/680"}
+  - {id: name:john-bresnahan-dblpbfxfaea, dblp: "15/5040"}
+  - {id: name:kate-keahey-dblpkxkatarzynakeahey, dblp: "k/KatarzynaKeahey"}
+  - {id: name:koji-tanaka-dblpffxcfcb, dblp: "55/2521"}
+  - {id: name:laxmikant-v-kale-dblpkxlaxmikantvkale, dblp: "k/LaxmikantVKale"}
+  - {id: name:lin-xue-dblpdaxgfeh, dblp: "30/6547"}
+  - {id: name:ling-qian-dblpbixhffi, dblp: "18/7558"}
+  - {id: name:marco-yuen-dblpfexbacdg, dblp: "54/10236"}
+  - {id: name:patrick-armstrong-dblpeaxfbcb, dblp: "40/5121"}
+  - {id: name:paul-mueller-dblpijxbb, dblp: "89/11"}
+  - {id: name:pierre-riteau-dblpbaxhgie, dblp: "10/7684"}
+  - {id: name:praveenkumar-kondikoppa-dblpbdgxcjda, dblp: "136/2930"}
+  - {id: name:rick-mcgeer-dblpdcxccah, dblp: "32/2207"}
+  - {id: name:seung-jong-park-dblpecxcjhj, dblp: "42/2979"}
+  - {id: name:tom-furlani-dblpagxidd, dblp: "06/833"}
+  - {id: name:vladimir-koshelev-dblpbcjxfedf, dblp: "129/5435"}
+  - {id: name:yujian-du-dblpjfxhffi, dblp: "95/7558"}
+  - {id: name:yvonne-coady-dblpcxyvonnecoady, dblp: "c/YvonneCoady"}
+  - {id: name:zhiguo-luo-dblpigxfdgj, dblp: "86/5369"}

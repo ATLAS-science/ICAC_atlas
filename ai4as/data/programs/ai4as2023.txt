@@ -1,0 +1,7 @@
+# AI4AS 2023 (workshop no. 1), held with ACSOS 2023
+# source: https://dblp.org/ (conf/acsos/2023c; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# source: data/sources/workshop-papers.tsv (OpenAlex and the workshop's programme, read 2026-12-21)
+@keynote Keynote | Sherif Abdelwahed {Sherif Abdelwahed Dblpaxsherifabdelwahed}
+Automated Extraction of Security Profile Information from XAI Outcomes | Sharmin Jahan {Sharmin Jahan Dblpcahxdefa}; Sarra M. Alqahtani {Sarra M. Alqahtani Dblpbdjxhihi}; Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}; Masrufa Bayesh {Masrufa Bayesh Dblpdgfxchde}
+Dataset Augmentation for Robust Spiking Neural Networks | Anthony Baietto {Anthony Baietto Dblpdbgxbgfh}; Christopher Stewart {Christopher Stewart Dblpjjxbhji}; Trevor J. Bihl {Trevor J. Bihl Dblpbcaxgeid}
+Variability-Aware Architecture for Human-Chatbot Interactions: Taming Levels of Automation | Glaucia Melo {Glaucia Melo Dblpcegxiace}; Nathalia Moraes do Nascimento {Nathalia Moraes do Nascimento Dblpbhfxfche}; Paulo S. C. Alencar {Paulo S. C. Alencar Dblpaxpauloscalencar}; Donald D. Cowan {Donald D. Cowan Dblpcxdonalddcowan}

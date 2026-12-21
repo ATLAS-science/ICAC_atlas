@@ -1,0 +1,13 @@
+# MBDS 2012 (workshop no. 1), held with ICAC 2012
+# source: data/sources/workshop-papers.tsv (OpenAlex and the workshop's programme, read 2026-12-21)
+Hierarchical merge for scalable MapReduce | Xinyu Que {Xinyu Que Dblpgaxcfdi}; Yandong Wang {Yandong Wang Dblpfexgjcgyb}; Cong Xu; Weikuan Yu {Weikuan Yu Dblpfaxbifj}
+Project Hoover: auto-scaling streaming map-reduce applications | Rajalakshmi Ramesh; Liting Hu {Liting Hu Dblpbaxgegc}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+Light-weight black-box failure detection for distributed systems | Jiaqi Tan; Soila Kavulya {Soila Kavulya Dblpcaxcaeg}; Rajeev Gandhi {Rajeev Gandhi Dblpbaxdjfe}; Priya Narasimhan {Priya Narasimhan Dblpnxpriyanarasimhan}
+Flex-KV: enabling high-performance and flexible KV systems | Amar Phanishayee {Amar Phanishayee Dblpbexihh}; David G. Andersen {David G. Andersen Dblpaxdavidgandersen}; Himabindu Pucha {Himabindu Pucha Dblpjdxfagi}; Anna Povzner {Anna Povzner Dblpdjxcibh}; Wendy Belluomini {Wendy Belluomini Dblpaexcefb}
+Experiences with workload management in splunk | Ledion Bitincka {Ledion Bitincka Dblpecxfic}; Archana Ganapathi {Archana Ganapathi Dblpiixcacj}; Steve Zhang {Steve Zhang Dblpgjxcfdh}
+@invited Big data @ facebook | Aravind Menon {Aravind Menon Dblpjdxgdha}
+@invited Challenges and lessons learned building monitoring and diagnostics tools for hadoop | Matthew Jacobs {Matthew Jacobs Dblpbgxecej}
+@invited Storage provisioning and allocation in a large cloud environment | Murray Stokely {Murray Stokely Dblpjjxfbcb}; Arif Merchant {Arif Merchant Dblpeaxdcje}
+@invited The vertica database: SQL RDBMS for managing big data | Chuck Bear {Chuck Bear Dblpdcxgcih}; Andrew Lamb; Nga Tran
+@invited Big data benchmarking | Chaitan Baru; Milind Bhandarkar {Milind Bhandarkar Dblpbdexeafh}; Raghunath Nambiar; Meikel Poess; Tilmann Rabl {Tilmann Rabl Dblpbaxhga}
+@invited Big Data and NoSQL with Amazon DynamoDB | Simone Brunozzi

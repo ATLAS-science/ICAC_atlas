@@ -1,0 +1,9 @@
+# BADS 2010 (workshop no. 2), held with ICAC 2010
+# source: https://dblp.org/ (conf/icac/2010bads; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+GPU-accelerated differential evolutionary Markov Chain Monte Carlo method for multi-objective optimization over continuous space | Weihang Zhu {Weihang Zhu Dblphcxefjj}; Yaohang Li {Yaohang Li Dblpgcxgdhb}
+A study of parallel and distributed particle swarm optimization methods | Leonardo Vanneschi {Leonardo Vanneschi Dblpgjxgef}; Daniele Codecasa {Daniele Codecasa Dblpfaxicif}; Giancarlo Mauri {Giancarlo Mauri Dblphjxedhe}
+@invited Evolutionary computation: challenges for the 21st century | Kenneth A. De Jong {Kenneth A. De Jong Dblpdhxdjjh}
+Ant system for service deployment in private and public clouds | Máté J. Csorba {Máté J. Csorba Dblpefxdjha}; Hein Meling {Hein Meling Dblpfjxccjg}; Poul E. Heegaard {Poul E. Heegaard Dblpbaxddah}
+An evolutionary game theoretic approach to adaptive and stable application deployment in clouds | Chonho Lee {Chonho Lee Dblpggxgibj}; Junichi Suzuki {Junichi Suzuki Dblpbjxdeaj}; Athanasios V. Vasilakos {Athanasios V. Vasilakos Dblpeaxeheh}; Yuji Yamamoto {Yuji Yamamoto Dblpgexbahba}; Katsuya Oba {Katsuya Oba Dblpecxfaih}
+GUMP: adapting client/server messaging protocols into peer-to-peer serverless environments | Robert N. Lass {Robert N. Lass Dblpgjxggii}; Joseph P. Macker {Joseph P. Macker Dblpiixeahg}; David W. Millar {David W. Millar Dblpbjexagec}; Ian J. Taylor {Ian J. Taylor Dblpagxdfej}
+Simulation experiences with an ecological approach for pervasive service systems | Cynthia Villalba {Cynthia Villalba Dblpcfxhgdg}; Franco Zambonelli {Franco Zambonelli Dblpfexdbea}

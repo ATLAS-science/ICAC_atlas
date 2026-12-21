@@ -1,0 +1,5 @@
+# SeAC 2017, held with ICAC 2017
+# source: https://dblp.org/ (conf/icac/2017; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+An Architecture for Self-Awareness Experiments | Christopher Landauer {Christopher Landauer Dblpdcxbef}; Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}
+Learning Knowledge of Agency | Justin Brody {Justin Brody Dblpdhxbbdch}; Samuel Levin {Samuel Levin Dblpcaexdidb}; Samuel Shapiro {Samuel Shapiro Dblpcaexdgih}
+Language Support for Modular Autonomic Managers in Reconfigurable Software Components | Frederico Alvares {Frederico Alvares Dblpbghxfafd}; Gwenaël Delaval {Gwenaël Delaval Dblpgaxfjcc}; Éric Rutten {Éric Rutten Dblpjhxbcdg}; Lionel Seinturier {Lionel Seinturier Dblphfxdgib}

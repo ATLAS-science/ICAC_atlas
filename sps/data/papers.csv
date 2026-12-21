@@ -1,0 +1,16 @@
+edition,year,kind,title,people,session,programme
+1,2019,paper,MAPE-SAC: A Framework to Dynamically Manage Security Assurance Cases,Sharmin Jahan; Matthew Pasco; Rose F. Gamble; Philip K. McKinley; Betty H. C. Cheng,,sps2019.txt
+1,2019,paper,A Self-Protecting Control Application for IIoT,Gabriele Gualandi; Emiliano Casalicchio,,sps2019.txt
+1,2019,paper,A Performance Evaluation of Deep Reinforcement Learning for Model-Based Intrusion Response,Stefano Iannucci; Ovidiu Daniel Barba; Valeria Cardellini; Ioana Banicescu,,sps2019.txt
+2,2020,paper,Implementing Attack-aware Security Function Chain Reordering,Lukas Iffländer; Lukas Beierlieb; Nicolas Fella; Samuel Kounev; Nishant Rawtani; Klaus-Dieter Lange,,sps2020.txt
+2,2020,paper,Normalization of Severity Rating for Automated Context-aware Vulnerability Risk Management,Vida Ahmadi; Patrik Arlos; Emiliano Casalicchio,,sps2020.txt
+2,2020,paper,Detection of Similar Functions Through the Use of Dominator Information,André Schäfer; Wolfram Amme; Thomas S. Heinze,,sps2020.txt
+2,2020,paper,Security Fault Tolerance for Access Control,Dongsoo Jang; Michael Eonsuk Shin; Don Pathirage,,sps2020.txt
+2,2020,paper,Designing a Methodological Framework for the Empirical Evaluation of Self-Protecting Systems,Andrea Montemaggio; Stefano Iannucci; Tanmay Bhowmik; John Hamilton,,sps2020.txt
+3,2021,paper,An anytime algorithm for dynamic multi-agent task allocation problems,Qinyuan Li; Minyi Li; Bao Quoc Vo; Ryszard Kowalczyk,,sps2021.txt
+3,2021,paper,BDI-Dojo: developing robust BDI agents in evolving adversarial environments,Simon Pulawski; Hoa Khanh Dam; Aditya Ghose,,sps2021.txt
+3,2021,paper,Resiliency and Antifragility in Modern Software Systems- A Concept Paper,Partha P. Pal; Aaron Paulos; Richard E. Schantz,,sps2021.txt
+3,2021,paper,U sing Clone Detection for Finding Signatures of Malware Families: A Case Study on FinSpy,Nils Scheidweiler; André Schäfer; Wolfram Amme; Thomas S. Heinze,,sps2021.txt
+4,2022,talk,Self-protecting systems for smart-factories,Emiliano Casalicchio,,sps2022.txt
+4,2022,paper,Self-Protection for Unmanned Autonomous Vehicles (SP-UAV): Design Overview and Evaluation,Cihan Tunc; Salim Hariri,,sps2022.txt
+4,2022,paper,Toward Enabling Self-Protection in the Service Mesh of the Microservice Architecture,Rami Alboqmi; Sharmin Jahan; Rose F. Gamble,,sps2022.txt

@@ -1,0 +1,10 @@
+# SeAC 2020, held with ACSOS 2020
+# source: https://dblp.org/ (conf/acsos/2020c; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+Awareness without Neural Networks: Achieving Self-Aware AI via Evolutionary and Adversarial Processes | Nigel Greenwood {Nigel Greenwood Dblpchhxadbf}; Brruntha Sundaram {Brruntha Sundaram Dblpchhxacja}; Alexander Muirhead {Alexander Muirhead Dblpchhxadaf}; James Copperthwaite {James Copperthwaite Dblpchhxadbe}
+Towards a Continuous Assessment of Stability in (Self-)Adaptation Behaviour | Martin Goller {Martin Goller Dblpcgdxddaj}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+EnTrace: Achieving Enhanced Traceability in Self-Aware Computing Systems | Martin Pfannemüller {Martin Pfannemüller Dblpbigxbbfb}; Martin Breitbach {Martin Breitbach Dblpbjcxhfdd}; Christian Becker {Christian Becker Dblpbxchristianbecker}
+A Swarm-fleet Infrastructure as a Scenario for Proactive, Hybrid Adaptation of System Behaviour | Sven Tomforde {Sven Tomforde Dblpfixdiab}; Christian Gruhl {Christian Gruhl Dblpbgaxajgc}; Bernhard Sick {Bernhard Sick Dblpcbxefjd}
+Extending Context Awareness by Anticipating Uncertainty with Enki and Darjeeling | Sharmin Jahan {Sharmin Jahan Dblpcahxdefa}; Ian Riley {Ian Riley Dblpbjdxbafa}; Charles Walter {Charles Walter Dblpbjbxdhdd}; Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}
+Autonomous State-Management Support in Distributed Self-adaptive Systems | Roberto Rodrigues Filho {Roberto Rodrigues Filho Dblpbghxiaad}; Barry Porter {Barry Porter Dblpfjxebga}
+Bitflow: An In Situ Stream Processing Framework | Anton Gulenko {Anton Gulenko Dblpbfxbbddj}; Alexander Acker {Alexander Acker Dblpcbdxbece}; Florian Schmidt {Florian Schmidt Dblpgbxegedyg}; Sören Becker {Sören Becker Dblpbjaxccejyb}; Odej Kao {Odej Kao Dblpcexcgfg}
+Micro-controllers: Promoting Structurally Flexible Controllers in Self-Aware Computing Systems | Bento R. Siqueira {Bento R. Siqueira Dblpbjcxiiih}; Fabiano Cutigi Ferrari {Fabiano Cutigi Ferrari Dblpeixfaah}; Thomas Vogel {Thomas Vogel Dblpgdxffigyb}; Rogério de Lemos {Rogério de Lemos Dblpajxfhh}

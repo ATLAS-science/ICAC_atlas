@@ -1,0 +1,3 @@
+# IEEMC 2011, held with ICAC 2011
+# source: data/sources/workshop-papers.tsv (OpenAlex and the workshop's programme, read 2026-12-21)
+Smart meter aware domestic energy trading agents | Nicola Capodieci {Nicola Capodieci Dblpbbhxicec}; Giuliano Andrea Pagani {Giuliano Andrea Pagani Dblpiixjafi}; Giacomo Cabri {Giacomo Cabri Dblpfbxfjga}; Marco Aiello {Marco Aiello Dblpedxdccayb}

@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,programme
+1,2015,paper,Middleware for Constructing Decentralized Control in Self-Organizing Systems,Thomas Preisler; Tim Dethlefs; Wolfgang Renz,,das2015.txt
+1,2015,paper,Designing ReDy Distributed Systems,Kaoutar Hafdi; Abdelaziz Kriouile,,das2015.txt
+1,2015,paper,Specifying Distributed Adaptation through Software Component Relocation,Jingtao Sun; Ichiro Satoh,,das2015.txt
+1,2015,paper,Adaptive Resource Management in the Cloud: The CORT (Cloud Open Resource Trading) Case Study,Claudia Raibulet; Andrea Zaccara,,das2015.txt
+2,2016,paper,Benefit of Online Real-Time Data in the Braess Paradox with Anticipatory Routing,László Z. Varga,,das2016.txt
+2,2016,paper,Argus: Smartphone-Enabled Human Cooperation via Multi-agent Reinforcement Learning for Disaster Situational Awareness,Vidyasagar Sadhu; Gabriel Salles-Loustau; Dario Pompili; Saman A. Zonouz; Vincent Sritapan,,das2016.txt
+2,2016,paper,Maestro: Orchestrating Concurrent Application Workflows in Mobile Device Clouds,Hariharasudhan Viswanathan; Parul Pandey; Dario Pompili,,das2016.txt
+2,2016,paper,Structural Adaptations of Decentralized Coordination Processes in Self-Organizing Systems,Thomas Preisler; Tim Dethlefs; Wolfgang Renz,,das2016.txt
+2,2016,paper,Detecting and Isolating Attacks of Deception in Networked Control Systems,Kiriakos Kiriakidis; Tracie Severson; Brian Connett,,das2016.txt

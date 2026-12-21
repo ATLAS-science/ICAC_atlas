@@ -1,0 +1,12 @@
+edition,year,kind,title,people,session,programme
+1,2012,paper,Hierarchical merge for scalable MapReduce,Xinyu Que; Yandong Wang; Cong Xu; Weikuan Yu,,mbds2012.txt
+1,2012,paper,Project Hoover: auto-scaling streaming map-reduce applications,Rajalakshmi Ramesh; Liting Hu; Karsten Schwan,,mbds2012.txt
+1,2012,paper,Light-weight black-box failure detection for distributed systems,Jiaqi Tan; Soila Kavulya; Rajeev Gandhi; Priya Narasimhan,,mbds2012.txt
+1,2012,paper,Flex-KV: enabling high-performance and flexible KV systems,Amar Phanishayee; David G. Andersen; Himabindu Pucha; Anna Povzner; Wendy Belluomini,,mbds2012.txt
+1,2012,paper,Experiences with workload management in splunk,Ledion Bitincka; Archana Ganapathi; Steve Zhang,,mbds2012.txt
+1,2012,invited,Big data @ facebook,Aravind Menon,,mbds2012.txt
+1,2012,invited,Challenges and lessons learned building monitoring and diagnostics tools for hadoop,Matthew Jacobs,,mbds2012.txt
+1,2012,invited,Storage provisioning and allocation in a large cloud environment,Murray Stokely; Arif Merchant,,mbds2012.txt
+1,2012,invited,The vertica database: SQL RDBMS for managing big data,Chuck Bear; Andrew Lamb; Nga Tran,,mbds2012.txt
+1,2012,invited,Big data benchmarking,Chaitan Baru; Milind Bhandarkar; Raghunath Nambiar; Meikel Poess; Tilmann Rabl,,mbds2012.txt
+1,2012,invited,Big Data and NoSQL with Amazon DynamoDB,Simone Brunozzi,,mbds2012.txt

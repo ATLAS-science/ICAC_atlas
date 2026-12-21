@@ -1,0 +1,4 @@
+# DAT 2025 (workshop no. 1), held with ACSOS 2025
+# source: https://dblp.org/ (conf/acsos/2025c; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+Towards First-Class Human Involvement in Digital Twin-Enabled Socio-Cyber-Physical Systems | Javier Cámara {Javier Cámara Dblpbdxcihc}; Lola Burgueño {Lola Burgueño Dblpbbgxfdgj}
+Towards Autonomous Food Processing Using Interpretable Digital Twins | Daniel Einsiedel {Daniel Einsiedel Dblpecaxjbef}; Florian Kaltenecker {Florian Kaltenecker Dblpecaxjejg}; Elia Henrichs {Elia Henrichs Dblpdahxegch}; Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}

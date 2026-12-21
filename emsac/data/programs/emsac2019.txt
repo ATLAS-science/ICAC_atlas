@@ -1,0 +1,5 @@
+# EMSAC 2019 (workshop no. 1), held with ICAC 2019
+# source: https://dblp.org/ (conf/saso/2019fasw; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+Performance Evaluation for Self-Healing Systems: Current Practice & Open Issues | Sona Ghahremani {Sona Ghahremani Dblpbjbxdbhb}; Holger Giese {Holger Giese Dblpbdxbdei}
+Systematic Search for Optimal Resource Configurations of Distributed Applications | André Bauer {André Bauer Dblpbhxdbhi}; Simon Eismann {Simon Eismann Dblpbhixebhc}; Johannes Grohmann {Johannes Grohmann Dblpcaexdidf}; Nikolas Herbst {Nikolas Herbst Dblpbdaxeaie}; Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}
+From "Normal" to "Abnormal": A Concept for Determining Expected Self-Adaptation Behaviour | Sven Tomforde {Sven Tomforde Dblpfixdiab}

@@ -1,0 +1,10 @@
+# BADS 2011 (workshop no. 3), held with ICAC 2011
+# source: https://dblp.org/ (conf/icac/2011bads; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+Memetic algorithm for web service selection | Simone A. Ludwig {Simone A. Ludwig Dblplxsimonealudwig}
+ozmos: bio-inspired load balancing in a chord-based P2P grid | Amos Brocco {Amos Brocco Dblpgcxgci}
+Model-driven performance engineering for wireless sensor networks with feature modeling and event calculus | Pruet Boonma {Pruet Boonma Dblpccxcih}; Junichi Suzuki {Junichi Suzuki Dblpbjxdeaj}
+Description and composition of bio-inspired design patterns: the gradient case | Jose Luis Fernandez-Marquez {Jose Luis Fernandez-Marquez Dblpgexccbd}; Josep Lluís Arcos {Josep Lluís Arcos Dblpjexdfhj}; Giovanna Di Marzo Serugendo {Giovanna Di Marzo Serugendo Dblpsxgdmserugendo}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}; Sara Montagna {Sara Montagna Dblpcaxbacf}
+@invited Methods for self-organizing distributed software | Elisabetta Di Nitto {Elisabetta Di Nitto Dblphgxegdf}; Daniel J. Dubois {Daniel J. Dubois Dblpgjxhhfj}
+Protein structure prediction using particle swarm optimization and a distributed parallel approach | Ivan Kondov {Ivan Kondov Dblphgxeeif}; Rüdiger Berlich {Rüdiger Berlich Dblpaixfjgf}
+Discrete optimization problem solving with three variants of hybrid binary particle swarm optimization | Vikas Singh {Vikas Singh Dblpcgxbiba}; Deepak Singh {Deepak Singh Dblpghxead}; Ritu Tiwari {Ritu Tiwari Dblpbfxbbeb}; Anupam Shukla {Anupam Shukla Dblpbdxdbcj}
+Self-organized invasive parallel optimization | Sanaz Mostaghim {Sanaz Mostaghim Dblpjixghia}; Friederike Pfeiffer {Friederike Pfeiffer Dblpbjcxgdaf}; Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}

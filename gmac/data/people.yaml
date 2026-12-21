@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:balazs-kegl-dblpkxbalazskegl, dblp: "k/BalazsKegl"}
+  - {id: name:bob-jones-dblpfaxgebf, dblp: "50/6415"}
+  - {id: name:cecile-germain-renaud-dblpgaxbhdc, dblp: "60/1732"}
+  - {id: name:ceriel-jacobs-dblphdxgabj, dblp: "73/6019"}
+  - {id: name:charles-loomis-dblpgfxcjha, dblp: "65/2970"}
+  - {id: name:david-manset-dblpjhxgdej, dblp: "97/6349"}
+  - {id: name:dejan-music-dblpcgxhceh, dblp: "26/7247"}
+  - {id: name:filip-krikava-dblpafxbafii, dblp: "05/10588"}
+  - {id: name:ivona-brandic-dblphbxcbdg, dblp: "71/2136"}
+  - {id: name:johan-montagnat-dblpgexffjf, dblp: "64/5595"}
+  - {id: name:julien-perez-dblpjbxfjdb, dblp: "91/5931"}
+  - {id: name:leandro-navarro-dblpnxlnavarrom, dblp: "n/LNavarroM"}
+  - {id: name:lorenza-saitta-dblpsxlorenzasaitta, dblp: "s/LorenzaSaitta"}
+  - {id: name:lovro-ilijasic-dblpdbxhebe, dblp: "31/7414"}
+  - {id: name:manish-parashar-dblppxmanishparashar, dblp: "p/ManishParashar"}
+  - {id: name:mireille-blay-fornarino-dblpbxmireilleblayfornarino, dblp: "b/MireilleBlayFornarino"}
+  - {id: name:omer-rana-dblprxomerfrana, dblp: "r/OmerFRana"}
+  - {id: name:pascal-calvat-dblpgbxedce, dblp: "61/4324"}
+  - {id: name:philippe-collet-dblpiexbjgh, dblp: "84/1967"}
+  - {id: name:schahram-dustdar-dblpdxsdustdar, dblp: "d/SDustdar"}
+  - {id: name:shantenu-jha-dblpfcxeeah, dblp: "52/4407"}
+  - {id: name:sorina-camarasu-pop-dblphjxicdj, dblp: "79/8239"}
+  - {id: name:tristan-glatard-dblpjgxefbd, dblp: "96/4513"}
+  - {id: name:wen-jun-tan-dblpbbhxgjih, dblp: "117/6987"}
+  - {id: name:wico-mulder-dblpdaxbaji, dblp: "30/1098"}
+  - {id: name:yaakoub-el-khamra-dblpagxbjce, dblp: "06/1924"}

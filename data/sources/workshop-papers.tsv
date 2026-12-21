@@ -1,0 +1,55 @@
+# Papers and talks of workshops held with ICAC / ACSOS that dblp does not have. Read by tools/import_workshops.py.
+# Sources: OpenAlex (https://openalex.org/, by the DOI of the ACM workshop books, read 2026-12-21) and the programmes.
+workshop	year	kind	title	people (Name#dblp id)	pages	source
+gmac	2009	paper	Service mediation and negotiation bootstrapping as first achievements towards self-adaptable grid and cloud services	Ivona Brandic#71/2136;Dejan Music#26/7247;Schahram Dustdar#d/SDustdar	1-8	https://doi.org/10.1145/1555301.1555302
+gmac	2009	paper	Characterization of a computational grid as a complex system	Lovro Ilijašić#31/7414;Lorenza Saitta#s/LorenzaSaitta	9-18	https://doi.org/10.1145/1555301.1555303
+gmac	2009	paper	Developing autonomic distributed scientific applications: a case study from history matching using ensemble Kalman-filters	Yaakoub El-Khamra#06/1924;Shantenu Jha#52/4407	19-28	https://doi.org/10.1145/1555301.1555304
+gmac	2009	paper	Investigating autonomic behaviours in grid-based computational science applications	Shantenu Jha#52/4407;Manish Parashar#p/ManishParashar;Omer Rana#r/OmerFRana	29-38	https://doi.org/10.1145/1555301.1555305
+gmac	2009	invited	The use of grids for fusion applications in Europe and future directions	Bob Jones#50/6415	39-40	https://doi.org/10.1145/1555301.1555306
+gmac	2009	invited	The grid observatory	Charles Loomis#65/2970	41-42	https://doi.org/10.1145/1555301.1555307
+gmac	2009	paper	Grid management support by means of collaborative learning agents	Wico Mulder#30/1098;Ceriel Jacobs#73/6019	43-50	https://doi.org/10.1145/1555301.1555308
+gmac	2009	invited	Managing democratic grids: architecture and lessons learnt	Leandro Navarro#n/LNavarroM	51-52	https://doi.org/10.1145/1555301.1555309
+gmac	2009	invited	On the role of autonomics in emerging grid ecosystems	Manish Parashar#p/ManishParashar	53-54	https://doi.org/10.1145/1555301.1555310
+gmac	2009	paper	Responsive elastic computing	Julien Perez#91/5931;Cécile Germain-Renaud#60/1732;Balázs Kégl#k/BalazsKegl;Charles Loomis#65/2970	55-64	https://doi.org/10.1145/1555301.1555311
+gmac	2010	paper	Issues and scenarios for self-managing grid middleware	Philippe Collet#84/1967;Filip Křikava#05/10588;Johan Montagnat#64/5595;Mireille Blay-Fornarino#b/MireilleBlayFornarino;David Manset#97/6349	1-10	https://doi.org/10.1145/1809029.1809033
+gmac	2010	paper	Two experiments with application-level quality of service on the EGEE grid	Wen-Jun Tan#117/6987;Chuen Teck Mark Ching#;Sorina Camarasu-Pop#79/8239;Pascal Calvat#61/4324;Tristan Glatard#96/4513	11-20	https://doi.org/10.1145/1809029.1809031
+gmac	2010	paper	Long-tailed distributions in grid complex network	Lovro Ilijašić#31/7414;Lorenza Saitta#s/LorenzaSaitta	21-30	https://doi.org/10.1145/1809029.1809032
+gmac	2010	paper	Towards grid/clouds challenges for autonomic computing	Cécile Germain-Renaud#60/1732;Charles Loomis#65/2970	31-32	https://doi.org/10.1145/1809029.1809035
+ace	2011	keynote	In search of synergies between policy-based systems management and economic models for autonomic computing	Richard John Anthony#04/3029	1-2	https://doi.org/10.1145/1998561.1998563
+ace	2011	paper	The use of economic models to capture importance policy for autonomic database management systems	Patrick Martin#m/PatrickMartin;Mingyi Zhang#;Wendy Powley#64/5363;Harley Boughton#78/1837;Paul Bird#33/3987;Randy Horman#32/1805	3-10	https://doi.org/10.1145/1998561.1998564
+ace	2011	paper	Low-energy automated scheduling of computing resources	Christian Bodenstein#35/7246;Markus Hedwig#14/1387;Dirk Neumann#90/1401	11-18	https://doi.org/10.1145/1998561.1998566
+ace	2011	paper	STACEE: enhancing storage clouds using edge devices	Dirk Neumann#90/1401;Christian Bodenstein#35/7246;Omer F. Rana#r/OmerFRana;Ruby Krishnaswamy#08/5432	19-26	https://doi.org/10.1145/1998561.1998567
+ace	2011	paper	Autonomic benchmarking for cloud infrastructures: an economic optimization model	Steffen Haak#78/9728;Michael Menzel#	27-32	https://doi.org/10.1145/1998561.1998569
+ieemc	2011	paper	Smart meter aware domestic energy trading agents	Nicola Capodieci#117/8242;Giuliano Andrea Pagani#88/9058;Giacomo Cabri#51/5960;Marco Aiello#43/3220-1	1-10	https://doi.org/10.1145/1998640.1998641
+selfiot	2012	paper	Dynamic trust management for internet of things applications	Fenye Bao#23/8968;Ing-Ray Chen#c/IngRayChen	1-6	https://doi.org/10.1145/2378023.2378025
+selfiot	2012	paper	Mining network relationships in the internet of things	Pat Doody#09/3292;Andrew Shields#434/9357	7-12	https://doi.org/10.1145/2378023.2378026
+selfiot	2012	paper	Activity duration analysis for context-aware services using foursquare check-ins	Joan Melià-Seguí#;Rui Zhang#60/2536;Eugene Bart#119/7323;Bob Price#47/5188;Oliver Brdiczka#35/6810	13-18	https://doi.org/10.1145/2378023.2378027
+selfiot	2012	paper	Autonomic pervasive applications driven by abstract specifications	Ozan Günalp#144/9382;Levent Gürgen#51/4058;Vincent Lestideau#31/1453;Philippe Lalanda#34/4501	19-24	https://doi.org/10.1145/2378023.2378028
+selfiot	2012	paper	Autonomic computing system for self-management of machine-to-machine networks	Mahdi Ben Alaya#118/0824;Salma Matoussi#224/0947;Thierry Monteil#74/2587;Khalil Drira#08/1934	25-30	https://doi.org/10.1145/2378023.2378029
+selfiot	2012	paper	A distributed model for approximate service provisioning in internet of things	Chayan Sarkar#01/10806;Vijay S. Rao#66/7413;R. Venkatesha Prasad#01/6745;Abdur Rahim#136/0024;Ignas Niemegeers#23/3922	31-36	https://doi.org/10.1145/2378023.2378030
+mbds	2012	paper	Hierarchical merge for scalable MapReduce	Xinyu Que#60/2538;Yandong Wang#54/6926-1;Cong Xu#;Weikuan Yu#50/1859	1-6	https://doi.org/10.1145/2378356.2378358
+mbds	2012	paper	Project Hoover: auto-scaling streaming map-reduce applications	Rajalakshmi Ramesh#;Liting Hu#10/6462;Karsten Schwan#s/KarstenSchwan	7-12	https://doi.org/10.1145/2378356.2378359
+mbds	2012	paper	Light-weight black-box failure detection for distributed systems	Jiaqi Tan#;Soila Kavulya#20/2046;Rajeev Gandhi#10/3954;Priya Narasimhan#n/PriyaNarasimhan	13-18	https://doi.org/10.1145/2378356.2378360
+mbds	2012	paper	Flex-KV: enabling high-performance and flexible KV systems	Amar Phanishayee#14/877;David G. Andersen#a/DavidGAndersen;Himabindu Pucha#93/5068;Anna Povzner#39/2817;Wendy Belluomini#04/2451	19-24	https://doi.org/10.1145/2378356.2378361
+mbds	2012	paper	Experiences with workload management in splunk	Ledion Bitincka#42/582;Archana Ganapathi#88/2029;Steve Zhang#69/2537	25-30	https://doi.org/10.1145/2378356.2378363
+mbds	2012	invited	Big data @ facebook	Aravind Menon#93/6370	31-32	https://doi.org/10.1145/2378356.2378364
+mbds	2012	invited	Challenges and lessons learned building monitoring and diagnostics tools for hadoop	Matthew Jacobs#16/4249	33-34	https://doi.org/10.1145/2378356.2378365
+mbds	2012	invited	Storage provisioning and allocation in a large cloud environment	Murray Stokely#99/5121;Arif Merchant#40/3294	35-36	https://doi.org/10.1145/2378356.2378366
+mbds	2012	invited	The vertica database: SQL RDBMS for managing big data	Chuck Bear#32/6287;Andrew Lamb#;Nga Tran#	37-38	https://doi.org/10.1145/2378356.2378367
+mbds	2012	invited	Big data benchmarking	Chaitan Baru#;Milind Bhandarkar#134/4057;Raghunath Nambiar#;Meikel Poess#;Tilmann Rabl#10/760	39-40	https://doi.org/10.1145/2378356.2378368
+mbds	2012	invited	Big Data and NoSQL with Amazon DynamoDB	Simone Brunozzi#	41-42	https://doi.org/10.1145/2378356.2378369
+fedclouds	2012	paper	Optimizing VM placement for HPC in the cloud	Abhishek Gupta#;Dejan Milojicic#53/726;Laxmikant V. Kalé#k/LaxmikantVKale	1-6	https://doi.org/10.1145/2378975.2378977
+fedclouds	2012	paper	Virtualizing HPC applications using modern hypervisors	Alexander Kudryavtsev#129/5410;Vladimir Koshelev#129/5435;Boris Pavlovic#;Arutyun Avetisyan#19/613	7-12	https://doi.org/10.1145/2378975.2378978
+fedclouds	2012	paper	GENICloud and transcloud	Andy Bavier#98/2846;Yvonne Coady#c/YvonneCoady;Tony Mack#;Chris Matthews#32/2548;Joe Mambretti#12/680;Rick McGeer#32/2207;Paul Mueller#89/11;Alex Snoeren#s/AlexCSnoeren;Marco Yuen#54/10236	13-18	https://doi.org/10.1145/2378975.2378980
+fedclouds	2012	paper	A mechanism to measure quality-of-service in a federated cloud environment	Shoumen Bardhan#;Dejan Milojicic#53/726	19-24	https://doi.org/10.1145/2378975.2378981
+fedclouds	2012	paper	Design of an accounting and metric-based cloud-shifting and cloud-seeding framework for federated clouds and bare-metal environments	Gregor von Laszewski#25/1180;Hyungro Lee#72/10786;Javier Diaz#;Fugang Wang#12/7869;Koji Tanaka#55/2521;Shubhada Karavinkoppa#;Geoffrey C. Fox#f/GeoffreyFox;Tom Furlani#06/833	25-32	https://doi.org/10.1145/2378975.2378982
+fedclouds	2012	paper	Infrastructure outsourcing in multi-cloud environment	Kate Keahey#k/KatarzynaKeahey;Patrick Armstrong#40/5121;John Bresnahan#15/5040;David LaBissoniere#;Pierre Riteau#10/7684	33-38	https://doi.org/10.1145/2378975.2378984
+fedclouds	2012	paper	Network-aware scheduling of mapreduce framework on distributed clusters over high speed networks	Praveenkumar Kondikoppa#136/2930;Chui-Hui Chiu#136/2940;Cheng Cui#125/8675;Lin Xue#30/6547;Seung-Jong Park#42/2979	39-44	https://doi.org/10.1145/2378975.2378985
+fedclouds	2012	paper	Federated cloud-based big data platform in telecommunications	Chao Deng#;Ling Qian#18/7558;Meng Xu#;Yujian Du#95/7558;Zhiguo Luo#86/5369;Shaoling Sun#	44-48	https://doi.org/10.1145/2378975.2378987
+ai4as	2023	keynote	Keynote	Sherif Abdelwahed#a/SherifAbdelwahed		programme
+ai4as	2024	keynote	From Attack Trees to Timed Stochastic Games	Stefano Iannucci#16/8326		programme
+ai4as	2025	keynote	Towards an Autonomous Patient Recommendation System	Shahram Rahimi#193/9104		programme
+sasso	2025	keynote	On Scalability in Living and Computing Systems	Kirstie L. Bellman#85/6095		programme
+sps	2022	talk	Self-protecting systems for smart-factories	Emiliano Casalicchio#10/2438		programme
+mrt	2016	keynote	InfoSymbioticSystems/DDDAS	Frederica Darema#65/5213		programme
+esos	2013	invited	One, Few, Many: How the Number of Cooperating Agents Affects Strategies for Self-Organized Behavior	Phyllis R. Nelson#83/3603		programme

@@ -1,0 +1,5 @@
+# MRT-ICAC 2017 (workshop no. 2), held with ICAC 2017
+# source: https://dblp.org/ (conf/icac/2017; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+Soft-Goal Approximation Context Awareness of Goal-Driven Self-Adaptive Systems | Aurelien Vialon {Aurelien Vialon Dblpcaexdghf}; Kenji Tei {Kenji Tei Dblpgixdedf}; Samir Aknine {Samir Aknine Dblpgixbche}
+Mitigating the Inevitable Failure of Knowledge Representation | Christopher Landauer {Christopher Landauer Dblpdcxbef}
+A Dynamic Software Product Line Approach for Adaptation Planning in Autonomic Computing Systems | Martin Pfannemüller {Martin Pfannemüller Dblpbigxbbfb}; Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}; Markus Weckesser {Markus Weckesser Dblpbhexjcfg}; Christian Becker {Christian Becker Dblpbxchristianbecker}

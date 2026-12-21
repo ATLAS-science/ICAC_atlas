@@ -1,0 +1,7 @@
+# SaSSO 2026 (workshop no. 4), held with ACSOS 2026
+# source: https://dblp.org/ (conf/acsos/2026c; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+Rule-Based Self-Governance for Green-Claim Control in AI Retail Recommendations | Zahra Atf {Zahra Atf Dblpdghxbhfi}; Peter R. Lewis {Peter R. Lewis Dblpcexeeia}
+Theory of Mind-inspired Reflective AI for Sustainable Small Language Model Orchestration | Sofia Baxter {Sofia Baxter Dblpefbxdcbg}; Huma Samin {Huma Samin Dblpcecxheag}; Aishwaryaprajna {Aishwaryaprajna Dblpceexejjh}
+Macro-to-micro behavioural mappings in distributed systems: a characterisation on event structures | Roberto Casadei {Roberto Casadei Dblpbidxfbfj}; Paolo Baldini {Paolo Baldini Dblpigxghij}; Niccolò Castronuovo {Niccolò Castronuovo Dblpbhgxiijd}
+School-Meal Menu Planning: A Self-Organised, Sustainable and Scalable Approach | Savannah Dysard {Savannah Dysard Dblpefbxdaff}; Samrat Singh {Samrat Singh Dblpefbxcdch}; Lesley Drake {Lesley Drake Dblpefbxcebe}; Matthew Scott {Matthew Scott Dblpjcxbbabaye}; Ella Bettison {Ella Bettison Dblpeafxbdba}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}
+Self-Fulfilling Expectations: Evolutionary Game Theory with Endogenous Social Fields | Nathan Lloyd {Nathan Lloyd Dblpdgfxchad}; Peter R. Lewis {Peter R. Lewis Dblpcexeeia}

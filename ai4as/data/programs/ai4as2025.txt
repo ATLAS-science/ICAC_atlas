@@ -1,0 +1,7 @@
+# AI4AS 2025 (workshop no. 3), held with ACSOS 2025
+# source: https://dblp.org/ (conf/acsos/2025c; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# source: data/sources/workshop-papers.tsv (OpenAlex and the workshop's programme, read 2026-12-21)
+@keynote Towards an Autonomous Patient Recommendation System | Shahram Rahimi {Shahram Rahimi Dblpbjdxjbae}
+Adapting the Behavior of Reinforcement Learning Agents to Changing Action Spaces and Reward Functions | Raúl de la Rosa {Raúl de la Rosa Dblpbjgxjihh}; Ivana Dusparic {Ivana Dusparic Dblphhxhcd}; Nicolás Cardozo {Nicolás Cardozo Dblpfhxjbha}
+Causal Knowledge Transfer for Multi-Agent Reinforcement Learning in Dynamic Environments | Kathrin Korte {Kathrin Korte Dblpebdxdaea}; Christian Medeiros Adriano {Christian Medeiros Adriano Dblpfaxdicb}; Sona Ghahremani {Sona Ghahremani Dblpbjbxdbhb}; Holger Giese {Holger Giese Dblpbdxbdei}
+Lightweight Temporal Consistency for Grid-Based Obstacle Detection in Edge Devices | Omer Kurkutlu {Omer Kurkutlu Dblpeafxfaeb}; Arman Roohi {Arman Roohi Dblpbgbxibac}

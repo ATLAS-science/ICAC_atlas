@@ -1,0 +1,5 @@
+# SPS 2019 (workshop no. 1), held with ICAC 2019
+# source: https://dblp.org/ (conf/saso/2019fasw; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+MAPE-SAC: A Framework to Dynamically Manage Security Assurance Cases | Sharmin Jahan {Sharmin Jahan Dblpcahxdefa}; Matthew Pasco {Matthew Pasco Dblpcegxjfgi}; Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}; Philip K. McKinley {Philip K. McKinley Dblpmxphilipkmckinley}; Betty H. C. Cheng {Betty H. C. Cheng Dblpjdxceea}
+A Self-Protecting Control Application for IIoT | Gabriele Gualandi {Gabriele Gualandi Dblpbiexhhfb}; Emiliano Casalicchio {Emiliano Casalicchio Dblpbaxcedi}
+A Performance Evaluation of Deep Reinforcement Learning for Model-Based Intrusion Response | Stefano Iannucci {Stefano Iannucci Dblpbgxidcg}; Ovidiu Daniel Barba {Ovidiu Daniel Barba Dblpcegxjfci}; Valeria Cardellini {Valeria Cardellini Dblpcxvaleriacardellini}; Ioana Banicescu {Ioana Banicescu Dblpbxioanabanicescu}

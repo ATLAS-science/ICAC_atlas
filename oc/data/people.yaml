@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alexander-jungmann-dblpdaxbaiic, dblp: "30/10882"}
+  - {id: name:alexander-von-renteln-dblpfcxhac, dblp: "52/702"}
+  - {id: name:ana-l-c-bazzan-dblpbxanalcbazzan, dblp: "b/AnaLCBazzan"}
+  - {id: name:andre-m-machado-dblpbbixdjge, dblp: "118/3964"}
+  - {id: name:arno-wacker-dblpcjxcjii, dblp: "29/2988"}
+  - {id: name:behnam-banitalebi-dblpgdxfdhd, dblp: "63/5373"}
+  - {id: name:benjamin-werdehausen-dblpceexccfe, dblp: "244/2254"}
+  - {id: name:bernd-kleinjohann-dblpaaxchbh, dblp: "00/2717"}
+  - {id: name:christian-scheel-dblpdixfdfb, dblp: "38/5351"}
+  - {id: name:florian-allerding-dblpibxdgcg, dblp: "81/3626"}
+  - {id: name:florian-nafz-dblpejxdjag, dblp: "49/3906"}
+  - {id: name:hartmut-schmeck-dblpsxhartmutschmeck, dblp: "s/HartmutSchmeck"}
+  - {id: name:hedda-r-schmidtke-dblpffxfcaf, dblp: "55/5205"}
+  - {id: name:hella-seebach-dblpcccxaeea, dblp: "222/0440"}
+  - {id: name:jan-lutterbeck-dblpceexceae, dblp: "244/2404"}
+  - {id: name:leonid-batyuk-dblphdxefe, dblp: "73/454"}
+  - {id: name:lisa-kleinjohann-dblpbhxfehg, dblp: "17/5476"}
+  - {id: name:mathias-pacher-dblphexfgdd, dblp: "74/5633"}
+  - {id: name:michael-beigl-dblpjhxebhi, dblp: "97/4178"}
+  - {id: name:peter-fischer-dblpcjxgbc, dblp: "29/612"}
+  - {id: name:sahin-albayrak-dblpaxsahinalbayrak, dblp: "a/SahinAlbayrak"}
+  - {id: name:seyit-ahmet-camtepe-dblpffxdfei, dblp: "55/3548"}
+  - {id: name:takashi-miyaki-dblpaaxgdah, dblp: "00/6307"}
+  - {id: name:torben-weis-dblpdjxgafh, dblp: "39/6057"}
+  - {id: name:uwe-brinkschulte-dblpafxddjg, dblp: "05/3396"}
+  - {id: name:wolfgang-reif-dblprxwolfgangreif, dblp: "r/WolfgangReif"}
+  - {id: name:yaochu-jin-dblpjxyaochujin, dblp: "j/YaochuJin"}

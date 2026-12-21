@@ -1,0 +1,14 @@
+# BADS 2009 (workshop no. 1), held with ICAC 2009
+# source: https://dblp.org/ (conf/icac/2009bads; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+Characterizing fault tolerance in genetic programming | Daniel Lombraña González {Daniel Lombraña González Dblpicxiig}; Francisco Fernández de Vega {Francisco Fernández de Vega Dblpvxinciscofernandezdevega}; Henri Casanova {Henri Casanova Dblpcfxggag}
+Proactive information caching for efficient resource discovery in a self-structured grid | Amos Brocco {Amos Brocco Dblpgcxgci}; Apostolos Malatras {Apostolos Malatras Dblpjhxbihj}; Béat Hirsbrunner {Béat Hirsbrunner Dblpedxbacf}
+Crystal-growth-inspired algorithms for computational grids | Yuriy Brun {Yuriy Brun Dblpfbxbfbi}; Nenad Medvidovic {Nenad Medvidovic Dblpgfxbhci}
+An innovative perspective on mapping in grids | Ivanoe De Falco {Ivanoe De Falco Dblpdxivanoedefalco}; Domenico Maisto {Domenico Maisto Dblpfexdbha}; Umberto Scafuri {Umberto Scafuri Dblphdxeicg}; Ernesto Tarantino {Ernesto Tarantino Dblpcjxdjhb}; Antonio Della Cioppa {Antonio Della Cioppa Dblpgaxcgda}
+A distributed ant-based algorithm for numerical optimization | Peter Korosec {Peter Korosec Dblpgexbcf}; Jurij Silc {Jurij Silc Dblpggxehg}
+Evolutionary p2p network adaptively changing its topologies for reliable searching | Kei Ohnishi {Kei Ohnishi Dblpghxebhg}; Kento Ichikawa {Kento Ichikawa Dblpbaxggia}; Yuji Oie {Yuji Oie Dblpbcxdiai}
+An evaporative approach to handle dynamics in diffusive aggregation schemes | Nicola Bicocchi {Nicola Bicocchi Dblphexhabe}; Marco Mamei {Marco Mamei Dblpjaxgfdc}; Franco Zambonelli {Franco Zambonelli Dblpfexdbea}
+Asynchronous simulation of a self-synchronized duty-cycling mechanism for mobile sensor networks | Hugo Hernández {Hugo Hernández Dblpcixgeja}; Christian Blum {Christian Blum Dblpbxcblum}
+Power-efficient epidemic information dissemination in sensor networks | Benoît Garbinato {Benoît Garbinato Dblpfexcccj}; Denis Rochat {Denis Rochat Dblpjcxdihj}; Marco Tomassini {Marco Tomassini Dblpiexhih}
+Swarm intelligence based energy saving and load balancing in wireless ad hoc networks | Floriano De Rango {Floriano De Rango Dblpgfxeibb}; Mauro Tropea {Mauro Tropea Dblpeexdced}
+High performance genetic programming on GPU | Denis Robilliard {Denis Robilliard Dblpeaxbghj}; Virginie Marion {Virginie Marion Dblpeaxcbg}; Cyril Fonlupt {Cyril Fonlupt Dblpbfxbgjf}
+Fastest parallel molecular algorithms for the elliptic curve discrete logarithm problem over GF(2n) | Gennaro Iaccarino {Gennaro Iaccarino Dblpjexbejc}; Tommaso Mazza {Tommaso Mazza Dblpmxtommasomazza}

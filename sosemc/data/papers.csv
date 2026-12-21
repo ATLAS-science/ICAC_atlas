@@ -1,0 +1,7 @@
+edition,year,kind,title,people,session,programme
+1,2016,paper,Support Services for Applications Execution in Multi-clouds Environments,Daniel Pop; Gabriel Iuhasz; Ciprian Craciun; Silviu Panica,,sosemc2016.txt
+1,2016,paper,An Energy-Aware Adaptation Model for Big Data Platforms,Emiliano Casalicchio; Lars Lundberg; Sogand Shirinbab,,sosemc2016.txt
+1,2016,paper,Managing Cloud Infrastructures by a Multi-layer Data Analytics,Arnak V. Poghosyan; Ashot N. Harutyunyan; Naira M. Grigoryan,,sosemc2016.txt
+1,2016,paper,Gru: An Approach to Introduce Decentralized Autonomic Behavior in Microservices Architectures,Luca Florio; Elisabetta Di Nitto,,sosemc2016.txt
+2,2017,paper,Compression for Time Series Databases Using Independent and Principal Component Analysis,Arnak V. Poghosyan; Ashot N. Harutyunyan; Naira M. Grigoryan,,sosemc2017.txt
+2,2017,paper,Scalability Analysis of Cloud Software Services,Gunnar Brataas; Nikolas Herbst; Simon Ivansek; Jure Polutnik,,sosemc2017.txt

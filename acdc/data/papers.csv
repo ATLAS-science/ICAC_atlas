@@ -1,0 +1,10 @@
+edition,year,kind,title,people,session,programme
+1,2009,paper,Automatic exploration of datacenter performance regimes,Peter Bodík; Rean Griffith; Charles Sutton; Armando Fox; Michael I. Jordan; David A. Patterson,,acdc2009.txt
+1,2009,paper,A distributed control framework for performance management of virtualized computing environments: some preliminary results,Rui Wang; Nagarajan Kandasamy,,acdc2009.txt
+1,2009,paper,Automated control in cloud computing: challenges and opportunities,Harold C. Lim; Shivnath Babu; Jeffrey S. Chase; Sujay S. Parekh,,acdc2009.txt
+1,2009,paper,Elastic management of cluster-based services in the cloud,Rafael Moreno-Vozmediano; Rubén S. Montero; Ignacio Martín Llorente,,acdc2009.txt
+1,2009,paper,Virtual machine contracts for datacenter and cloud computing environments,Jeanna N. Matthews; Tal Garfinkel; Christofer Hoff; Jeff Wheeler,,acdc2009.txt
+1,2009,paper,Applicability of the willow architecture for cloud management,Zach Hill; Marty Humphrey,,acdc2009.txt
+1,2009,paper,Making cluster applications energy-aware,Nedeljko Vasic; Martin Barisits; Vincent Salzgeber; Dejan Kostic,,acdc2009.txt
+1,2009,paper,Tashi: location-aware cluster management,Michael A. Kozuch; Michael P. Ryan; Richard Gass; Steven W. Schlosser; David R. O'Hallaron; James Cipar; Elie Krevat; Julio López; Michael Stroucken; Gregory R. Ganger,,acdc2009.txt
+1,2009,paper,Dynamic cost-efficient replication in data clouds,Nicolas Bonvin; Thanasis G. Papaioannou; Karl Aberer,,acdc2009.txt
