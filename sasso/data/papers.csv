@@ -1,0 +1,22 @@
+edition,year,kind,title,people,session,programme
+1,2023,paper,Hierarchy Beyond Top-Down Control: The Architecture of Self-Organised Social Systems,Louisa Jane Di Felice; Ada Diaconescu,,sasso2023.txt
+1,2023,paper,Interoperable AI for Self-Organisation,Stefan Sarkadi; Fabien Gandon,,sasso2023.txt
+1,2023,paper,"Recovering the Sense of ""We""",Stavros Anagnou,,sasso2023.txt
+1,2023,paper,Sustainable AI & Agricultural Technologies,Stefan Sarkadi; Ionut Moraru; Louise Manning,,sasso2023.txt
+1,2023,paper,Sustainable Self-Organisation of Socio- Techno- Ecological Systems,Asimina Mertzani; Jeremy Pitt,,sasso2023.txt
+1,2023,paper,The Sustainable Foraging Problem,Aishwaryaprajna; Peter R. Lewis,,sasso2023.txt
+2,2024,paper,Surrogate Models of Self-Organising Systems,Tobias Buhl; Sebastian von Mammen,,sasso2024.txt
+2,2024,paper,Towards Self-Organisation in Multi-Task Scheduling for Multi-Satellite Missions,Abhijit Chatterjee; Aishwaryaprajna,,sasso2024.txt
+2,2024,paper,Towards a Comparative Analysis of Policy-Making Distribution in Hierarchical Organisations - the Epidemic Management Case Study,Jeanne Jolivet; Julien Raymond; Ada Diaconescu; Louisa Jane Di Felice,,sasso2024.txt
+2,2024,paper,A Socio-Technical Perspective on Fostering Sustainable Community Development via Social Capital and Social Cohesion,Nathan Lloyd; Peter R. Lewis,,sasso2024.txt
+2,2024,paper,Online Learning of Temporal Dependencies for the Sustainable Foraging Problem,John Payne; Aishwaryaprajna; Peter R. Lewis,,sasso2024.txt
+2,2024,paper,Meta-Level Scalability Issues in Analysing the Scalability of Self-Organisation,Matthew Scott; Jeremy Pitt,,sasso2024.txt
+3,2025,keynote,On Scalability in Living and Computing Systems,Kirstie L. Bellman,,sasso2025.txt
+3,2025,paper,The Institution Bootstrapping Problem and Some Counter-Intuitive Solutions,Stavros Anagnou; Christoph Salge; Peter R. Lewis,,sasso2025.txt
+3,2025,paper,Surrogate Modelling for Complexity Reduction in Self-Organising Multi-Agent Systems,Tobias Buhl; Sebastian von Mammen,,sasso2025.txt
+3,2025,paper,Modelling Collaborative Resilient Behavior of Multi-Agent Systems,Elena Troubitsyna,,sasso2025.txt
+4,2026,paper,Rule-Based Self-Governance for Green-Claim Control in AI Retail Recommendations,Zahra Atf; Peter R. Lewis,,sasso2026.txt
+4,2026,paper,Theory of Mind-inspired Reflective AI for Sustainable Small Language Model Orchestration,Sofia Baxter; Huma Samin; Aishwaryaprajna,,sasso2026.txt
+4,2026,paper,Macro-to-micro behavioural mappings in distributed systems: a characterisation on event structures,Roberto Casadei; Paolo Baldini; Niccolò Castronuovo,,sasso2026.txt
+4,2026,paper,"School-Meal Menu Planning: A Self-Organised, Sustainable and Scalable Approach",Savannah Dysard; Samrat Singh; Lesley Drake; Matthew Scott; Ella Bettison; Jeremy Pitt,,sasso2026.txt
+4,2026,paper,Self-Fulfilling Expectations: Evolutionary Game Theory with Endogenous Social Fields,Nathan Lloyd; Peter R. Lewis,,sasso2026.txt

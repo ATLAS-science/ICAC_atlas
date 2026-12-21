@@ -1,0 +1,11 @@
+# OC 2011, held with ICAC 2011
+# source: https://dblp.org/ (conf/icac/2011oc; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+@keynote Morphogenetic self-organization of collective systems | Yaochu Jin {Yaochu Jin Dblpjxyaochujin}
+Ensuring correct self-reconfiguration in safety-critical applications by verified result checking | Peter Fischer {Peter Fischer Dblpcjxgbc}; Florian Nafz {Florian Nafz Dblpejxdjag}; Hella Seebach {Hella Seebach Dblpcccxaeea}; Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}
+Context-aware device self-configuration using self-organizing maps | Leonid Batyuk {Leonid Batyuk Dblphdxefe}; Christian Scheel {Christian Scheel Dblpdixfdfb}; Seyit Ahmet Çamtepe {Seyit Ahmet Çamtepe Dblpffxdfei}; Sahin Albayrak {Sahin Albayrak Dblpaxsahinalbayrak}
+Self-optimized collaborative data communication in wireless sensor networks | Behnam Banitalebi {Behnam Banitalebi Dblpgdxfdhd}; Takashi Miyaki {Takashi Miyaki Dblpaaxgdah}; Hedda R. Schmidtke {Hedda R. Schmidtke Dblpffxfcaf}; Michael Beigl {Michael Beigl Dblpjhxebhi}
+Self-adaptation in a network of social drivers: using random boolean networks | André M. Machado {André M. Machado Dblpbbixdjge}; Ana L. C. Bazzan {Ana L. C. Bazzan Dblpbxanalcbazzan}
+Towards a real-world scenario for investigating organic computing principles in heterogeneous societies of robots | Alexander Jungmann {Alexander Jungmann Dblpdaxbaiic}; Jan Lutterbeck {Jan Lutterbeck Dblpceexceae}; Benjamin Werdehausen {Benjamin Werdehausen Dblpceexccfe}; Bernd Kleinjohann {Bernd Kleinjohann Dblpaaxchbh}; Lisa Kleinjohann {Lisa Kleinjohann Dblpbhxfehg}
+Introducing a simplified implementation of the AHS organic middleware | Alexander von Renteln {Alexander von Renteln Dblpfcxhac}; Uwe Brinkschulte {Uwe Brinkschulte Dblpafxddjg}; Mathias Pacher {Mathias Pacher Dblphexfgdd}
+Self-stabilizing embedded systems | Torben Weis {Torben Weis Dblpdjxgafh}; Arno Wacker {Arno Wacker Dblpcjxcjii}
+Organic smart home: architecture for energy management in intelligent buildings | Florian Allerding {Florian Allerding Dblpibxdgcg}; Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}

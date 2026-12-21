@@ -1,0 +1,7 @@
+# SOSeMC 2016 (workshop no. 1), held with ICAC 2016
+# source: https://dblp.org/ (conf/icac/2016; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# front matter or no authors, left out: Preface to SOSeMC 2016
+Support Services for Applications Execution in Multi-clouds Environments | Daniel Pop {Daniel Pop Dblpiixfdab}; Gabriel Iuhasz {Gabriel Iuhasz Dblpbcaxbige}; Ciprian Craciun {Ciprian Craciun Dblpffxiebd}; Silviu Panica {Silviu Panica Dblpedxhgbg}
+An Energy-Aware Adaptation Model for Big Data Platforms | Emiliano Casalicchio {Emiliano Casalicchio Dblpbaxcedi}; Lars Lundberg {Lars Lundberg Dblpfixdfg}; Sogand Shirinbab {Sogand Shirinbab Dblpbdixacga}
+Managing Cloud Infrastructures by a Multi-layer Data Analytics | Arnak V. Poghosyan {Arnak V. Poghosyan Dblpbddxdhgf}; Ashot N. Harutyunyan {Ashot N. Harutyunyan Dblphixcihb}; Naira M. Grigoryan {Naira M. Grigoryan Dblpcfxjccf}
+Gru: An Approach to Introduce Decentralized Autonomic Behavior in Microservices Architectures | Luca Florio {Luca Florio Dblpbghxhifb}; Elisabetta Di Nitto {Elisabetta Di Nitto Dblphgxegdf}

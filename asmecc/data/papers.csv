@@ -1,0 +1,5 @@
+edition,year,kind,title,people,session,programme
+1,2023,paper,Infrastructures for the Edge-Cloud Continuum on a Small Scale: A Practical Case Study,Martina Baiardi; Giovanni Ciatto; Danilo Pianini,,asmecc2023.txt
+1,2023,paper,Modelling Adaptive Autonomic Cloud Application Utility Using Template Functions,Marta Rózanska; Geir Horn,,asmecc2023.txt
+1,2023,paper,Parallelising an Aggregate Programming Framework with Message-Passing Interface,Giorgio Audrito; Alberto Riccardo Martinelli; Gianluca Torta,,asmecc2023.txt
+1,2023,paper,Self-Adaptive Service Deployment for Resilience of Smart Manufacturing Architectures,Hoai My Van; Alexandre Sawczuk da Silva; Tim Knissel; Gereon Weiss,,asmecc2023.txt

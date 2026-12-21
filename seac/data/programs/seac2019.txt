@@ -1,0 +1,5 @@
+# SeAC 2019, held with ICAC 2019
+# source: https://dblp.org/ (conf/saso/2019fasw; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+Metrics for Self-Adaptive Queuing in Middleware for Internet of Things | Peeranut Chindanonda {Peeranut Chindanonda Dblpcegxjfgd}; Vladimir Podolskiy {Vladimir Podolskiy Dblpcafxiaib}; Michael Gerndt {Michael Gerndt Dblpgxmichaelgerndt}
+Utilizing Clustering to Optimize Resource Demand Estimation Approaches | Johannes Grohmann {Johannes Grohmann Dblpcaexdidf}; Simon Eismann {Simon Eismann Dblpbhixebhc}; André Bauer {André Bauer Dblpbhxdbhi}; Marwin Züfle {Marwin Züfle Dblpcegxjfej}; Nikolas Herbst {Nikolas Herbst Dblpbdaxeaie}; Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}
+Optimizing Cloud Caches For Free: A Case for Autonomic Systems with a Serverless Computing Approach | Xavier Andrade {Xavier Andrade Dblpbebxgeia}; Jorge Cedeno {Jorge Cedeno Dblpcegxjfga}; Edwin F. Boza {Edwin F. Boza Dblpbjjxiiah}; Harold Aragon {Harold Aragon Dblpceaxjbgj}; Cristina L. Abad {Cristina L. Abad Dblpiixcic}; Jorge R. Murillo {Jorge R. Murillo Dblpcbfxddah}

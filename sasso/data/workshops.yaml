@@ -1,0 +1,16 @@
+# All SaSSO workshops, held together with ICAC (ACSOS since 2020), at the same place, in the same week.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number, where known, is in the comment
+# year     year it took place
+# dates    the workshop's own day where known, else the days of the conference
+# place    city and country: the place of the conference that year
+# web      the page of the conference or of the proceedings
+# program  the file in data/programs/ with its papers ("" = not in yet)
+# checked  true when dates and papers were read in the proceedings or the programme
+# host     the conference it was held together with: always ICAC / ACSOS (icac), so in the joint atlas
+#          its galaxy lies inside the ACSOS (ICAC) galaxy
+
+- {n: 1, year: 2023, dates: "September 25-29, 2023", place: "Toronto, Canada", web: "https://2023.acsos.org/", program: "sasso2023.txt", checked: true, host: icac}   # 1st SaSSO, with ACSOS 2023
+- {n: 2, year: 2024, dates: "September 16-20, 2024", place: "Aarhus, Denmark", web: "https://2024.acsos.org/", program: "sasso2024.txt", checked: true, host: icac}   # 2nd SaSSO, with ACSOS 2024
+- {n: 3, year: 2025, dates: "September 29 - October 3, 2025", place: "Tokyo, Japan", web: "https://2025.acsos.org/", program: "sasso2025.txt", checked: true, host: icac}   # 3rd SaSSO, with ACSOS 2025
+- {n: 4, year: 2026, dates: "September 7-11, 2026", place: "Cesena, Italy", web: "https://2026.acsos.org/", program: "sasso2026.txt", checked: true, host: icac}   # 4th SaSSO, with ACSOS 2026

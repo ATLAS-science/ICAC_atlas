@@ -1,0 +1,21 @@
+edition,year,kind,title,people,session,programme
+1,2017,paper,An Architecture for Self-Awareness Experiments,Christopher Landauer; Kirstie L. Bellman,,seac2017.txt
+1,2017,paper,Learning Knowledge of Agency,Justin Brody; Samuel Levin; Samuel Shapiro,,seac2017.txt
+1,2017,paper,Language Support for Modular Autonomic Managers in Reconfigurable Software Components,Frederico Alvares; Gwenaël Delaval; Éric Rutten; Lionel Seinturier,,seac2017.txt
+3,2019,paper,Metrics for Self-Adaptive Queuing in Middleware for Internet of Things,Peeranut Chindanonda; Vladimir Podolskiy; Michael Gerndt,,seac2019.txt
+3,2019,paper,Utilizing Clustering to Optimize Resource Demand Estimation Approaches,Johannes Grohmann; Simon Eismann; André Bauer; Marwin Züfle; Nikolas Herbst; Samuel Kounev,,seac2019.txt
+3,2019,paper,Optimizing Cloud Caches For Free: A Case for Autonomic Systems with a Serverless Computing Approach,Xavier Andrade; Jorge Cedeno; Edwin F. Boza; Harold Aragon; Cristina L. Abad; Jorge R. Murillo,,seac2019.txt
+4,2020,paper,Awareness without Neural Networks: Achieving Self-Aware AI via Evolutionary and Adversarial Processes,Nigel Greenwood; Brruntha Sundaram; Alexander Muirhead; James Copperthwaite,,seac2020.txt
+4,2020,paper,Towards a Continuous Assessment of Stability in (Self-)Adaptation Behaviour,Martin Goller; Sven Tomforde,,seac2020.txt
+4,2020,paper,EnTrace: Achieving Enhanced Traceability in Self-Aware Computing Systems,Martin Pfannemüller; Martin Breitbach; Christian Becker,,seac2020.txt
+4,2020,paper,"A Swarm-fleet Infrastructure as a Scenario for Proactive, Hybrid Adaptation of System Behaviour",Sven Tomforde; Christian Gruhl; Bernhard Sick,,seac2020.txt
+4,2020,paper,Extending Context Awareness by Anticipating Uncertainty with Enki and Darjeeling,Sharmin Jahan; Ian Riley; Charles Walter; Rose F. Gamble,,seac2020.txt
+4,2020,paper,Autonomous State-Management Support in Distributed Self-adaptive Systems,Roberto Rodrigues Filho; Barry Porter,,seac2020.txt
+4,2020,paper,Bitflow: An In Situ Stream Processing Framework,Anton Gulenko; Alexander Acker; Florian Schmidt; Sören Becker; Odej Kao,,seac2020.txt
+4,2020,paper,Micro-controllers: Promoting Structurally Flexible Controllers in Self-Aware Computing Systems,Bento R. Siqueira; Fabiano Cutigi Ferrari; Thomas Vogel; Rogério de Lemos,,seac2020.txt
+5,2021,paper,A Novel Technique for Mapping Jammed Areas in Connected and Autonomous Vehicles (CAVs),Md Shah Alam; Abiral Acharya; Jared Oluoch,,seac2021.txt
+5,2021,paper,Applying Security-Awareness to Service-Based Systems,Sharmin Jahan; Rose F. Gamble,,seac2021.txt
+5,2021,paper,Assessment of Configuration Stability and Variability in Collections of Self-Adaptive Systems,Sven Tomforde; Martin Goller,,seac2021.txt
+5,2021,paper,Hybrid Planning with Receding Horizon: A Case for Meta-self-awareness,Sona Ghahremani; Holger Giese,,seac2021.txt
+5,2021,paper,Reflective Learning Classifier Systems for Self-Adaptive and Self-Organising Agents,Anthony Stein; Sven Tomforde,,seac2021.txt
+5,2021,paper,Self-Awareness as a Prerequisite for Self-Adaptivity in Computing Systems,Ana Petrovska,,seac2021.txt

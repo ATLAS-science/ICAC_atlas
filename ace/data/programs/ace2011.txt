@@ -1,0 +1,7 @@
+# ACE 2011 (workshop no. 1), held with ICAC 2011
+# source: data/sources/workshop-papers.tsv (OpenAlex and the workshop's programme, read 2026-12-21)
+@keynote In search of synergies between policy-based systems management and economic models for autonomic computing | Richard John Anthony {Richard John Anthony Dblpaexdacj}
+The use of economic models to capture importance policy for autonomic database management systems | Patrick Martin {Patrick Martin Dblpmxpatrickmartin}; Mingyi Zhang; Wendy Powley {Wendy Powley Dblpgexfdgd}; Harley Boughton {Harley Boughton Dblphixbidh}; Paul Bird {Paul Bird Dblpddxdjih}; Randy Horman {Randy Horman Dblpdcxbiaf}
+Low-energy automated scheduling of computing resources | Christian Bodenstein {Christian Bodenstein Dblpdfxhceg}; Markus Hedwig {Markus Hedwig Dblpbexbdih}; Dirk Neumann {Dirk Neumann Dblpjaxbeab}
+STACEE: enhancing storage clouds using edge devices | Dirk Neumann {Dirk Neumann Dblpjaxbeab}; Christian Bodenstein {Christian Bodenstein Dblpdfxhceg}; Omer F. Rana {Omer F. Rana Dblprxomerfrana}; Ruby Krishnaswamy {Ruby Krishnaswamy Dblpaixfedc}
+Autonomic benchmarking for cloud infrastructures: an economic optimization model | Steffen Haak {Steffen Haak Dblphixjhci}; Michael Menzel

@@ -1,0 +1,6 @@
+# SPS 2021, held with ACSOS 2021
+# source: https://dblp.org/ (conf/acsos/2021c; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+An anytime algorithm for dynamic multi-agent task allocation problems | Qinyuan Li {Qinyuan Li Dblpbjjxfijf}; Minyi Li {Minyi Li Dblpiaxhbbgyb}; Bao Quoc Vo {Bao Quoc Vo Dblpcgxgg}; Ryszard Kowalczyk {Ryszard Kowalczyk Dblpbexcjfh}
+BDI-Dojo: developing robust BDI agents in evolving adversarial environments | Simon Pulawski {Simon Pulawski Dblpcjexdbaa}; Hoa Khanh Dam {Hoa Khanh Dam Dblphfxebje}; Aditya Ghose {Aditya Ghose Dblpgxadityakghose}
+Resiliency and Antifragility in Modern Software Systems- A Concept Paper | Partha P. Pal {Partha P. Pal Dblppxparthapratimpal}; Aaron Paulos {Aaron Paulos Dblphhxjhbe}; Richard E. Schantz {Richard E. Schantz Dblpejxgbh}
+U sing Clone Detection for Finding Signatures of Malware Families: A Case Study on FinSpy | Nils Scheidweiler {Nils Scheidweiler Dblpdahxehjd}; André Schäfer {André Schäfer Dblphexigee}; Wolfram Amme {Wolfram Amme Dblpfaxchfh}; Thomas S. Heinze {Thomas S. Heinze Dblpcjxbiab}

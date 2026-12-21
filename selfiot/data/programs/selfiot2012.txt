@@ -1,0 +1,8 @@
+# Self-IoT 2012 (workshop no. 1), held with ICAC 2012
+# source: data/sources/workshop-papers.tsv (OpenAlex and the workshop's programme, read 2026-12-21)
+Dynamic trust management for internet of things applications | Fenye Bao {Fenye Bao Dblpcdxijgi}; Ing-Ray Chen {Ing-Ray Chen Dblpcxingraychen}
+Mining network relationships in the internet of things | Pat Doody {Pat Doody Dblpajxdcjc}; Andrew Shields {Andrew Shields Dblpedexjdfh}
+Activity duration analysis for context-aware services using foursquare check-ins | Joan Melià-Seguí; Rui Zhang {Rui Zhang Dblpgaxcfdg}; Eugene Bart {Eugene Bart Dblpbbjxhdcd}; Bob Price {Bob Price Dblpehxfbii}; Oliver Brdiczka {Oliver Brdiczka Dblpdfxgiba}
+Autonomic pervasive applications driven by abstract specifications | Ozan Günalp {Ozan Günalp Dblpbeexjdic}; Levent Gürgen {Levent Gürgen Dblpfbxeafi}; Vincent Lestideau {Vincent Lestideau Dblpdbxbefd}; Philippe Lalanda {Philippe Lalanda Dblpdexefab}
+Autonomic computing system for self-management of machine-to-machine networks | Mahdi Ben Alaya {Mahdi Ben Alaya Dblpbbixaice}; Salma Matoussi {Salma Matoussi Dblpccexajeh}; Thierry Monteil {Thierry Monteil Dblphexcfih}; Khalil Drira {Khalil Drira Dblpaixbjde}
+A distributed model for approximate service provisioning in internet of things | Chayan Sarkar {Chayan Sarkar Dblpabxbaiag}; Vijay S. Rao {Vijay S. Rao Dblpggxhebd}; R. Venkatesha Prasad {R. Venkatesha Prasad Dblpabxghef}; Abdur Rahim {Abdur Rahim Dblpbdgxaace}; Ignas Niemegeers {Ignas Niemegeers Dblpcdxdjcc}

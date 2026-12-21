@@ -5,8 +5,7 @@
 # All papers of the proceedings, in the order of their first pages.
 # The book also holds the workshops held with the conference; they are left out here.
 # programme: https://web.archive.org/web/20171118225058/http://icac2017.ece.ohio-state.edu/program/program/ (read 2026-12-21)
-#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 28 papers of the proceedings placed in their sessions, 3 talks only in the programme, 8 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
-Soft-Goal Approximation Context Awareness of Goal-Driven Self-Adaptive Systems | Aurelien Vialon {Aurelien Vialon Dblpcaexdghf}; Kenji Tei {Kenji Tei Dblpgixdedf}; Samir Aknine {Samir Aknine Dblpgixbche}
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 28 papers of the proceedings placed in their sessions, 3 talks only in the programme, 7 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
 @session Keynotes | 
 @keynote The Role of models@run.time in Autonomic Systems: Keynote | Nelly Bencomo {Nelly Bencomo Dblpjgxggih}
 @keynote Smart Columbus Update | Mark Patton {Mark Patton Dblpdgxegig}

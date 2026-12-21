@@ -1,0 +1,12 @@
+# GMAC 2009 (workshop no. 1), held with ICAC 2009
+# source: data/sources/workshop-papers.tsv (OpenAlex and the workshop's programme, read 2026-12-21)
+Service mediation and negotiation bootstrapping as first achievements towards self-adaptable grid and cloud services | Ivona Brandic {Ivona Brandic Dblphbxcbdg}; Dejan Music {Dejan Music Dblpcgxhceh}; Schahram Dustdar {Schahram Dustdar Dblpdxsdustdar}
+Characterization of a computational grid as a complex system | Lovro Ilijašić {Lovro Ilijašić Dblpdbxhebe}; Lorenza Saitta {Lorenza Saitta Dblpsxlorenzasaitta}
+Developing autonomic distributed scientific applications: a case study from history matching using ensemble Kalman-filters | Yaakoub El-Khamra {Yaakoub El-Khamra Dblpagxbjce}; Shantenu Jha {Shantenu Jha Dblpfcxeeah}
+Investigating autonomic behaviours in grid-based computational science applications | Shantenu Jha {Shantenu Jha Dblpfcxeeah}; Manish Parashar {Manish Parashar Dblppxmanishparashar}; Omer Rana {Omer Rana Dblprxomerfrana}
+@invited The use of grids for fusion applications in Europe and future directions | Bob Jones {Bob Jones Dblpfaxgebf}
+@invited The grid observatory | Charles Loomis {Charles Loomis Dblpgfxcjha}
+Grid management support by means of collaborative learning agents | Wico Mulder {Wico Mulder Dblpdaxbaji}; Ceriel Jacobs {Ceriel Jacobs Dblphdxgabj}
+@invited Managing democratic grids: architecture and lessons learnt | Leandro Navarro {Leandro Navarro Dblpnxlnavarrom}
+@invited On the role of autonomics in emerging grid ecosystems | Manish Parashar {Manish Parashar Dblppxmanishparashar}
+Responsive elastic computing | Julien Perez {Julien Perez Dblpjbxfjdb}; Cécile Germain-Renaud {Cécile Germain-Renaud Dblpgaxbhdc}; Balázs Kégl {Balázs Kégl Dblpkxbalazskegl}; Charles Loomis {Charles Loomis Dblpgfxcjha}

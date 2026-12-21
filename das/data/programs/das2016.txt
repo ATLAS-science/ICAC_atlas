@@ -1,0 +1,8 @@
+# DAS 2016 (workshop no. 2), held with ICAC 2016
+# source: https://dblp.org/ (conf/icac/2016; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# front matter or no authors, left out: Preface to DAS 2016
+Benefit of Online Real-Time Data in the Braess Paradox with Anticipatory Routing | László Z. Varga {László Z. Varga Dblpbhxcbeg}
+Argus: Smartphone-Enabled Human Cooperation via Multi-agent Reinforcement Learning for Disaster Situational Awareness | Vidyasagar Sadhu {Vidyasagar Sadhu Dblpbiexeecj}; Gabriel Salles-Loustau {Gabriel Salles-Loustau Dblpfixbaiab}; Dario Pompili {Dario Pompili Dblpehxdcbc}; Saman A. Zonouz {Saman A. Zonouz Dblpijxedbg}; Vincent Sritapan {Vincent Sritapan Dblpbhbxggig}
+Maestro: Orchestrating Concurrent Application Workflows in Mobile Device Clouds | Hariharasudhan Viswanathan {Hariharasudhan Viswanathan Dblpfdxbbadi}; Parul Pandey {Parul Pandey Dblpbdcxiebh}; Dario Pompili {Dario Pompili Dblpehxdcbc}
+Structural Adaptations of Decentralized Coordination Processes in Self-Organizing Systems | Thomas Preisler {Thomas Preisler Dblpifxbaije}; Tim Dethlefs {Tim Dethlefs Dblpbfcxaibd}; Wolfgang Renz {Wolfgang Renz Dblpcdxdbej}
+Detecting and Isolating Attacks of Deception in Networked Control Systems | Kiriakos Kiriakidis {Kiriakos Kiriakidis Dblpcexcbdi}; Tracie Severson {Tracie Severson Dblpbigxbcda}; Brian Connett {Brian Connett Dblpbigxbcgj}

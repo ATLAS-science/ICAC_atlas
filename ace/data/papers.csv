@@ -1,0 +1,6 @@
+edition,year,kind,title,people,session,programme
+1,2011,keynote,In search of synergies between policy-based systems management and economic models for autonomic computing,Richard John Anthony,,ace2011.txt
+1,2011,paper,The use of economic models to capture importance policy for autonomic database management systems,Patrick Martin; Mingyi Zhang; Wendy Powley; Harley Boughton; Paul Bird; Randy Horman,,ace2011.txt
+1,2011,paper,Low-energy automated scheduling of computing resources,Christian Bodenstein; Markus Hedwig; Dirk Neumann,,ace2011.txt
+1,2011,paper,STACEE: enhancing storage clouds using edge devices,Dirk Neumann; Christian Bodenstein; Omer F. Rana; Ruby Krishnaswamy,,ace2011.txt
+1,2011,paper,Autonomic benchmarking for cloud infrastructures: an economic optimization model,Steffen Haak; Michael Menzel,,ace2011.txt

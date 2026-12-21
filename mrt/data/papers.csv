@@ -1,0 +1,8 @@
+edition,year,kind,title,people,session,programme
+1,2016,keynote,InfoSymbioticSystems/DDDAS,Frederica Darema,,mrt2016.txt
+1,2016,paper,Model-Based Simulation at Runtime for Self-Adaptive Systems,Danny Weyns; M. Usman Iftikhar,,mrt2016.txt
+1,2016,paper,A Simulation-Based Architecture for Smart Cyber-Physical Systems,Thomas Gabor; Lenz Belzner; Marie Kiermeier; Michael Till Beck; Alexander Neitz,,mrt2016.txt
+1,2016,paper,Position Paper: Runtime Model for Role-Based Software Systems,Tobias Jäkel; Martin Weißbach; Kai Herrmann; Hannes Voigt; Max Leuthäuser,,mrt2016.txt
+2,2017,paper,Soft-Goal Approximation Context Awareness of Goal-Driven Self-Adaptive Systems,Aurelien Vialon; Kenji Tei; Samir Aknine,,mrt2017.txt
+2,2017,paper,Mitigating the Inevitable Failure of Knowledge Representation,Christopher Landauer,,mrt2017.txt
+2,2017,paper,A Dynamic Software Product Line Approach for Adaptation Planning in Autonomic Computing Systems,Martin Pfannemüller; Christian Krupitzer; Markus Weckesser; Christian Becker,,mrt2017.txt

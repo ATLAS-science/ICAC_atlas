@@ -1,0 +1,15 @@
+edition,year,kind,title,people,session,programme
+1,2009,paper,Service mediation and negotiation bootstrapping as first achievements towards self-adaptable grid and cloud services,Ivona Brandic; Dejan Music; Schahram Dustdar,,gmac2009.txt
+1,2009,paper,Characterization of a computational grid as a complex system,Lovro Ilijašić; Lorenza Saitta,,gmac2009.txt
+1,2009,paper,Developing autonomic distributed scientific applications: a case study from history matching using ensemble Kalman-filters,Yaakoub El-Khamra; Shantenu Jha,,gmac2009.txt
+1,2009,paper,Investigating autonomic behaviours in grid-based computational science applications,Shantenu Jha; Manish Parashar; Omer Rana,,gmac2009.txt
+1,2009,invited,The use of grids for fusion applications in Europe and future directions,Bob Jones,,gmac2009.txt
+1,2009,invited,The grid observatory,Charles Loomis,,gmac2009.txt
+1,2009,paper,Grid management support by means of collaborative learning agents,Wico Mulder; Ceriel Jacobs,,gmac2009.txt
+1,2009,invited,Managing democratic grids: architecture and lessons learnt,Leandro Navarro,,gmac2009.txt
+1,2009,invited,On the role of autonomics in emerging grid ecosystems,Manish Parashar,,gmac2009.txt
+1,2009,paper,Responsive elastic computing,Julien Perez; Cécile Germain-Renaud; Balázs Kégl; Charles Loomis,,gmac2009.txt
+2,2010,paper,Issues and scenarios for self-managing grid middleware,Philippe Collet; Filip Křikava; Johan Montagnat; Mireille Blay-Fornarino; David Manset,,gmac2010.txt
+2,2010,paper,Two experiments with application-level quality of service on the EGEE grid,Wen-Jun Tan; Chuen Teck Mark Ching; Sorina Camarasu-Pop; Pascal Calvat; Tristan Glatard,,gmac2010.txt
+2,2010,paper,Long-tailed distributions in grid complex network,Lovro Ilijašić; Lorenza Saitta,,gmac2010.txt
+2,2010,paper,Towards grid/clouds challenges for autonomic computing,Cécile Germain-Renaud; Charles Loomis,,gmac2010.txt

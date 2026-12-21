@@ -1,0 +1,9 @@
+edition,year,kind,title,people,session,programme
+1,2013,invited,"One, Few, Many: How the Number of Cooperating Agents Affects Strategies for Self-Organized Behavior",Phyllis R. Nelson,,esos2013.txt
+1,2013,paper,A Formal Specification of the Hormone Loop of an Artificial Hormone System,Mathias Pacher; Uwe Brinkschulte,,esos2013.txt
+1,2013,paper,DHT Broadcast Optimisation with ID Assignment Rules,Michael Roth; Julia Schmitt; Florian Kluge; Theo Ungerer,,esos2013.txt
+1,2013,paper,Infrastructure for Studying Infrastructure,Christopher Landauer,,esos2013.txt
+1,2013,paper,Mandatory Access Control for the Android Dalvik Virtual Machine,Aline Bousquet; Jérémy Briffaut; Laurent Clevy; Christian Toinard; Benjamin Venelle,,esos2013.txt
+1,2013,paper,Reducing the Communication Overhead of an Artificial Hormone System for Task Allocation by a Task Window,Uwe Brinkschulte,,esos2013.txt
+1,2013,paper,Solving DCOPs in Self-optimising Multi-Agent Systems by Extending the Local Objective Functions,Sebastian Niemann; Christian Müller-Schloer,,esos2013.txt
+1,2013,paper,Using a Neural Network for Forecasting in an Organic Traffic Control Management System,Matthias Sommer; Sven Tomforde; Jörg Hähner,,esos2013.txt

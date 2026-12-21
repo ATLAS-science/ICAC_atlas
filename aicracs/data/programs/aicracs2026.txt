@@ -1,0 +1,5 @@
+# AICR-ACS 2026 (workshop no. 1), held with ACSOS 2026
+# source: https://dblp.org/ (conf/acsos/2026c; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+Towards a Digital-Twin Cyber Range for MTD against ML Traffic Fingerprinting in Smart Grid | Tommaso Caiazzi {Tommaso Caiazzi Dblpcghxchii}; Simone Albero {Simone Albero Dblpebexejaa}; Stefano Iannucci {Stefano Iannucci Dblpbgxidcg}; Riccardo Torlone {Riccardo Torlone Dblptxriccardotorlone}; Giovanna Adinolfi {Giovanna Adinolfi Dblpbgjxahba}; Maria Valenti {Maria Valenti Dblpdfjxahge}; Massimo Celino {Massimo Celino Dblpahxghgb}
+Cloud-Native Smart Grids: Threat Modeling and Impact Analysis for TSO Services | Annachiara Fortuna {Annachiara Fortuna Dblpefbxdfae}; Domenico Siracusa {Domenico Siracusa Dblpiixbaagc}
+Security Assurance Cases as a Runtime Compliance Check on an LLM Adaptation Planning | Logan Quirk {Logan Quirk Dblpddcxhjfi}; Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}

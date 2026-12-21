@@ -1,0 +1,72 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:akram-zarchini-dblpdegxddia, dblp: "346/3380"}
+  - {id: name:anthony-baietto-dblpdbgxbgfh, dblp: "316/1657"}
+  - {id: name:arman-roohi-dblpbgbxibac, dblp: "161/8102"}
+  - {id: name:bahne-thiel-peters-dblpefbxdeeb, dblp: "451/3441"}
+  - {id: name:christian-medeiros-adriano-dblpfaxdicb, dblp: "50/3821"}
+  - {id: name:christopher-stewart-dblpjjxbhji, dblp: "99/1798"}
+  - {id: name:danilo-ardagna-dblpbdxbjjb, dblp: "13/1991"}
+  - {id: name:danilo-pianini-dblpdfxjaie, dblp: "35/9084"}
+  - {id: name:davide-domini-dblpdejxgcgh, dblp: "349/6267"}
+  - {id: name:denis-dowling-dblpcdhxeaje, dblp: "237/4094"}
+  - {id: name:donald-d-cowan-dblpcxdonalddcowan, dblp: "c/DonaldDCowan"}
+  - {id: name:enrico-d-alessandro-dblpdjcxgfai, dblp: "392/6508"}
+  - {id: name:fatemeh-golpayegani-dblpbdixcicc, dblp: "138/2822"}
+  - {id: name:francesco-lo-presti-dblpjdxfbdb, dblp: "93/5131"}
+  - {id: name:gabriele-russo-russo-dblpcbexbeec, dblp: "214/1442"}
+  - {id: name:gianluca-aguzzi-dblpcjexedbe, dblp: "294/4314"}
+  - {id: name:glaucia-melo-dblpcegxiace, dblp: "246/8024"}
+  - {id: name:holger-giese-dblpbdxbdei, dblp: "13/1348"}
+  - {id: name:ioannis-stefanakos-dblpceixfgjc, dblp: "248/5692"}
+  - {id: name:ivana-dusparic-dblphhxhcd, dblp: "77/723"}
+  - {id: name:javier-camara-dblpbdxcihc, dblp: "13/2872"}
+  - {id: name:juan-c-rosero-dblpdggxjihe, dblp: "366/9874"}
+  - {id: name:kathrin-korte-dblpebdxdaea, dblp: "413/3040"}
+  - {id: name:laura-de-giorgi-dblpdjcxgfff, dblp: "392/6555"}
+  - {id: name:lin-cui-dblpchxbfha, dblp: "27/1570"}
+  - {id: name:lukas-esterle-dblpbjxbadch, dblp: "19/10327"}
+  - {id: name:lukas-koch-vindbjerg-dblpdjcxgfdj, dblp: "392/6539"}
+  - {id: name:lukas-nolte-dblpebixicia, dblp: "418/8280"}
+  - {id: name:masrufa-bayesh-dblpdgfxchde, dblp: "365/2734"}
+  - {id: name:mats-kurz-dblpebexheii, dblp: "414/7488"}
+  - {id: name:mirko-viroli-dblpvxmirkoviroli, dblp: "v/MirkoViroli"}
+  - {id: name:mostafa-wael-aboalfotoh-dblpefbxdcde, dblp: "451/3234"}
+  - {id: name:nathalia-moraes-do-nascimento-dblpbhfxfche, dblp: "175/5274"}
+  - {id: name:nathan-lloyd-dblpdgfxchad, dblp: "365/2703"}
+  - {id: name:nicolas-cardozo-dblpfhxjbha, dblp: "57/9170"}
+  - {id: name:nils-bischoff-dblpeeixcjjf, dblp: "448/2995"}
+  - {id: name:omer-kurkutlu-dblpeafxfaeb, dblp: "405/5041"}
+  - {id: name:paulo-s-c-alencar-dblpaxpauloscalencar, dblp: "a/PauloSCAlencar"}
+  - {id: name:peter-r-lewis-dblpcexeeia, dblp: "24/4480"}
+  - {id: name:qi-zhang-dblpfcxdcd, dblp: "52/323"}
+  - {id: name:radu-calinescu-dblpbfxcbje, dblp: "15/2194"}
+  - {id: name:raffaela-groner-dblpbihxgdbb, dblp: "187/6311"}
+  - {id: name:raffaela-mirandola-dblpiaxbjb, dblp: "80/191"}
+  - {id: name:raphael-schwinger-dblpdfexhjfb, dblp: "354/7951"}
+  - {id: name:raul-de-la-rosa-dblpbjgxjihh, dblp: "196/9877"}
+  - {id: name:rebekka-wohlrab-dblpbfbxgaif, dblp: "151/6085"}
+  - {id: name:ricardo-diniz-caldas-dblpcbixfcad, dblp: "218/5203"}
+  - {id: name:rose-f-gamble-dblpcfxcbjd, dblp: "25/2193"}
+  - {id: name:sarra-m-alqahtani-dblpbdjxhihi, dblp: "139/7878"}
+  - {id: name:shahram-rahimi-dblpbjdxjbae, dblp: "193/9104"}
+  - {id: name:sharmin-jahan-dblpcahxdefa, dblp: "207/3450"}
+  - {id: name:sherif-abdelwahed-dblpaxsherifabdelwahed, dblp: "a/SherifAbdelwahed"}
+  - {id: name:sona-ghahremani-dblpbjbxdbhb, dblp: "191/3171"}
+  - {id: name:stefano-iannucci-dblpbgxidcg, dblp: "16/8326"}
+  - {id: name:sven-tomforde-dblpfixdiab, dblp: "58/3801"}
+  - {id: name:tim-nolte-dblpecdxjiaa, dblp: "423/9800"}
+  - {id: name:trevor-j-bihl-dblpbcaxgeid, dblp: "120/6483"}
+  - {id: name:valeria-cardellini-dblpcxvaleriacardellini, dblp: "c/ValeriaCardellini"}
+  - {id: name:vincenzo-scotti-dblpcebxaigayb, dblp: "241/0860-1"}
+  - {id: name:zahra-atf-dblpdghxbhfi, dblp: "367/1758"}

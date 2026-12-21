@@ -1,0 +1,16 @@
+# All SPS workshops, held together with ICAC (ACSOS since 2020), at the same place, in the same week.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number, where known, is in the comment
+# year     year it took place
+# dates    the workshop's own day where known, else the days of the conference
+# place    city and country: the place of the conference that year
+# web      the page of the conference or of the proceedings
+# program  the file in data/programs/ with its papers ("" = not in yet)
+# checked  true when dates and papers were read in the proceedings or the programme
+# host     the conference it was held together with: always ICAC / ACSOS (icac), so in the joint atlas
+#          its galaxy lies inside the ACSOS (ICAC) galaxy
+
+- {n: 1, year: 2019, dates: "June 16-20, 2019", place: "Umeå, Sweden", web: "https://dblp.org/db/conf/icac/", program: "sps2019.txt", checked: true, host: icac}   # 1st SPS, with ICAC 2019
+- {n: 2, year: 2020, dates: "August 17-21, 2020", place: "online (planned in Washington, DC, USA)", web: "https://2020.acsos.org/", program: "sps2020.txt", checked: true, host: icac}   # with ACSOS 2020
+- {n: 3, year: 2021, dates: "September 27 - October 1, 2021", place: "online (planned in Washington, DC, USA)", web: "https://2021.acsos.org/", program: "sps2021.txt", checked: true, host: icac}   # with ACSOS 2021
+- {n: 4, year: 2022, dates: "September 19-23, 2022", place: "online", web: "https://2022.acsos.org/", program: "sps2022.txt", checked: true, host: icac}   # with ACSOS 2022

@@ -1,0 +1,11 @@
+# ESOS 2013, held with ICAC 2013
+# source: https://dblp.org/ (conf/usenix/2013esos; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# source: data/sources/workshop-papers.tsv (OpenAlex and the workshop's programme, read 2026-12-21)
+@invited One, Few, Many: How the Number of Cooperating Agents Affects Strategies for Self-Organized Behavior | Phyllis R. Nelson {Phyllis R. Nelson Dblpidxdgad}
+A Formal Specification of the Hormone Loop of an Artificial Hormone System | Mathias Pacher {Mathias Pacher Dblphexfgdd}; Uwe Brinkschulte {Uwe Brinkschulte Dblpafxddjg}
+DHT Broadcast Optimisation with ID Assignment Rules | Michael Roth {Michael Roth Dblpgdxhgfyc}; Julia Schmitt {Julia Schmitt Dblpijxjgej}; Florian Kluge {Florian Kluge Dblpecxedai}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}
+Infrastructure for Studying Infrastructure | Christopher Landauer {Christopher Landauer Dblpdcxbef}
+Mandatory Access Control for the Android Dalvik Virtual Machine | Aline Bousquet {Aline Bousquet Dblpbdxbadci}; Jérémy Briffaut {Jérémy Briffaut Dblpicxejea}; Laurent Clevy {Laurent Clevy Dblpbdaxcdbj}; Christian Toinard {Christian Toinard Dblpifxbdej}; Benjamin Venelle {Benjamin Venelle Dblpbdaxccdi}
+Reducing the Communication Overhead of an Artificial Hormone System for Task Allocation by a Task Window | Uwe Brinkschulte {Uwe Brinkschulte Dblpafxddjg}
+Solving DCOPs in Self-optimising Multi-Agent Systems by Extending the Local Objective Functions | Sebastian Niemann {Sebastian Niemann Dblpbcjxhdjf}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}
+Using a Neural Network for Forecasting in an Organic Traffic Control Management System | Matthias Sommer {Matthias Sommer Dblpbcixjecf}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Jörg Hähner {Jörg Hähner Dblpejxefid}

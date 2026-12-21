@@ -1,0 +1,6 @@
+# DAS 2015 (workshop no. 1), held with ICAC 2015
+# source: https://dblp.org/ (conf/icac/2015; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+Middleware for Constructing Decentralized Control in Self-Organizing Systems | Thomas Preisler {Thomas Preisler Dblpifxbaije}; Tim Dethlefs {Tim Dethlefs Dblpbfcxaibd}; Wolfgang Renz {Wolfgang Renz Dblpcdxdbej}
+Designing ReDy Distributed Systems | Kaoutar Hafdi {Kaoutar Hafdi Dblpbgixchhg}; Abdelaziz Kriouile {Abdelaziz Kriouile Dblpcbxcgja}
+Specifying Distributed Adaptation through Software Component Relocation | Jingtao Sun {Jingtao Sun Dblpcaxfgha}; Ichiro Satoh {Ichiro Satoh Dblpacxccii}
+Adaptive Resource Management in the Cloud: The CORT (Cloud Open Resource Trading) Case Study | Claudia Raibulet {Claudia Raibulet Dblpgjxdged}; Andrea Zaccara {Andrea Zaccara Dblpbgixcicf}

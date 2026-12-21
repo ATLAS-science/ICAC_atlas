@@ -1,0 +1,6 @@
+# ASMECC 2023 (workshop no. 1), held with ACSOS 2023
+# source: https://dblp.org/ (conf/acsos/2023c; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+Infrastructures for the Edge-Cloud Continuum on a Small Scale: A Practical Case Study | Martina Baiardi {Martina Baiardi Dblpdfgxefif}; Giovanni Ciatto {Giovanni Ciatto Dblpcacxagih}; Danilo Pianini {Danilo Pianini Dblpdfxjaie}
+Modelling Adaptive Autonomic Cloud Application Utility Using Template Functions | Marta Rózanska {Marta Rózanska Dblpcejxcfdg}; Geir Horn {Geir Horn Dblpdhxcjec}
+Parallelising an Aggregate Programming Framework with Message-Passing Interface | Giorgio Audrito {Giorgio Audrito Dblpbdfxgdag}; Alberto Riccardo Martinelli {Alberto Riccardo Martinelli Dblpcccxbdcf}; Gianluca Torta {Gianluca Torta Dblpebxdiaa}
+Self-Adaptive Service Deployment for Resilience of Smart Manufacturing Architectures | Hoai My Van {Hoai My Van Dblpcjgxajhf}; Alexandre Sawczuk da Silva {Alexandre Sawczuk da Silva Dblpbfbxeccb}; Tim Knissel {Tim Knissel Dblpdgfxchah}; Gereon Weiss {Gereon Weiss Dblpfbxbhei}

@@ -1,0 +1,6 @@
+# GMAC 2010 (workshop no. 2), held with ICAC 2010
+# source: data/sources/workshop-papers.tsv (OpenAlex and the workshop's programme, read 2026-12-21)
+Issues and scenarios for self-managing grid middleware | Philippe Collet {Philippe Collet Dblpiexbjgh}; Filip Křikava {Filip Křikava Dblpafxbafii}; Johan Montagnat {Johan Montagnat Dblpgexffjf}; Mireille Blay-Fornarino {Mireille Blay-Fornarino Dblpbxmireilleblayfornarino}; David Manset {David Manset Dblpjhxgdej}
+Two experiments with application-level quality of service on the EGEE grid | Wen-Jun Tan {Wen-Jun Tan Dblpbbhxgjih}; Chuen Teck Mark Ching; Sorina Camarasu-Pop {Sorina Camarasu-Pop Dblphjxicdj}; Pascal Calvat {Pascal Calvat Dblpgbxedce}; Tristan Glatard {Tristan Glatard Dblpjgxefbd}
+Long-tailed distributions in grid complex network | Lovro Ilijašić {Lovro Ilijašić Dblpdbxhebe}; Lorenza Saitta {Lorenza Saitta Dblpsxlorenzasaitta}
+Towards grid/clouds challenges for autonomic computing | Cécile Germain-Renaud {Cécile Germain-Renaud Dblpgaxbhdc}; Charles Loomis {Charles Loomis Dblpgfxcjha}

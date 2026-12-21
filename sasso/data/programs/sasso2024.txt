@@ -1,0 +1,8 @@
+# SaSSO 2024 (workshop no. 2), held with ACSOS 2024
+# source: https://dblp.org/ (conf/acsos/2024c; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+Surrogate Models of Self-Organising Systems | Tobias Buhl {Tobias Buhl Dblpdhfxadci}; Sebastian von Mammen {Sebastian von Mammen Dblpegxbcge}
+Towards Self-Organisation in Multi-Task Scheduling for Multi-Satellite Missions | Abhijit Chatterjee {Abhijit Chatterjee Dblpdbxjci}; Aishwaryaprajna {Aishwaryaprajna Dblpceexejjh}
+Towards a Comparative Analysis of Policy-Making Distribution in Hierarchical Organisations - the Epidemic Management Case Study | Jeanne Jolivet {Jeanne Jolivet Dblpdjcxgfcc}; Julien Raymond {Julien Raymond Dblpdjcxgfej}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Louisa Jane Di Felice {Louisa Jane Di Felice Dblpcegxdcca}
+A Socio-Technical Perspective on Fostering Sustainable Community Development via Social Capital and Social Cohesion | Nathan Lloyd {Nathan Lloyd Dblpdgfxchad}; Peter R. Lewis {Peter R. Lewis Dblpcexeeia}
+Online Learning of Temporal Dependencies for the Sustainable Foraging Problem | John Payne {John Payne Dblpdicxhbaf}; Aishwaryaprajna {Aishwaryaprajna Dblpceexejjh}; Peter R. Lewis {Peter R. Lewis Dblpcexeeia}
+Meta-Level Scalability Issues in Analysing the Scalability of Self-Organisation | Matthew Scott {Matthew Scott Dblpjcxbbabaye}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}

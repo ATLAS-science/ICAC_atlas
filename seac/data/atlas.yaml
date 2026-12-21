@@ -1,0 +1,24 @@
+# Settings of the SeAC (MRT-SeAC) atlas. The workshop was held only together with ICAC / ACSOS, so it has no
+# repository of its own: it lives in the folder seac/ of the ICAC atlas, and its page is docs/seac/
+# (build: ATLAS_SUB=seac). Made by tools/import_workshops.py.
+id: seac
+short: "SeAC (MRT-SeAC)"
+name: "Workshop on Self-Aware Computing"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/ICAC_atlas
+site: https://zebozebo702.github.io/ICAC_atlas/seac/
+intro: >-
+  Every circle is a person who gave a paper or a talk at SeAC, the Workshop on Self-Aware Computing:
+  a workshop on computer systems that know their own state and goals; in 2018 it was held jointly with Models@run.time for Self-Aware Computing Systems, as MRT-SeAC.
+  It was held together with ICAC, the International Conference on Autonomic Computing (called ACSOS
+  since 2020), in 2017-2021, and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The authors have the ids of dblp, the computer science bibliography, where dblp knows them.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of 2018; the programmes (sessions, session chairs, keynotes) of the workshops.
+talks_note: >-
+  Keynotes and invited talks are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

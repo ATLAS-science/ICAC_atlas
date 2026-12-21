@@ -1,0 +1,11 @@
+# AI4AS 2024 (workshop no. 2), held with ACSOS 2024
+# source: https://dblp.org/ (conf/acsos/2024c; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# source: data/sources/workshop-papers.tsv (OpenAlex and the workshop's programme, read 2026-12-21)
+@keynote From Attack Trees to Timed Stochastic Games | Stefano Iannucci {Stefano Iannucci Dblpbgxidcg}
+Principled Transfer Learning for Autonomic Systems: A Neuro-Symbolic Vision | Christian Medeiros Adriano {Christian Medeiros Adriano Dblpfaxdicb}; Sona Ghahremani {Sona Ghahremani Dblpbjbxdbhb}; Holger Giese {Holger Giese Dblpbdxbdei}
+Machine Learning to Predict Risk Management Applications Performance | Laura De Giorgi {Laura De Giorgi Dblpdjcxgfff}; Danilo Ardagna {Danilo Ardagna Dblpbdxbjjb}
+Meta-Adaptation Goals: Leveraging Feedback Loop Requirements for Effective Self-Adaptation | Raffaela Groner {Raffaela Groner Dblpbihxgdbb}; Ricardo Diniz Caldas {Ricardo Diniz Caldas Dblpcbixfcad}; Rebekka Wohlrab {Rebekka Wohlrab Dblpbfbxgaif}
+Multi-Objective Deep Reinforcement Learning Optimisation in Autonomous Systems | Juan C. Rosero {Juan C. Rosero Dblpdggxjihe}; Nicolás Cardozo {Nicolás Cardozo Dblpfhxjbha}; Ivana Dusparic {Ivana Dusparic Dblphhxhcd}
+Towards a Multi-Armed Bandit Approach for Adaptive Load Balancing in Function-as-a-Service Systems | Gabriele Russo Russo {Gabriele Russo Russo Dblpcbexbeec}; Enrico D'Alessandro {Enrico D'Alessandro Dblpdjcxgfai}; Valeria Cardellini {Valeria Cardellini Dblpcxvaleriacardellini}; Francesco Lo Presti {Francesco Lo Presti Dblpjdxfbdb}
+Generative Models for Temporal-Based Task Definition | Lukas Koch Vindbjerg {Lukas Koch Vindbjerg Dblpdjcxgfdj}; Lukas Esterle {Lukas Esterle Dblpbjxbadch}
+Safety-Aware Adaptive Reinforcement Learning for Mobile Assistive-Care Robots | Qi Zhang {Qi Zhang Dblpfcxdcd}; Ioannis Stefanakos {Ioannis Stefanakos Dblpceixfgjc}; Javier Cámara {Javier Cámara Dblpbdxcihc}; Radu Calinescu {Radu Calinescu Dblpbfxcbje}

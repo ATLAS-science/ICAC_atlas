@@ -1,0 +1,8 @@
+# SeAC 2021, held with ACSOS 2021
+# source: https://dblp.org/ (conf/acsos/2021c; dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+A Novel Technique for Mapping Jammed Areas in Connected and Autonomous Vehicles (CAVs) | Md Shah Alam {Md Shah Alam Dblpagxgcbd}; Abiral Acharya {Abiral Acharya Dblpcjixegia}; Jared Oluoch {Jared Oluoch Dblpbddxijhi}
+Applying Security-Awareness to Service-Based Systems | Sharmin Jahan {Sharmin Jahan Dblpcahxdefa}; Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}
+Assessment of Configuration Stability and Variability in Collections of Self-Adaptive Systems | Sven Tomforde {Sven Tomforde Dblpfixdiab}; Martin Goller {Martin Goller Dblpcgdxddaj}
+Hybrid Planning with Receding Horizon: A Case for Meta-self-awareness | Sona Ghahremani {Sona Ghahremani Dblpbjbxdbhb}; Holger Giese {Holger Giese Dblpbdxbdei}
+Reflective Learning Classifier Systems for Self-Adaptive and Self-Organising Agents | Anthony Stein {Anthony Stein Dblpbegxficf}; Sven Tomforde {Sven Tomforde Dblpfixdiab}
+Self-Awareness as a Prerequisite for Self-Adaptivity in Computing Systems | Ana Petrovska {Ana Petrovska Dblpbidxiegb}
