@@ -1,8 +1,8 @@
 # Programme files
 
-One text file per conference, `<id><year>.txt` (hpdc2025.txt). These files are not copied by hand:
-`tools/import_dblp.py` writes them from dblp (https://dblp.org/db/conf/hpdc/), which lists every paper of
-the proceedings with its authors, .
+One text file per conference, `<id><year>.txt` (icac2025.txt). These files are not copied by hand:
+`tools/import_dblp.py` writes them from dblp (https://dblp.org/db/conf/icac/, https://dblp.org/db/conf/acsos/), which lists
+every paper of the proceedings with its authors; `tools/add_programme.py` adds the sessions and talks.
 The file is named in `data/workshops.yaml` (field `program`).
 
 ## Format

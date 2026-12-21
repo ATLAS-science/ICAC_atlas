@@ -1,0 +1,61 @@
+# ICAC 2007
+# source: https://dblp.org/ (conf/icac/2007)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the IEEE and ACM proceedings; 2013 and 2014 against the programme of USENIX): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# programme: https://web.archive.org/web/20080222043058/http://www.acis.ufl.edu/~icac2007/program.shtm (read 2026-12-21)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 32 papers of the proceedings placed in their sessions, 10 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Tutorials | 
+@talk Autonomic Networking: Theory and Practice | John Strassner {John Strassner Dblpgcxdhdc}
+@talk Adaptive Middleware for Autonomic Communications | Simon Dobson {Simon Dobson Dblpdxsimonadobson}; Dave Lewis; Paddy Nixon {Paddy Nixon Dblpnxpaddynixon}
+@talk Design and Implementation of Intelligent Agents for Autonomic Computing | Benno J. Overeinder {Benno J. Overeinder Dblpbhxdejg}
+@session Keynote | Kumar Goswami
+@keynote Moving up the Stack: Viewing the Data Center as a [Technical] Communication Problem | Dave Cohen {Dave Cohen Dblpecxedab}
+@session Service-level Agreements and Policies | Duncan Johnston-Watt {Duncan Johnston-Watt Dblpagxcebe}
+Policy Verification and Validation Framework Based on Model Checking Approach | Shinji Kikuchi {Shinji Kikuchi Dblpcixejaj}; Satoshi Tsuchiya {Satoshi Tsuchiya Dblphexbbcf}; Motomitsu Adachi {Motomitsu Adachi Dblpggxfdea}; Tsuneo Katsuyama {Tsuneo Katsuyama Dblpfbxbeae}
+Policy-Centric Integration and Dynamic Composition of Autonomic Computing Techniques | Richard John Anthony {Richard John Anthony Dblpaexdacj}
+SLA Decomposition: Translating Service Level Objectives to System Level Thresholds | Yuan Chen {Yuan Chen Dblpffxgjfiyb}; Subu Iyer {Subu Iyer Dblpefxfeca}; Xue Liu {Xue Liu Dblpcahxhbaj}; Dejan S. Milojicic {Dejan S. Milojicic Dblpfdxhcg}; Akhil Sahai {Akhil Sahai Dblpagxfagj}
+@session Power and Energy management | Salim Hariri {Salim Hariri Dblpdixccic}
+Server-Level Power Control | Charles Lefurgy {Charles Lefurgy Dblpdhxgiad}; Xiaorui Wang {Xiaorui Wang Dblpbixfgdh}; Malcolm Allen-Ware {Malcolm Allen-Ware Dblpjcxjehh}
+Exploiting Platform Heterogeneity for Power Efficient Data Centers | Ripal Nathuji {Ripal Nathuji Dblpejxccib}; Canturk Isci {Canturk Isci Dblpfgxbdbe}; Eugene Gorbatov {Eugene Gorbatov Dblpfhxbggf}
+Energy-Aware Mobile Service Overlays: Cooperative Dynamic Power Management in Distributed Mobile Systems | Balasubramanian Seshasayee {Balasubramanian Seshasayee Dblpdixehfj}; Ripal Nathuji {Ripal Nathuji Dblpejxccib}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+@session Poster Presentations | Dejan S. Milojicic {Dejan S. Milojicic Dblpfdxhcg}
+Using the Right Amount of Monitoring in Adaptive Load Sharing | David Breitgand {David Breitgand Dblpfjxedff}; Rami Cohen {Rami Cohen Dblpjhxbdfj}; Amir Nahir {Amir Nahir Dblpjjxhaf}; Danny Raz {Danny Raz Dblprxdannyraz}
+An Autonomic Service Discovery Mechanism to Support Pervasive Device Accessing Semantic Grid | Tao Guan {Tao Guan Dblpgdxdfjj}; Ed Zaluska {Ed Zaluska Dblpiaxbaag}; David De Roure {David De Roure Dblplxddroure}
+Model-Driven Autonomic Architecture | Radu Calinescu {Radu Calinescu Dblpbfxcbje}
+Forecasting Software Aging of Service-Oriented Application Server Based on Wavelet Network with Adaptive Genetic Algorithm | Hai Ning Meng {Hai Ning Meng Dblpbfxejfj}; Yong Qi {Yong Qi Dblpabxcceayb}; Di Hou {Di Hou Dblpagxgdji}; Ying Chen {Ying Chen Dblpcbxffcbye}
+Prato: Databases on Demand | Soila M. Pertet {Soila M. Pertet Dblphbxggah}; Priya Narasimhan {Priya Narasimhan Dblpnxpriyanarasimhan}; John Wilkes {John Wilkes Dblpwxjohnwilkes}; Jay J. Wylie {Jay J. Wylie Dblpjjxehcc}
+Application Resource Demand Phase Analysis and Prediction in Support of Dynamic Resource Provisioning | Jian Zhang {Jian Zhang Dblpahxdbeyf}; Mazin S. Yousif {Mazin S. Yousif Dblphaxgehf}; Robert Carpenter {Robert Carpenter Dblpcixgdbd}; Renato J. O. Figueiredo {Renato J. O. Figueiredo Dblphdxcefa}
+Identifying Performance-Critical Components in Transaction-Oriented Distributed Systems | Rui Zhang {Rui Zhang Dblpgaxcfdg}
+Adaptive Multi-levels Dictionaries and Singular Value Decomposition Techniques for Autonomic Problem Determination | Hoi Y. Chan {Hoi Y. Chan Dblpbaxff}; Thomas Kwok {Thomas Kwok Dblpebxchba}
+Autonomous Return on Investment Analysis of Additional Processing Resources | Jonathan Wildstrom {Jonathan Wildstrom Dblpfgxchci}; Peter Stone {Peter Stone Dblpsxpeterstone}; Emmett Witchel {Emmett Witchel Dblphgxgaic}
+Designing Self-Adaptive Service-Oriented Applications | Giovanni Denaro {Giovanni Denaro Dblpifxeige}; Mauro Pezzè {Mauro Pezzè Dblpjixgfbe}; Davide Tosi {Davide Tosi Dblpdgxcggd}
+A Tiny and Light-Weight Autonomic Element for Wireless Sensor Networks | Thais Regina M. Braga {Thais Regina M. Braga Dblpcixhdic}; Fabrício A. Silva {Fabrício A. Silva Dblpbfxejch}; José Marcos S. Nogueira {José Marcos S. Nogueira Dblpnxjosemarcossnogueira}; Antonio Alfredo Ferreira Loureiro {Antonio Alfredo Ferreira Loureiro Dblplxantonioalfredoferreiraloureiro}; Linnyer Beatrys Ruiz {Linnyer Beatrys Ruiz Dblphgxicf}
+Self-Optimization of Clustered Message-Oriented Middleware | Christophe Taton {Christophe Taton Dblpfgxgjci}; Noel De Palma {Noel De Palma Dblpfixdhjd}; Jeremy Philippe {Jeremy Philippe Dblpbaxfjfd}; Sara Bouchenak {Sara Bouchenak Dblpjbxcieg}
+Fault-Tolerant Reliable Delivery of Messages in Distributed Publish/Subscribe Systems | Shrideep Pallickara {Shrideep Pallickara Dblppxshrideeppallickara}; Hasan Bulut {Hasan Bulut Dblpeaxdeji}; Geoffrey C. Fox {Geoffrey C. Fox Dblpfxgeoffreyfox}
+Evaluation of Optimization Methods for Network Bottleneck Diagnosis | Alina Beygelzimer {Alina Beygelzimer Dblpchxbgid}; Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}; Irina Rish {Irina Rish Dblprxirinarish}
+Fault-Adaptive Control for Robust Performance Management of Computing Systems | Sherif Abdelwahed {Sherif Abdelwahed Dblpaxsherifabdelwahed}; Nagarajan Kandasamy {Nagarajan Kandasamy Dblpgdxgfdh}
+Online Monitoring of Database Structural Deterioration | Takashi Hoshino {Takashi Hoshino Dblpecxehfcyc}; Kazuo Goda {Kazuo Goda Dblpbfxgci}; Masaru Kitsuregawa {Masaru Kitsuregawa Dblpkxmasarukitsuregawa}
+Approximation Modeling for the Online Performance Management of Distributed Computing Systems | Dara Kusic {Dara Kusic Dblpacxcbhj}; Nagarajan Kandasamy {Nagarajan Kandasamy Dblpgdxgfdh}; Guofei Jiang {Guofei Jiang Dblpehxeecc}
+@session Keynote | José A. B. Fortes {José A. B. Fortes Dblpjxjoseabfortes}
+@keynote Self-managing Data Centers: The Information Engine for Next Generation Internet Applications | Rich Friedrich
+@session Modeling and Learning | Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+Coordinating Multiple Autonomic Managers to Achieve Specified Power-Performance Tradeoffs | Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}; Hoi Y. Chan {Hoi Y. Chan Dblpbaxff}; Rajarshi Das {Rajarshi Das Dblpbfxccag}; David W. Levine {David W. Levine Dblpegxgfhh}; Gerald Tesauro {Gerald Tesauro Dblpgixcbjh}; Freeman L. Rawson III {Freeman L. Rawson III Dblpjaxdjbj}; Charles Lefurgy {Charles Lefurgy Dblpdhxgiad}
+On the Use of Fuzzy Modeling in Virtualized Data Center Management | Jing Xu {Jing Xu Dblpahxbjfbybc}; Ming Zhao {Ming Zhao Dblpzxmingzhaoc}; José A. B. Fortes {José A. B. Fortes Dblpjxjoseabfortes}; Robert Carpenter {Robert Carpenter Dblpcixgdbd}; Mazin S. Yousif {Mazin S. Yousif Dblphaxgehf}
+Adaptive Learning of Metric Correlations for Temperature-Aware Database Provisioning | Saeed Ghanbari {Saeed Ghanbari Dblpdfxeaij}; Gokul Soundararajan {Gokul Soundararajan Dblpffxfaa}; Jin Chen {Jin Chen Dblpadxfcihyg}; Cristiana Amza {Cristiana Amza Dblpaxcristianaamza}
+@session Industry Presentations | Ric Telford {Ric Telford Dblpfaxbagj}
+@talk Service Orchestration of Intel-based Platforms Under a Service-oriented Infrastructure | Jackson He {Jackson He Dblpabxfhib}
+@talk Model-driven Co-design of IT Applications and Infrastructure | Sven Graupner {Sven Graupner Dblpbdxffcj}
+@talk Unified and Virtualized Software Lifecycle, from Development to Operation | Tamar Eilam {Tamar Eilam Dblpbgxbcec}
+@session Panel | 
+@panel Web 2.0 for Autonomic Computing: a Panacea or a Replacement | Dejan S. Milojicic {Dejan S. Milojicic Dblpfdxhcg} [moderator]; Alexander Dreiling {Alexander Dreiling Dblpebxgifc}; Venkat Raju {Venkat Raju Dblpbjixbbgj}; Dave Cohen {Dave Cohen Dblpecxedab}; Rich Friedrich
+@session Keynote | Mazin S. Yousif {Mazin S. Yousif Dblphaxgehf}
+@keynote Agents and Web Services for Autonomic Computing | Katia P. Sycara {Katia P. Sycara Dblpsxkatiapsycara}
+@session Provisioning and Scheduling | Manish Parashar {Manish Parashar Dblppxmanishparashar}
+A Regression-Based Analytic Model for Dynamic Resource Provisioning of Multi-Tier Applications | Qi Zhang {Qi Zhang Dblpfcxdcdybc}; Ludmila Cherkasova {Ludmila Cherkasova Dblpiixebda}; Evgenia Smirni {Evgenia Smirni Dblpsxevgeniasmirni}
+Time-Sharing Parallel Applications with Performance Isolation and Control | Bin Lin {Bin Lin Dblpbbxbbigyc}; Ananth I. Sundararaj {Ananth I. Sundararaj Dblpccxeeh}; Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}
+Appliance-Based Autonomic Provisioning Framework for Virtualized Outsourcing Data Center | Xiaoying Wang {Xiaoying Wang Dblpehxiahyc}; Dongjun Lan {Dongjun Lan Dblpcaxfbgb}; Gang Wang {Gang Wang Dblphbxecjc}; Xing Fang {Xing Fang Dblpbfxecch}; Meng Ye {Meng Ye Dblphaxgibiyb}; Ying Chen {Ying Chen Dblpcbxffcbye}; Qingbo Wang {Qingbo Wang Dblpafxeege}
+@session System Protection and Repair | John Strassner {John Strassner Dblpgcxdhdc}
+Autonomic Reactive Systems via Online Learning | Sanjit A. Seshia {Sanjit A. Seshia Dblpsxsanjitaseshia}
+Towards Autonomic Fault Recovery in System-S | Gabriela Jacques-Silva {Gabriela Jacques-Silva Dblpjxgabrielajacquessilva}; Jim Challenger {Jim Challenger Dblpbaxbjha}; Lou Degenaro {Lou Degenaro Dblpcdxbgbh}; James Giles {James Giles Dblpgbxhaac}; Rohit Wagle {Rohit Wagle Dblpeaxbcci}
+Strider Search Ranger: Towards an Autonomic Anti-Spam Search Engine | Yi-Min Wang {Yi-Min Wang Dblpjbxbdfg}; Ming Ma {Ming Ma Dblpcaxbaci}

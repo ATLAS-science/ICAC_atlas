@@ -1,0 +1,357 @@
+{
+ "year": 2007,
+ "source": "https://web.archive.org/web/20080222043058/http://www.acis.ufl.edu/~icac2007/program.shtm",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Autonomic Networking: Theory and Practice",
+     "authors": [
+      "John Strassner {John Strassner Dblpgcxdhdc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Adaptive Middleware for Autonomic Communications",
+     "authors": [
+      "Simon Dobson {Simon Dobson Dblpdxsimonadobson}",
+      "Dave Lewis",
+      "Paddy Nixon {Paddy Nixon Dblpnxpaddynixon}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Design and Implementation of Intelligent Agents for Autonomic Computing",
+     "authors": [
+      "Benno J. Overeinder {Benno J. Overeinder Dblpbhxdejg}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Kumar Goswami"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Moving up the Stack: Viewing the Data Center as a [Technical] Communication Problem",
+     "authors": [
+      "Dave Cohen {Dave Cohen Dblpecxedab}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Service-level Agreements and Policies",
+   "chairs": [
+    "Duncan Johnston-Watt {Duncan Johnston-Watt Dblpagxcebe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Policy Verification and Validation Framework Based on Model Checking Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Policy-Centric Integration and Dynamic Composition of Autonomic Computing Techniques",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SLA Decomposition: Translating Service Level Objectives to System Level Thresholds",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Power and Energy management",
+   "chairs": [
+    "Salim Hariri {Salim Hariri Dblpdixccic}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Server-Level Power Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Platform Heterogeneity for Power Efficient Data Centers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Energy-Aware Mobile Service Overlays: Cooperative Dynamic Power Management in Distributed Mobile Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster Presentations",
+   "chairs": [
+    "Dejan S. Milojicic {Dejan S. Milojicic Dblpfdxhcg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Using the Right Amount of Monitoring in Adaptive Load Sharing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Autonomic Service Discovery Mechanism to Support Pervasive Device Accessing Semantic Grid",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Model-Driven Autonomic Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Forecasting Software Aging of Service-Oriented Application Server Based on Wavelet Network with Adaptive Genetic Algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Prato: Databases on Demand",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Application Resource Demand Phase Analysis and Prediction in Support of Dynamic Resource Provisioning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Identifying Performance-Critical Components in Transaction-Oriented Distributed Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Multi-levels Dictionaries and Singular Value Decomposition Techniques for Autonomic Problem Determination",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomous Return on Investment Analysis of Additional Processing Resources",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Designing Self-Adaptive Service-Oriented Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Tiny and Light-Weight Autonomic Element for Wireless Sensor Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Optimization of Clustered Message-Oriented Middleware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fault-Tolerant Reliable Delivery of Messages in Distributed Publish/Subscribe Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluation of Optimization Methods for Network Bottleneck Diagnosis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fault-Adaptive Control for Robust Performance Management of Computing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Monitoring of Database Structural Deterioration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Approximation Modeling for the Online Performance Management of Distributed Computing Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "José A. B. Fortes {José A. B. Fortes Dblpjxjoseabfortes}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Self-managing Data Centers: The Information Engine for Next Generation Internet Applications",
+     "authors": [
+      "Rich Friedrich"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Modeling and Learning",
+   "chairs": [
+    "Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Coordinating Multiple Autonomic Managers to Achieve Specified Power-Performance Tradeoffs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Use of Fuzzy Modeling in Virtualized Data Center Management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Learning of Metric Correlations for Temperature-Aware Database Provisioning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Industry Presentations",
+   "chairs": [
+    "Ric Telford {Ric Telford Dblpfaxbagj}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Service Orchestration of Intel-based Platforms Under a Service-oriented Infrastructure",
+     "authors": [
+      "Jackson He {Jackson He Dblpabxfhib}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Model-driven Co-design of IT Applications and Infrastructure",
+     "authors": [
+      "Sven Graupner {Sven Graupner Dblpbdxffcj}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Unified and Virtualized Software Lifecycle, from Development to Operation",
+     "authors": [
+      "Tamar Eilam {Tamar Eilam Dblpbgxbcec}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Web 2.0 for Autonomic Computing: a Panacea or a Replacement",
+     "authors": [
+      "Dejan S. Milojicic {Dejan S. Milojicic Dblpfdxhcg} [moderator]",
+      "Alexander Dreiling {Alexander Dreiling Dblpebxgifc}",
+      "Venkat Raju {Venkat Raju Dblpbjixbbgj}",
+      "Dave Cohen {Dave Cohen Dblpecxedab}",
+      "Rich Friedrich"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Mazin S. Yousif {Mazin S. Yousif Dblphaxgehf}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Agents and Web Services for Autonomic Computing",
+     "authors": [
+      "Katia P. Sycara {Katia P. Sycara Dblpsxkatiapsycara}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Provisioning and Scheduling",
+   "chairs": [
+    "Manish Parashar {Manish Parashar Dblppxmanishparashar}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Regression-Based Analytic Model for Dynamic Resource Provisioning of Multi-Tier Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Time-Sharing Parallel Applications with Performance Isolation and Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Appliance-Based Autonomic Provisioning Framework for Virtualized Outsourcing Data Center",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "System Protection and Repair",
+   "chairs": [
+    "John Strassner {John Strassner Dblpgcxdhdc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Autonomic Reactive Systems via Online Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Autonomic Fault Recovery in System-S",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Strider Search Ranger: Towards an Autonomic Anti-Spam Search Engine",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpabxfhib": "01/5781",
+  "Dblpagxcebe": "06/2414",
+  "Dblpbdxffcj": "13/5529",
+  "Dblpbgxbcec": "16/1242",
+  "Dblpbhxdejg": "17/3496",
+  "Dblpbjixbbgj": "198/1169",
+  "Dblpdixccic": "38/2282",
+  "Dblpdxsimonadobson": "d/SimonADobson",
+  "Dblpebxgifc": "41/6852",
+  "Dblpecxedab": "42/4301",
+  "Dblpfaxbagj": "50/1069",
+  "Dblpfdxhcg": "53/726",
+  "Dblpgcxdhdc": "62/3732",
+  "Dblphaxgehf": "70/6475",
+  "Dblpjxjoseabfortes": "j/JoseABFortes",
+  "Dblpnxpaddynixon": "n/PaddyNixon",
+  "Dblppxmanishparashar": "p/ManishParashar",
+  "Dblpsxkarstenschwan": "s/KarstenSchwan",
+  "Dblpsxkatiapsycara": "s/KatiaPSycara"
+ }
+}

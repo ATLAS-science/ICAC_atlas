@@ -1,0 +1,48 @@
+# ICAC 2018
+# source: https://dblp.org/ (conf/icac/2018)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the IEEE and ACM proceedings; 2013 and 2014 against the programme of USENIX): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# programme: https://web.archive.org/web/20181220151126/http://icac2018.informatik.uni-wuerzburg.de/program/program (read 2026-12-21)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 22 papers of the proceedings placed in their sessions, 5 talks only in the programme, 1 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   The programme was shared with SASO 2018; only the sessions and talks of ICAC and the shared ones are here.
+Training Prediction Models for Rule-Based Self-Adaptive Systems | Sona Ghahremani {Sona Ghahremani Dblpbjbxdbhb}; Christian M. Adriano {Christian Medeiros Adriano Dblpfaxdicb}; Holger Giese {Holger Giese Dblpbdxbdei}
+@session Tutorials | 
+@talk A Design for Adaptation Framework for Self-Adaptive Systems | Martina De Sanctis {Martina De Sanctis Dblpbcbxbjfe}
+@talk Engineering Self-Adaptive Software Systems: An Organized Tour | Danny Weyns {Danny Weyns Dblpwxdannyweyns}
+@session Keynote | Antonio Bucchiarone {Antonio Bucchiarone Dblphixgbg}
+@keynote On the scope of self: privacy and ethics, who is the self? | Paola Inverardi {Paola Inverardi Dblpixpaolainverardi}
+@session Cloud Computing | Arif Merchant {Arif Merchant Dblpeaxdcje}
+CEDULE: A Scheduling Framework for Burstable Performance in Cloud Computing | Ahsan Ali {Ahsan Ali Dblpbfixccef}; Riccardo Pinciroli {Riccardo Pinciroli Dblpbgaxfjcf}; Feng Yan {Feng Yan Dblpgcxdjgayb}; Evgenia Smirni {Evgenia Smirni Dblpsxevgeniasmirni}
+Cloud Application Predictability through Integrated Load-Balancing and Service Time Control | Tommi Nylander {Tommi Nylander Dblpccexiadh}; Marcus Thelander Andrén {Marcus Thelander Andrén Dblpcehxeehe}; Karl-Erik Årzén {Karl-Erik Årzén Dblpgbxgafg}; Martina Maggio {Martina Maggio Dblpacxifhf}
+SmallTail: Scaling Cores and Probabilistic Cloning Requests for Web Systems | Ewnetu Bayuh Lakew {Ewnetu Bayuh Lakew Dblpjcxbaiba}; Robert Birke {Robert Birke Dblpajxceji}; Juan F. Pérez {Juan F. Pérez Dblpgbxhfdf}; Erik Elmroth {Erik Elmroth Dblpdgxcgja}; Lydia Y. Chen {Lydia Y. Chen Dblpjdxcijg}
+@session Applications | Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}
+A Domain-Specific Language for Autonomic Managers in FPGA Reconfigurable Architectures | Soguy Mak Karé Gueye {Soguy Mak Karé Gueye Dblpbcjxjdjh}; Gwenaël Delaval {Gwenaël Delaval Dblpgaxfjcc}; Éric Rutten {Éric Rutten Dblpjhxbcdg}; Dominique Heller {Dominique Heller Dblpcbxefjg}; Jean-Philippe Diguet {Jean-Philippe Diguet Dblpahxejd}
+Two-Level Autonomous Optimizations Based on ML for Cardiac FEM Simulations | Jeno Szep {Jeno Szep Dblpcahxgdeg}; Ali Akoglu {Ali Akoglu Dblpgdxcadb}; Salim Hariri {Salim Hariri Dblpdixccic}; Talal Moukabary {Talal Moukabary Dblpidxdbid}
+Preparing for the Unexpected: Diversity Improves Planning Resilience in Evolutionary Algorithms | Thomas Gabor {Thomas Gabor Dblpbggxfiag}; Lenz Belzner {Lenz Belzner Dblpbdgxbeif}; Thomy Phan {Thomy Phan Dblpcbixggeg}; Kyrill Schmid {Kyrill Schmid Dblpcbixgicb}
+@session Keynote | Elisabetta Di Nitto {Elisabetta Di Nitto Dblphgxegdf}
+@keynote Implementation scenarios of Deep Learning in autonomous Avionics Sensors: Research Challenges and Future Directions | Marco Barbina {Marco Barbina Dblpbiixaadc}
+@session Power Management | Éric Rutten {Éric Rutten Dblpjhxbcdg}
+ALPACA: Application Performance Aware Server Power Capping | Jakub Krzywda {Jakub Krzywda Dblpbfixfcgg}; Ahmed Ali-Eldin {Ahmed Ali-Eldin Dblpcexihhc}; Eddie Wadbro {Eddie Wadbro Dblpbexdejh}; Per-Olov Östberg {Per-Olov Östberg Dblpcfxgeei}; Erik Elmroth {Erik Elmroth Dblpdgxcgja}
+PerfGreen: Performance and Energy Aware Resource Provisioning for Heterogeneous Clouds | Selome Kostentinos Tesfatsion {Selome Kostentinos Tesfatsion Dblpbicxjgei}; Eddie Wadbro {Eddie Wadbro Dblpbexdejh}; Johan Tordsson {Johan Tordsson Dblpadxcfec}
+HyPPO: Hybrid Performance-Aware Power-Capping Orchestrator | Marco Arnaboldi {Marco Arnaboldi Dblpbihxcifh}; Rolando Brondolin {Rolando Brondolin Dblpcadxaiic}; Marco Domenico Santambrogio {Marco D. Santambrogio Dblpjexfeig}
+@session Cloud, Containers and Security (short papers) | Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}
+Efficient Resource Allocation for Autonomic Service-Based Applications in the Cloud | Leila Hadded {Leila Hadded Dblpbgjxiede}; Faouzi Ben Charrada {Faouzi Ben Charrada Dblpdaxejbj}; Samir Tata {Samir Tata Dblptxsamirtata}
+Supporting Cloud IaaS Users in Detecting Performance-Based Violation for Streaming Applications | Esha Barlaskar {Esha Barlaskar Dblpbihxegie}; Kiril Dichev {Kiril Dichev Dblpafxihia}; Peter Kilpatrick {Peter Kilpatrick Dblpkxpeterkilpatrick}; Ivor T. A. Spence {Ivor T. A. Spence Dblpecxbidd}; Dimitrios S. Nikolopoulos {Dimitrios S. Nikolopoulos Dblpfaxbcdf}
+Run-Time Prediction of Power Consumption for Component Deployments | Jóakim von Kistowski {Jóakim von Kistowski Dblpbedxehde}; Maximilian Deffner {Maximilian Deffner Dblpbjixhfdh}; Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}
+@session Coordination | Sven Tomforde {Sven Tomforde Dblpfixdiab}
+TScope: Automatic Timeout Bug Identification for Server Systems | Jingzhu He {Jingzhu He Dblpcbjxgdge}; Ting Dai {Ting Dai Dblpegxhhja}; Xiaohui Gu {Xiaohui Gu Dblpffxgiei}
+Robust Distributed Dictionary Learning for In-Network Image Compression | Parul Pandey {Parul Pandey Dblpbdcxiebh}; Mehdi Rahmati {Mehdi Rahmati Dblpejxhhcj}; Dario Pompili {Dario Pompili Dblpehxdcbc}; Waheed U. Bajwa {Waheed U. Bajwa Dblpcgxccdd}
+Auto-Tuned Publisher in a Pub/Sub System: Design and Performance Evaluation | Sowmya Balasubramanian {Sowmya Balasubramanian Dblpjcxbafca}; Dipak Ghosal {Dipak Ghosal Dblpffxeech}; Kamala Narayanan Balasubramanian Sharath {Kamala Narayanan Balasubramanian Sharath Dblpccixebhi}; Eric Pouyoul {Eric Pouyoul Dblpebxgab}; Alex Sim {Alex Sim Dblphfxeggg}; Kesheng Wu {Kesheng Wu Dblpdaxedjf}; Brian Tierney {Brian Tierney Dblpgaxghjf}
+@session Keynote | Alberto Montresor {Alberto Montresor Dblpmxalbertomontresor}
+@keynote Bio-inspired collective behaviour of autonomous outdoor drone swarms | Gábor Vásárhelyi {Gábor Vásárhelyi Dblpbecxcjfi}
+@session Resource Management | Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}
+Distributed Cost-Optimized Placement for Latency-Critical Applications in Heterogeneous Environments | Amardeep Mehta {Amardeep Mehta Dblpbfbxfadi}; Erik Elmroth {Erik Elmroth Dblpdgxcgja}
+ORiON: Online ResOurce Negotiator for Multiple Big Data Analytics Frameworks | Nikos Zacheilas {Nikos Zacheilas Dblpbgaxbabj}; Nikolaos Chalvantzis {Nikolaos Chalvantzis Dblpcabxehhf}; Ioannis Konstantinou {Ioannis Konstantinou Dblpidxheb}; Vana Kalogeraki {Vana Kalogeraki Dblpkxvanakalogeraki}; Nectarios Koziris {Nectarios Koziris Dblpcexegch}
+Fronthaul-Aware Resource Allocation for Energy Efficiency Maximization in C-RANs | Ayman Younis {Ayman Younis Dblpcacxcbeg}; Tuyen X. Tran {Tuyen X. Tran Dblpbddxeifb}; Dario Pompili {Dario Pompili Dblpehxdcbc}
+@session Models and Learning for Adaptation (short papers) | Christine Julien {Christine Julien Dblpjxchristinejulien}
+Model-Driven Elasticity Control for Multi-Server Queues under Traffic Surges in Cloud Environments | Venkat Tadakamalla {Venkat Tadakamalla Dblpcahxgdef}; Daniel A. Menascé {Daniel A. Menascé Dblpmxdamenasce}
+A Temporal Model for Interactive Diagnosis of Adaptive Systems | Ludovic Mouline {Ludovic Mouline Dblpbibxjdbg}; Amine Benelallam {Amine Benelallam Dblpbcjxhgej}; François Fouquet {François Fouquet Dblpbcxbaeag}; Johann Bourcier {Johann Bourcier Dblpjgxhadc}; Olivier Barais {Olivier Barais Dblpjhxjeh}
+@session Runtime Self-adaptation (short papers) | Dario Pompili {Dario Pompili Dblpehxdcbc}
+Auto-Adjusting Self-Adaptive Software Systems | Zoltán Ádám Mann {Zoltán Ádám Mann Dblpbgxcjgc}; Andreas Metzger {Andreas Metzger Dblpdcxcffi}
+Using System Profiling for Effective Degradation Detection | Ian Riley {Ian Riley Dblpbjdxbafa}; Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}

@@ -1,0 +1,267 @@
+{
+ "year": 2016,
+ "source": "https://web.archive.org/web/20170805005507/http://icac2016.uni-wuerzburg.de/program/",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ROSETTA: The Challenge of Escorting a Comet and Landing on Its Surface",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Holger Giese {Holger Giese Dblpbdxbdei}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Addressing Assurance for Self-Adaptive Systems in the Face of Uncertainty",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Infrastructure for Autonomic Computing",
+   "chairs": [
+    "Christopher Stewart {Christopher Stewart Dblpjjxbhji}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "NetKV: Scalable, Self-Managing, Load Balancing as a Network Function",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FESAS IDE: An Integrated Development Environment for Autonomic Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Efficiency and Scalability of Software-Defined Infrastructure for Adaptive Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Block and Batch Sizing for Batched Stream Processing System",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Data Parallelism",
+   "chairs": [
+    "Robert Birke {Robert Birke Dblpajxceji}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Prophet: Scheduling Executors with Time-Varying Resource Demands on Data-Parallel Computation Frameworks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hadoop Performance Self-Tuning Using a Fuzzy-Prediction Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ChEsS: Cost-Effective Scheduling Across Multiple Heterogeneous Mapreduce Clusters",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Building Autonomic Systems for IT Service Management",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Optimizing Clouds",
+   "chairs": [
+    "Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Distributed Framework for Carbon and Cost Aware Geographical Job Scheduling in a Hybrid Data Center Infrastructure",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomic Resource Management for Optimized Power and Performance in Multi-tenant Clouds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Effective Capacity Modulation as an Explicit Control Knob for Public Cloud Profitability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Solution Biasing for Optimized Cloud Workload Placement",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing Failure Prediction to Maximize Availability",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Virtual Machines",
+   "chairs": [
+    "Timothy Wood {Timothy Wood Dblpwxtimothywood}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Augmenting Elasticity Controllers for Improved Accuracy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HyperLink: Virtual Machine Introspection and Memory Forensic Analysis without Kernel Source Code",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Doctoral Symposium",
+   "chairs": [
+    "Christian Becker {Christian Becker Dblpbxchristianbecker}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Sharing Devices between Applications with Autonomic Conflict Management",
+     "authors": [
+      "Rania Ben Hadj {Rania Ben Hadj Dblpbigxbcec}",
+      "Stéphanie Chollet {Stéphanie Chollet Dblpabxddfi}",
+      "Philippe Lalanda {Philippe Lalanda Dblpdexefab}",
+      "Catherine Hamon {Catherine Hamon Dblpchxdghc}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Self-Aware Model-Driven Pervasive Systems",
+     "authors": [
+      "Eva Gerbert-Gaillard {Eva Gerbert-Gaillard Dblpbhaxadeg}",
+      "Philippe Lalanda {Philippe Lalanda Dblpdexefab}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cyber-Physical Control of Road Freight Transport",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Dealing with Uncertainties",
+   "chairs": [
+    "Dario Pompili {Dario Pompili Dblpehxdcbc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Evaluation of Two Trust-Based Autonomic/Organic Grid Computing Systems for Volunteer-Based Distributed Rendering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Decision-Making under Uncertainty for Proactive Self-Adaptation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Probabilistic Approach to Autonomic Security Management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dealing with Unforeseen Situations in the Context of Self-Adaptive Urban Traffic Control: How to Bridge the Gap",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sprint Ability: How Well Does Your Software Exploit Bursts in Processing Capacity?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Measurements and Detections",
+   "chairs": [
+    "Sherif Abdelwahed {Sherif Abdelwahed Dblpaxsherifabdelwahed}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Adaptive Power Profiling for Many-Core HPC Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomic Parallelism and Thread Mapping Control on Software Transactional Memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PInfer: Learning to Infer Concurrent Request Paths from System Kernel Events",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Real-Time Epileptic Seizure Detection from EEG Signals via Random Subspace Ensemble Learning",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpabxddfi": "01/3358",
+  "Dblpajxceji": "09/2498",
+  "Dblpaxsherifabdelwahed": "a/SherifAbdelwahed",
+  "Dblpbaxdcah": "10/3207",
+  "Dblpbdxbdei": "13/1348",
+  "Dblpbhaxadeg": "170/0346",
+  "Dblpbigxbcec": "186/1242",
+  "Dblpbxchristianbecker": "b/ChristianBecker",
+  "Dblpchxdghc": "27/3672",
+  "Dblpdexefab": "34/4501",
+  "Dblpehxdcbc": "47/3212",
+  "Dblpifxgajf": "85/6095",
+  "Dblpjjxbhji": "99/1798",
+  "Dblpkxsamuelkounev": "k/SamuelKounev",
+  "Dblpsxhartmutschmeck": "s/HartmutSchmeck",
+  "Dblpwxtimothywood": "w/TimothyWood"
+ }
+}

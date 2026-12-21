@@ -1,0 +1,274 @@
+{
+ "year": 2008,
+ "source": "https://web.archive.org/web/20150822032345/http://icac2008.acis.ufl.edu/program.shtm",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Scalable management for global services",
+     "authors": [
+      "Kenneth P. Birman {Kenneth P. Birman Dblpbxkpbirman}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Virtualisation and data centers (1)",
+   "chairs": [
+    "Manish Parashar {Manish Parashar Dblppxmanishparashar}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Power and Performance Management of Virtualized Computing Environments Via Lookahead Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PQR: Predicting Query Execution Times for Autonomous Workload Management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generating Adaptation Policies for Multi-tier Applications in Consolidated Server Environments",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Fault management",
+   "chairs": [
+    "Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Semantic-Driven Model Composition for Accurate Anomaly Diagnosis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Guided Problem Diagnosis through Active Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Clustering Analysis for the Management of Self-Monitoring Device Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster presentations",
+   "chairs": [
+    "Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}"
+   ],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Towards a Self-Configurable Weather Research and Forecasting System",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Tailoring Resources: The Energy Efficient Consolidation Strategy Goes Beyond Virtualization",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Enabling Autonomic Meta-Scheduling in Grid Environments",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Runtime Fault-Handling for Job-Flow Management in Grid Environments",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Autonomic Software Development Methodology Based on Darwinian Evolution",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Utility-Based Reinforcement Learning for Reactive Grids",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "A Run-Time Configurable Software Architecture for Self-Managing Systems",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Policy-Based Automation in the Autonomic Data Center",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Self-Configuration in Autonomic Systems Using Clustered CBR Approach",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Data aggregation over networks via integration",
+     "authors": [
+      "Robert Ghrist {Robert Ghrist Dblphaxcaad}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Intelligent systems",
+   "chairs": [
+    "Kumar Goswami"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automatic Configuration of an Autonomic Controller: An Experimental Study with Zero-Configuration Policies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dealing with Quality Tradeoffs during Service Selection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Digital Evolution of Behavioral Models for Autonomic Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Middleware",
+   "chairs": [
+    "Simon Dobson {Simon Dobson Dblpdxsimonadobson}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Adaptive Middleware for Supporting Time-Critical Event Response",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Tracking Transaction Footprints for Non-intrusive End-to-End Monitoring",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Design of a New Context-Aware Policy Model for Autonomic Networking",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Hot topics discussion",
+   "chairs": [
+    "Fabian E. Bustamante {Fabián E. Bustamante Dblpbxfabianebustamante}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Next Generation Management Challenges",
+     "authors": [
+      "John Strassner {John Strassner Dblpgcxdhdc} [moderator]",
+      "Mark Burgess {Mark Burgess Dblpccxfdjf}",
+      "Matt Ellis",
+      "Simon Dobson {Simon Dobson Dblpdxsimonadobson}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Intrusion management",
+   "chairs": [
+    "Richard John Anthony {Richard John Anthony Dblpaexdacj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multi-Level Intrusion Detection System (ML-IDS)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automating ITSM Incident Management Process",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Anatomy of a Real-Time Intrusion Prevention System",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The promise of self-adapting equilibrium",
+     "authors": [
+      "Mark Burgess {Mark Burgess Dblpccxfdjf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Virtualisation and data centres (2)",
+   "chairs": [
+    "José A. B. Fortes {José A. B. Fortes Dblpjxjoseabfortes}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Just-in-Time Server Provisioning Using Virtual Machine Standby and Request Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "1000 Islands: Integrated Capacity and Workload Management for the Next Generation Data Center",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CARVE: A Cognitive Agent for Resource Value Estimation",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaexdacj": "04/3029",
+  "Dblpbaxdcah": "10/3207",
+  "Dblpbxfabianebustamante": "b/FabianEBustamante",
+  "Dblpbxkpbirman": "b/KPBirman",
+  "Dblpccxfdjf": "22/5395",
+  "Dblpdxsimonadobson": "d/SimonADobson",
+  "Dblpgcxdhdc": "62/3732",
+  "Dblphaxcaad": "70/2003",
+  "Dblpjxjoseabfortes": "j/JoseABFortes",
+  "Dblppxmanishparashar": "p/ManishParashar",
+  "Dblpsxkarstenschwan": "s/KarstenSchwan"
+ }
+}

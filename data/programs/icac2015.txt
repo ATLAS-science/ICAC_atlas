@@ -1,0 +1,69 @@
+# ICAC 2015
+# source: https://dblp.org/ (conf/icac/2015)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the IEEE and ACM proceedings; 2013 and 2014 against the programme of USENIX): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# The book also holds the workshops held with the conference; they are left out here.
+# programme: http://icac2015.imag.fr/indexa656.html?page_id=513 (read 2026-12-21)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 28 papers of the proceedings placed in their sessions, 5 talks only in the programme, 17 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynotes of the workshop day | 
+@keynote From Pixels to Planets | Lee Brownston {Lee Brownston Dblpdixccid}
+@keynote The Holonic Agent: A Building Block for Systems of Systems | Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}
+@session Keynote | Lucy Cherkasova {Lucy Cherkasova Dblpiixebda}
+@keynote The Social Frontier for Autonomic Systems | Tarek Abdelzaher {Tarek F. Abdelzaher Dblpaxtarekfabdelzaher}
+@session Automating and Optimizing Emerging Applications and Big Data Systems | Arif Merchant {Arif Merchant Dblpeaxdcje}
+Morphus: Supporting Online Reconfigurations in Sharded NoSQL Systems | Mainak Ghosh {Mainak Ghosh Dblpgjxiaie}; Wenting Wang {Wenting Wang Dblpejxifej}; Gopalakrishna Holla {Gopalakrishna Holla Dblpbgixciah}; Indranil Gupta {Indranil Gupta Dblpacxgbdf}
+Distributed Real-Time Event Analysis | Julian James Stephen {Julian James Stephen Dblpbdixiaea}; Daniel Gmach {Daniel Gmach Dblpgxdanielgmach}; Rob Block {Rob Block Dblpbgixchjg}; Adit Madan {Adit Madan Dblpcbxdcib}; Alvin AuYoung {Alvin AuYoung Dblphixdgjd}
+Optimizing Energy, Locality and Priority in a MapReduce Cluster | Yijun Ying {Yijun Ying Dblpbgexafhi}; Robert Birke {Robert Birke Dblpajxceji}; Cheng Wang {Cheng Wang Dblpfexcagcybe}; Lydia Y. Chen {Lydia Y. Chen Dblpjdxcijg}; Natarajan Gautam {Natarajan Gautam Dblpcjxdecc}
+A Mission-Oriented Service Discovery Mechanism for Highly Dynamic Autonomous Swarms of Unmanned Systems | Vincent Autefage {Vincent Autefage Dblpbcaxhiad}; Serge Chaumette {Serge Chaumette Dblpdixifj}; Damien Magoni {Damien Magoni Dblpafxfbae}
+@session Emerging Storage Systems | Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}
+Social Trove: A Self-Summarizing Storage Service for Social Sensing | Md. Tanvir Al Amin {Md. Tanvir Al Amin Dblpfbxhiib}; Shen Li {Shen Li Dblpccxbidfyc}; Muntasir Raihan Rahman {Muntasir Raihan Rahman Dblpfdxhijb}; Panindra Tumkur Seetharamu {Panindra Tumkur Seetharamu Dblpbgixciaa}; Shiguang Wang {Shiguang Wang Dblpbddxdifa}; Tarek F. Abdelzaher {Tarek F. Abdelzaher Dblpaxtarekfabdelzaher}; Indranil Gupta {Indranil Gupta Dblpacxgbdf}; Mudhakar Srivatsa {Mudhakar Srivatsa Dblpbgxghee}; Raghu K. Ganti {Raghu K. Ganti Dblpfdxeifh}; Reaz Ahmed {Reaz Ahmed Dblpdjxfgjj}; Hieu Khac Le {Hieu Khac Le Dblpafxcehi}
+Centaur: Host-Side SSD Caching for Storage Performance Control | Ricardo Koller {Ricardo Koller Dblpccxeici}; Ali José Mashtizadeh {Ali José Mashtizadeh Dblpbdfxghgh}; Raju Rangaswami {Raju Rangaswami Dblpbdxejhh}
+@session Keynote | Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}
+@keynote Governance, Justice and Paradox in Self-Organising Rule-Oriented Systems | Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}
+@session Cloud and Autonomic Computing | Ada Diaconescu {Ada Diaconescu Dblphfxbegb}
+Model-Driven Geo-Elasticity in Database Clouds | Tian Guo {Tian Guo Dblpffxdfcdyb}; Prashant J. Shenoy {Prashant J. Shenoy Dblpsxprashantjshenoy}
+Towards Security-Aware Virtual Server Migration Optimization to the Cloud | Bowu Zhang {Bowu Zhang Dblpadxidfj}; Jinho Hwang {Jinho Hwang Dblpgixecf}; Liran Ma {Liran Ma Dblpaexcaij}; Timothy Wood {Timothy Wood Dblpwxtimothywood}
+QoS-Driven Cloud Resource Management through Fuzzy Model Predictive Control | Lixi Wang {Lixi Wang Dblpajxbaadc}; Jing Xu {Jing Xu Dblpahxbjfbybc}; Hector A. Duran-Limon {Hector A. Duran-Limon Dblpegxfhje}; Ming Zhao {Ming Zhao Dblpzxmingzhaoc}
+ICE: An Integrated Configuration Engine for Interference Mitigation in Cloud Services | Amiya Kumar Maji {Amiya Kumar Maji Dblpifxihic}; Subrata Mitra {Subrata Mitra Dblpgexdgha}; Saurabh Bagchi {Saurabh Bagchi Dblpfhxjf}
+@session Experience and Short Papers | Indranil Gupta {Indranil Gupta Dblpacxgbdf}
+Organic Architecture for Energy Management and Smart Grids | Ingo Mauser {Ingo Mauser Dblpbfaxgijj}; Christian Hirsch {Christian Hirsch Dblpfbxccaj}; Sebastian Kochanneck {Sebastian Kochanneck Dblpbgixcibi}; Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}
+A Symbiotic Cognitive Computing Perspective on Autonomic Computing | Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}; Jonathan Lenchner {Jonathan Lenchner Dblpffxebgb}
+Towards Reusability in Autonomic Computing | Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}; Felix Maximilian Roth {Felix Maximilian Roth Dblpbfgxfhia}; Sebastian VanSyckel {Sebastian VanSyckel Dblpbgxbbecg}; Christian Becker {Christian Becker Dblpbxchristianbecker}
+Cost Minimization Using Renewable Cooling and Thermal Energy Storage in CDNs | Stephen Lee {Stephen Lee Dblpeexcdcf}; Rahul Urgaonkar {Rahul Urgaonkar Dblpgfxbbff}; Ramesh K. Sitaraman {Ramesh K. Sitaraman Dblpsxrameshksitaraman}; Prashant J. Shenoy {Prashant J. Shenoy Dblpsxprashantjshenoy}
+Automatic Server Hang Bug Diagnosis: Feasible Reality or Pipe Dream? | Daniel Joseph Dean {Daniel Joseph Dean Dblpbecxbaid}; Peipei Wang {Peipei Wang Dblpdixcaid}; Xiaohui Gu {Xiaohui Gu Dblpffxgiei}; William Enck {William Enck Dblpccxeegd}; Guoliang Jin {Guoliang Jin Dblphdxigdg}
+@session Keynote | Philippe Lalanda {Philippe Lalanda Dblpdexefab}
+@keynote A Service Provider Perspective of the past 12 Years of Autonomic Computing | Alexander Keller
+@session QoS, Performance and Management | Xiaoyun Zhu {Xiaoyun Zhu Dblpaaxgdhd}
+Measuring and Managing Answer Quality for Online Data-Intensive Services | Jaimie Kelley {Jaimie Kelley Dblpbdjxbdeb}; Christopher Stewart {Christopher Stewart Dblpjjxbhji}; Nathaniel Morris {Nathaniel Morris Dblpbgexgceg}; Devesh Tiwari {Devesh Tiwari Dblphgxjaid}; Yuxiong He {Yuxiong He Dblpfaxbhe}; Sameh Elnikety {Sameh Elnikety Dblpbixbjgh}
+CADRE: Carbon-Aware Data Replication for Geo-Diverse Services | Zichen Xu {Zichen Xu Dblpfhxhjjcyb}; Nan Deng {Nan Deng Dblpdaxihhj}; Christopher Stewart {Christopher Stewart Dblpjjxbhji}; Xiaorui Wang {Xiaorui Wang Dblpbixfgdh}
+Behavioural Model-Based Control for Autonomic Software Components | Frederico Alvares {Frederico Alvares Dblpbghxfafd}; Éric Rutten {Éric Rutten Dblpjhxbcdg}; Lionel Seinturier {Lionel Seinturier Dblphfxdgib}
+Revenue Driven Resource Allocation for Virtualized Data Centers | Sajib Kundu {Sajib Kundu Dblpjexjfb}; Raju Rangaswami {Raju Rangaswami Dblpbdxejhh}; Ming Zhao {Ming Zhao Dblpzxmingzhaoc}; Ajay Gulati {Ajay Gulati Dblpihxbgab}; Kaushik Dutta {Kaushik Dutta Dblpfixbcch}
+@session Work In Progress Papers | Christopher Stewart {Christopher Stewart Dblpjjxbhji}
+Fossa: Learning ECA Rules for Adaptive Distributed Systems | Alexander Frömmgen {Alexander Frömmgen Dblpbfaxfefc}; Robert Rehner {Robert Rehner Dblpgjxhjij}; Max Lehn {Max Lehn Dblpdhxidfg}; Alejandro P. Buchmann {Alejandro P. Buchmann Dblpbxapbuchmann}
+Self-Adaptation of Service Bindings Based on Formal Concept Analysis | Stéphanie Chollet {Stéphanie Chollet Dblpabxddfi}
+A Workload, Performance and Resource Usage | Yeali S. Sun {Yeali S. Sun Dblpfaxechg}; Cheng-En Du {Cheng-En Du Dblpbgixchjc}; Meng Chang Chen {Meng Chang Chen Dblpdaxcagg}
+Toward Hierarchical Mixed Integer Programming for Pack-to-Swad Placement in Datacenters | Ye Xia {Ye Xia Dblpaexegdhyb}; Maurício O. Tsugawa {Maurício O. Tsugawa Dblpjhxgibf}; José A. B. Fortes {José A. B. Fortes Dblpjxjoseabfortes}; Shigang Chen {Shigang Chen Dblpcxshigangchen}
+A Virtual Machine Resource Management Method with Millisecond Precision | Yu Kaneko {Yu Kaneko Dblpgaxcbeg}; Toshio Ito {Toshio Ito Dblpbfxghjh}; Tomonori Maegawa {Tomonori Maegawa Dblpbgixciba}
+Ranking and Updating Beliefs Based on User Feedback: Industrial Use Cases | Mazda A. Marvasti {Mazda A. Marvasti Dblpbcxfbjf}; Arnak V. Poghosyan {Arnak V. Poghosyan Dblpbddxdhgf}; Ashot N. Harutyunyan {Ashot N. Harutyunyan Dblphixcihb}; Naira M. Grigoryan {Naira Grigoryan Dblpcfxjccf}
+Revisiting Goal-Oriented Models for Self-Aware Systems-of-Systems | Everton Cavalcante {Everton Cavalcante Dblphhxbaggb}; Thaís Batista {Thaís Batista Dblpbxtvbatista}; Nelly Bencomo {Nelly Bencomo Dblpjgxggih}; Pete Sawyer {Pete Sawyer Dblpsxpetersawyer}
+Framework for Intelligent Message Routing Policy Adaptation | Nachoua Guizani {Nachoua Guizani Dblpbgixchia}; Jocelyne Fayn {Jocelyne Fayn Dblpejxfjee}
+An Extensible Autonomous Reconfiguration Framework for Complex Component-Based Embedded Systems | Johannes Schlatow {Johannes Schlatow Dblpjixbaied}; Mischa Moestl {Mischa Moestl Dblpbgixchhc}; Rolf Ernst {Rolf Ernst Dblpexrolfernst}
+@session Posters |
+Automatic Reconfiguration of Distributed Storage | Artyom Sharov {Artyom Sharov Dblpagxggfb}; Alexander Shraer {Alexander Shraer Dblpsxalexandershraer}; Arif Merchant {Arif Merchant Dblpeaxdcje}; Murray Stokely {Murray Stokely Dblpjjxfbcb}
+Optimized Storage and Fast Retrieval of Large Monitoring Datasets without Compromising Granularity | Sebastien Cabaniols {Sebastien Cabaniols Dblpbgixchij}; Nathalie Viollet {Nathalie Viollet Dblpbgixcibc}; Clement Poulain {Clement Poulain Dblpbgixchhd}
+HiSML: A High-Level Integrated Service Monitoring Language | Xinkui Zhao {Xinkui Zhao Dblpbdfxfbbi}; Jianwei Yin {Jianwei Yin Dblphexdhig}; Pengxiang Lin {Pengxiang Lin Dblpbdcxgigd}; Zuoning Chen {Zuoning Chen Dblpbhxjfia}
+Demonstrating Voice over an Autonomic Network | Lan Wang {Lan Wang Dblpgexbehi}; Erol Gelenbe {Erol Gelenbe Dblpgxerolgelenbe}
+Runtime Evolution of the Adaptation Logic in Self-Adaptive Systems | Felix Maximilian Roth {Felix Maximilian Roth Dblpbfgxfhia}; Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}; Christian Becker {Christian Becker Dblpbxchristianbecker}
+Adding a Deliberative Layer to an Autonomic System | Marius Pol {Marius Pol Dblpbgixchhe}
+Self-Managed Component-Based Software Architecture for Business Process Management | Bassem Debbabi {Bassem Debbabi Dblpedxicji}; Thomas Calmant {Thomas Calmant Dblpbcaxahdj}; Olivier Gattaz {Olivier Gattaz Dblpbcaxahdg}; Sandra Massonnat {Sandra Massonnat Dblpbecxceif}; Patrick Emin {Patrick Emin Dblpbecxcejb}
+A Framework for Cost-Effective Scheduling of MapReduce Applications | Nikos Zacheilas {Nikos Zacheilas Dblpbgaxbabj}; Vana Kalogeraki {Vana Kalogeraki Dblpkxvanakalogeraki}
+Self-Configuration of the Number of Concurrently Running MapReduce Jobs in a Hadoop Cluster | Bo Zhang {Bo Zhang Dblpdgxccfjybd}; Filip Krikava {Filip Krikava Dblpafxbafii}; Romain Rouvoy {Romain Rouvoy Dblpfcxcada}; Lionel Seinturier {Lionel Seinturier Dblphfxdgib}
+Performance-Based Vertical Memory Elasticity | Soodeh Farokhi {Soodeh Farokhi Dblpcdxbadfc}; Pooyan Jamshidi {Pooyan Jamshidi Dblpfhxcdab}; Drazen Lucanin {Drazen Lucanin Dblpddxbaccj}; Ivona Brandic {Ivona Brandic Dblphbxcbdg}
+An Architecture Model for Harvesting-Aware Applications in FPGA | Marilia Souto Maior De Lima {Marilia Souto Maior De Lima Dblpbgixchig}; Pedro Lazaro A. Santos {Pedro Lazaro A. Santos Dblpbgixcice}; Cristiano Coelho de Araújo {Cristiano Coelho de Araújo Dblpadxdjjb}
+Model-Driven Autoscaling for Hadoop Clusters | Anshul Gandhi {Anshul Gandhi Dblpgcxcead}; Parijat Dube {Parijat Dube Dblphhxchh}; Andrzej Kochut {Andrzej Kochut Dblpfexgiie}; Li Zhang {Li Zhang Dblpijxfjjcyc}
+Automated Adaptive Restart for Accelerating Task Completion in Cloud Offloading Systems | Qiushi Wang {Qiushi Wang Dblpfixhghh}; Katinka Wolter {Katinka Wolter Dblpbaxfafa}
+Integrity Protection for Big Data Processing with Dynamic Redundancy Computation | Zhimin Gao {Zhimin Gao Dblpbegxcggb}; Nicholas DeSalvo {Nicholas DeSalvo Dblpbfbxhfcc}; Pham Dang Khoa {Pham Dang Khoa Dblpbfjxcegj}; Seung-Hun Kim {Seung-Hun Kim Dblpddxbabbj}; Lei Xu {Lei Xu Dblpbjxdgaybc}; Won Woo Ro {Won Woo Ro Dblprxwonwooro}; Rakesh M. Verma {Rakesh M. Verma Dblpvxrakeshmverma}; Weidong Shi {Weidong Shi Dblpdfxhd}
+Dynamic Virtual Machine Consolidation: A Multi Agent Learning Approach | Seyed Saeid Masoumzadeh {Seyed Saeid Masoumzadeh Dblpcbxjejd}; Helmut Hlavacs {Helmut Hlavacs Dblpeixdaab}
+Replication for Predictability in a Java RPC Framework | Jianwei Tu {Jianwei Tu Dblpjixhhcg}; Christopher Stewart {Christopher Stewart Dblpjjxbhji}
+Towards Integrating Trusted Execution Environment into Embedded Autonomic Systems | Mohamed Sabt {Mohamed Sabt Dblpbgcxebhj}; Mohammed Achemlal {Mohammed Achemlal Dblpcjxciaj}; Abdelmadjid Bouabdallah {Abdelmadjid Bouabdallah Dblpbdxbcf}

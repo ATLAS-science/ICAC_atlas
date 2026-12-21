@@ -1,0 +1,339 @@
+{
+ "year": 2010,
+ "source": "https://web.archive.org/web/20100924221211/http://www.cis.fiu.edu/conferences/icac2010/program.shtm",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [
+    "José A. B. Fortes {José A. B. Fortes Dblpjxjoseabfortes}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Green Clouds, Red Walls, and Black Swans",
+     "authors": [
+      "Parthasarathy Ranganathan {Parthasarathy Ranganathan Dblpbcxgiei}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Clouds",
+   "chairs": [
+    "John D. Strunk {John D. Strunk Dblpeaxbgdd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automated control for elastic storage",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient resource provisioning in compute clouds via VM multiplexing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomic mix-aware provisioning for non-stationary data center workloads",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Power",
+   "chairs": [
+    "Vanish Talwar {Vanish Talwar Dblpfjxdfba}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "WattApp: an application aware power meter for shared data centers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stochastic approximation control of power and tardiness in a three-tier web-hosting cluster",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Display power management policies in practice",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Utility-function-driven energy-efficient cooling in data centers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Poster and Demo Session",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Prototyping Home Automation Wireless Sensor Networks with ASSL",
+     "authors": [
+      "Emil Vassev {Emil Vassev Dblpvxemilvassev}",
+      "Mike Hinchey {Michael G. Hinchey Dblphxmichaelghinchey}",
+      "Paddy Nixon {Paddy Nixon Dblpnxpaddynixon}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Context-aware Reconfiguration of Autonomic Managers in Real-time Control Applications",
+     "authors": [
+      "Richard John Anthony {Richard John Anthony Dblpaexdacj}",
+      "Mariusz Pelc {Mariusz Pelc Dblpdgxcaae}",
+      "Witold Byrski {Witold Byrski Dblphcxdbje}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "CoTuner: A Framework for Coordinated Auto-configuration of Virtualized Resources and Appliances",
+     "authors": [
+      "Xiangping Bu {Xiangping Bu Dblpehxheeg}",
+      "Jia Rao {Jia Rao Dblpdixgbi}",
+      "Cheng-Zhong Xu {Cheng-Zhong Xu Dblpbibxchgfyb}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "A Probabilistic Approach to Distributed System Management",
+     "authors": [
+      "Randy Schauer {Randy Schauer Dblpibxhdd}",
+      "Anupam Joshi {Anupam Joshi Dblpjxanupamjoshi}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "A GreenIT Autonomic Manager for JavaEE Clusters",
+     "authors": [
+      "Julien Vey",
+      "Julien Legrand {Julien Legrand Dblpchexcahg}",
+      "Walter Rudametkin {Walter Rudametkin Dblpgfxgbhe}",
+      "Didier Donsez {Didier Donsez Dblpacxcfha}",
+      "François Exertier {François Exertier Dblpbbxgha}",
+      "Benoit Pelletier {Benoit Pelletier Dblpbexedba}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Towards Autonomic Data Center Energy Management",
+     "authors": [
+      "Hoi Chan {Hoi Y. Chan Dblpbaxff}",
+      "Rajarshi Das {Rajarshi Das Dblpbfxccag}",
+      "Hendrik F. Hamann {Hendrik F. Hamann Dblpbhxghhd}",
+      "Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}",
+      "Jonathan Lenchner {Jonathan Lenchner Dblpffxebgb}",
+      "Suzanne McIntosh {Suzanne McIntosh Dblpihxdfhg}",
+      "Andrew Stepanchuk"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Autonomic Virtual Private Networks and Their Applications",
+     "authors": [
+      "Pierre St. Juste {Pierre St. Juste Dblphcxfdjg}",
+      "P. Oscar Boykin {P. Oscar Boykin Dblpibxgijd}",
+      "Renato J. O. Figueiredo {Renato J. O. Figueiredo Dblphdxcefa}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Renato J. O. Figueiredo {Renato J. O. Figueiredo Dblphdxcefa}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "A Data Driven Approach to Designing Adaptive Trustworthy Systems",
+     "authors": [
+      "Ravishankar K. Iyer {Ravishankar K. Iyer Dblpixravishankarkiyer}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Performance",
+   "chairs": [
+    "Manish Parashar {Manish Parashar Dblppxmanishparashar}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Application heartbeats: a generic interface for specifying program performance and goals in autonomous computing environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A distributed control framework for performance management of virtualized computing environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Probabilistic performance modeling of virtualized resource allocation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Troubleshooting",
+   "chairs": [
+    "Nathan Gnanasambandam {Nathan Gnanasambandam Dblpfbxgbjb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On the use of computational geometry to detect software faults at runtime",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PeerWatch: a fault detection and diagnosis tool for virtualized consolidation systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Industry Session",
+   "chairs": [
+    "Brent A. Miller {Brent A. Miller Dblpggxefdi}",
+    "Michael Nunez",
+    "Thierry Coupaye {Thierry Coupaye Dblpcxtcoupaye}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Autonomic exploration of trade-offs between power and performance in disk drives",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Monalytics: online monitoring and analytics for managing large scale data centers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomic policy adaptation using decentralized online clustering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-provisioned hybrid clouds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Thermal-aware workload scheduling for energy efficient data centers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Emre Kiciman {Emre Kiciman Dblpijxbcgd}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "A Smarter Planet through Autonomic Computing",
+     "authors": [
+      "Matt Ellis"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Software Architecture",
+   "chairs": [
+    "Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FORMS: a formal reference model for self-adaptation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Smartlocks: lock acquisition scheduling for self-aware synchronization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatically generating adaptive logic to balance non-functional tradeoffs during reconfiguration",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "QoS",
+   "chairs": [
+    "Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Predictable time-sharing for DryadLINQ cluster",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Probabilistic QoS modeling for reliability/timeliness prediction in distributed content-based publish/subscribe systems over best-effort networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Qos architectural patterns for self-architecting software systems",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpacxcfha": "02/2570",
+  "Dblpaexdacj": "04/3029",
+  "Dblpbaxdcah": "10/3207",
+  "Dblpbaxff": "10/55",
+  "Dblpbbxgha": "11/670",
+  "Dblpbcxgiei": "12/6848",
+  "Dblpbexedba": "14/4310",
+  "Dblpbfxccag": "15/2206",
+  "Dblpbhxghhd": "17/6773",
+  "Dblpbibxchgfyb": "181/2765-1",
+  "Dblpchexcahg": "274/2076",
+  "Dblpcxtcoupaye": "c/TCoupaye",
+  "Dblpdgxcaae": "36/2004",
+  "Dblpdixgbi": "38/618",
+  "Dblpeaxbgdd": "40/1633",
+  "Dblpehxheeg": "47/7446",
+  "Dblpfbxgbjb": "51/6191",
+  "Dblpffxebgb": "55/4161",
+  "Dblpfjxdfba": "59/3510",
+  "Dblpgfxgbhe": "65/6174",
+  "Dblpggxefdi": "66/4538",
+  "Dblphcxdbje": "72/3194",
+  "Dblphcxfdjg": "72/5396",
+  "Dblphdxcefa": "73/2450",
+  "Dblphxmichaelghinchey": "h/MichaelGHinchey",
+  "Dblpibxgijd": "81/6893",
+  "Dblpibxhdd": "81/733",
+  "Dblpihxdfhg": "87/3576",
+  "Dblpijxbcgd": "89/1263",
+  "Dblpixravishankarkiyer": "i/RavishankarKIyer",
+  "Dblpjxanupamjoshi": "j/AnupamJoshi",
+  "Dblpjxjoseabfortes": "j/JoseABFortes",
+  "Dblpnxpaddynixon": "n/PaddyNixon",
+  "Dblppxmanishparashar": "p/ManishParashar",
+  "Dblpsxkarstenschwan": "s/KarstenSchwan",
+  "Dblpvxemilvassev": "v/EmilVassev"
+ }
+}

@@ -1,0 +1,284 @@
+{
+ "year": 2004,
+ "source": "https://web.archive.org/web/20041205003316/http://www.caip.rutgers.edu/~parashar/ac2004/program.html",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorial",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Autonomic Grid Computing",
+     "authors": [
+      "Manish Parashar {Manish Parashar Dblppxmanishparashar}",
+      "Salim Hariri {Salim Hariri Dblpdixccic}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Why Recovery Should Be Free, and Often Can Be",
+     "authors": [
+      "Armando Fox {Armando Fox Dblpjaxfbdd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "General Architecture and Environment for Autonomic Computing Systems I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Architectural Approach to Autonomic Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Component-Based Programming Model for Autonomic Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Usable Autonomic Computing Systems: The Administrator's",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "AI and Learning for Autonomic Computing Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Discovering Correctness Constraints for Self-Management of System Configuration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Failure Diagnosis Using Decision Trees",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "File Classification in Self-* Storage Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance Management in Autonomic Computing Systems I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Self-Optimization in Computer Systems via On-Line Control: Application to Power Management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Assessing the Robustness of Self-Managing Computer Systems under Highly Variable Workloads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Utility Functions in Autonomic Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Autonomic Computing in Massively Distributed Systems I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Autonomic Pervasive Computing Based on Planning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transparent Self-Optimization in Existing CORBA Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Organic Grid: Self-Organizing Computation on a Peer-to-Peer Network",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Multi-agent Systems and Autonomic Computing",
+     "authors": [
+      "Nicholas R. Jennings"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "System-level Technologies for Autonomic Computing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards a Self-Managing Software Patching Process Using Black-Box Persistent-State Manifests",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Support for Disconnected Operation via Architectural Self-Reconfiguration",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RepStore: A Self-Managing and Self-Tuning Storage Backend with Smart Bricks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "General Architecture and Environment for Autonomic Computing Systems II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Emergence: A Paradigm for Robust and Scalable Distributed Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Unity: Experiences with a Prototype Autonomic Computing System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Identifying Stable Ways to Configure Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Bringing Planning to Autonomic Applications with ABLE",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Storage and Database Systems",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SANBoost: Automated SAN-Level Caching in Storage Area Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using the Distiller to Direct the Development of Self-Configuration Software",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Recommending Materialized Views and Indexes with IBM DB2 Design Advisor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Agent Based Autonomic Semantic Platform",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance Management in Autonomic Computing Systems II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "OnCall: Defeating Spikes with a Free-Market Application Cluste",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomic Self-Optimization According to Business Objectives",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Performance Management in Component Based Software Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Resource Allocation of Shared Data Centers Supporting Multiclass Requests",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Autonomic Computing in Massively Distributed Systems II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Autonomous Smart Routing for Network QoS",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Mobilized Ad-Hoc Networks: A Reinforcement Learning Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Managing User-Centric Adaptive Services for Pervasive Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Remote Repair of Operating System State Using Backdoors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Self-Managing Systems: Views and Visions",
+     "authors": [
+      "Kenneth P. Birman {Kenneth P. Birman Dblpbxkpbirman} [moderator]",
+      "Donald Young {Donald Young Dblpddxgahe}",
+      "Jeffrey Frey",
+      "Anders Vinberg {Anders Vinberg Dblpfexfhee}",
+      "Jacob Gabrielson",
+      "Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbxkpbirman": "b/KPBirman",
+  "Dblpddxgahe": "33/6074",
+  "Dblpdixccic": "38/2282",
+  "Dblpfexfhee": "54/5744",
+  "Dblpjaxfbdd": "90/5133",
+  "Dblppxmanishparashar": "p/ManishParashar",
+  "Dblpsxkarstenschwan": "s/KarstenSchwan"
+ }
+}

@@ -18,9 +18,10 @@ jobs:
         run: python3 tools/check_atlas.py
       - name: Build the atlas again
         run: python3 tools/build_atlas.py
-      - name: Check and build the workshops held together with HPDC (one folder each, see tools/import_workshops.py)
+      - name: Check and build the workshops held together with the conference (one folder each, see tools/import_workshops.py)
         run: |
           for d in */data/atlas.yaml; do
+            [ -e "$d" ] || continue
             s="${d%%/*}"
             ATLAS_SUB="$s" python3 tools/check_atlas.py
             ATLAS_SUB="$s" python3 tools/build_atlas.py

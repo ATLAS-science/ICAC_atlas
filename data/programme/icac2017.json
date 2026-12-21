@@ -1,0 +1,234 @@
+{
+ "year": 2017,
+ "source": "https://web.archive.org/web/20171118225058/http://icac2017.ece.ohio-state.edu/program/program/",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Role of models@run.time in Autonomic Systems: Keynote",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "Smart Columbus Update",
+     "authors": [
+      "Mark Patton {Mark Patton Dblpdgxegig}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Connected and Automated Vehicles: The Future of Surface Transportation?",
+     "authors": [
+      "Ragunathan Rajkumar {Ragunathan Rajkumar Dblpbgxdg}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Building Warehouse-scale Computers",
+     "authors": [
+      "John Wilkes {John Wilkes Dblpwxjohnwilkes}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Self-Managing Platforms for Data Processing",
+   "chairs": [
+    "Zichen Xu {Zichen Xu Dblpfhxhjjcyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Social Fusion: Integrating Twitter and Instagram for Event Monitoring",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Corrective Dynamic Networks via Decentralized Reverse Computations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Tuning Resource Demand Estimation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ExpREsS: EneRgy Efficient Scheduling of Mixed Stream and Batch Processing Workloads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Wide-Area Spark Streaming: Automated Routing and Batch Sizing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Candidates for the Karsten Schwan Best Paper Award",
+   "chairs": [
+    "Christopher Stewart {Christopher Stewart Dblpjjxbhji}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "AccStream: Accuracy-Aware Overload Management for Stream Processing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hierarchical Self-Tuning of Concurrency and Resource Units in Data-Analytics Frameworks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Utility-Driven Self-Healing Employing Adaptation Rules for Large Dynamic Architectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Autonomic Computing for Autonomous Systems",
+   "chairs": [
+    "José A. B. Fortes {José A. B. Fortes Dblpjxjoseabfortes}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Deep Learning with Edge Computing for Localization of Epileptogenicity Using Multimodal rs-fMRI and EEG Big Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Smartphone Radio Interface Management for Longer Battery Lifetime",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Reinforcement Learning-Based Framework for the Generation and Evolution of Adaptation Rules",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Coverage Optimization with Connectivity Preservation for UAV Swarms Applying Chaotic Dynamics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Aware Context in Smart Home Pervasive Platforms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Self-Driving Clouds",
+   "chairs": [
+    "Xiaoyun Zhu {Xiaoyun Zhu Dblpaaxgdhd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ESP: A Machine Learning Approach to Predicting Application Interference",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DIAL: Reducing Tail Latencies for Cloud Applications via Dynamic Interference-aware Load Balancing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GOVERNOR: Smoother Stream Processing Through Smarter Backpressure",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Network-Adaptive Scheduling of Data-Intensive Parallel Jobs with Dependencies in Clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing Power Use and Enabling Oversubscription in Multi-tenant Data Centers Using Local Price",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Infrastructure Building Blocks of Autonomic Computing",
+   "chairs": [
+    "Nan Deng {Nan Deng Dblpdaxihhj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CoSmart: Coordinating Smartphone with Desktop Computer for Joint Energy Savings",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multiverse: Easy Conversion of Runtime Systems into OS Kernels via Automatic Hybridization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "MONAD: Self-Adaptive Micro-Service Infrastructure for Heterogeneous Scientific Workflows",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Addressing Memory Pressure in Data-intensive Parallel Programs via Container Based Virtualization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Autonomic Computing in the Wild",
+   "chairs": [
+    "Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DARE: A Distributed Adaptation and Failure Recovery Framework for Software Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adding Self-Improvement to an Autonomic Traffic Management System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Vulnerabilities in Lagrange-Based DMPC in the Context of Cyber-Security",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Understanding the Computational Requirements of Virtualized Baseband Units Using a Programmable Cloud Radio Access Network Testbed",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ananke: A Q-Learning-Based Portfolio Scheduler for Complex Industrial Workflows",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaaxgdhd": "00/6373",
+  "Dblpbgxdg": "16/36",
+  "Dblpdaxihhj": "30/8779",
+  "Dblpdgxegig": "36/4686",
+  "Dblpfhxhjjcyb": "57/7992-1",
+  "Dblpifxgajf": "85/6095",
+  "Dblpjjxbhji": "99/1798",
+  "Dblpjxjoseabfortes": "j/JoseABFortes",
+  "Dblpwxjohnwilkes": "w/JohnWilkes"
+ }
+}

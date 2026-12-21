@@ -1,0 +1,65 @@
+# ICAC 2013
+# source: https://dblp.org/ (conf/icac/2013)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the IEEE and ACM proceedings; 2013 and 2014 against the programme of USENIX): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# programme: https://www.usenix.org/conference/icac13/technical-sessions (read 2026-12-21)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 35 papers of the proceedings placed in their sessions, 9 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynote | Xiaoyun Zhu {Xiaoyun Zhu Dblpaaxgdhd}
+@keynote Perspectives on Virtualized Resource Management | Carl Waldspurger
+@session Cloud Management | Jia Rao {Jia Rao Dblpdixgbi}
+Application Placement and Demand Distribution in a Global Elastic Cloud: A Unified Approach | Hangwei Qian {Hangwei Qian Dblpdhxhjfa}; Michael Rabinovich {Michael Rabinovich Dblprxmrabinovich}
+To Reserve or Not to Reserve: Optimal Online Multi-Instance Acquisition in IaaS Clouds | Wei Wang {Wei Wang Dblpdfxhajcyda}; Baochun Li {Baochun Li Dblplxbaochunli}; Ben Liang {Ben Liang Dblpigxcicj}
+Elasticity in Cloud Computing: What It Is, and What It Is Not | Nikolas Roman Herbst {Nikolas Herbst Dblpbdaxeaie}; Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}; Ralf Reussner {Ralf Reussner Dblprxralfreussner}
+K-Scope: Online Performance Tracking for Dynamic Cloud Applications | Li Zhang {Li Zhang Dblpijxfjjcyc}; Xiaoqiao Meng {Xiaoqiao Meng Dblpagxcfh}; Shicong Meng {Shicong Meng Dblpajxfdfd}; Jian Tan {Jian Tan Dblpfbxcgchyb}
+@session System Resource Management | Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}
+Adaptive Performance-Aware Distributed Memory Caching | Jinho Hwang {Jinho Hwang Dblpgixecf}; Timothy Wood {Timothy Wood Dblpwxtimothywood}
+Exploiting Processor Heterogeneity in Interactive Services | Shaolei Ren {Shaolei Ren Dblpgaxefei}; Yuxiong He {Yuxiong He Dblpfaxbhe}; Sameh Elnikety {Sameh Elnikety Dblpbixbjgh}; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}
+Autonomic Management of Dynamically Partially Reconfigurable FPGA Architectures Using Discrete Control | Xin An {Xin An Dblpgexdbhj}; Éric Rutten {Éric Rutten Dblpjhxbcdg}; Jean-Philippe Diguet {Jean-Philippe Diguet Dblpahxejd}; Nicolas Le Griguer {Nicolas Le Griguer Dblpbcaxchih}; Abdoulaye Gamatié {Abdoulaye Gamatié Dblpgxabdoulayegamatie}
+FMEM: A Fine-grained Memory Estimator for MapReduce Jobs | Lijie Xu {Lijie Xu Dblpgfxfffd}; Jie Liu {Jie Liu Dblpadxcbdeyi}; Jun Wei {Jun Wei Dblpgixgfegyb}
+@session Virtual Machine Management | Ming Zhao {Ming Zhao Dblpzxmingzhaoc}
+AGILE: Elastic Distributed Resource Scaling for Infrastructure-as-a-Service | Hiep Nguyen {Hiep Nguyen Dblpcfxide}; Zhiming Shen {Zhiming Shen Dblphaxjbcf}; Xiaohui Gu {Xiaohui Gu Dblpffxgiei}; Sethuraman Subbiah {Sethuraman Subbiah Dblpbchxjbjh}; John Wilkes {John Wilkes Dblpwxjohnwilkes}
+PACMan: Performance Aware Virtual Machine Consolidation | Alan Roytman {Alan Roytman Dblpacxhbge}; Aman Kansal {Aman Kansal Dblphdxgeih}; Sriram Govindan {Sriram Govindan Dblpbixecig}; Jie Liu {Jie Liu Dblpadxcbdeyb}; Suman Nath {Suman Nath Dblpifxgcjd}
+Working Set-based Physical Memory Ballooning | Jui-Hao Chiang {Jui-Hao Chiang Dblpchxdddc}; Han-Lin Li {Han-Lin Li Dblpbihxjaaj}; Tzi-cker Chiueh {Tzi-cker Chiueh Dblpcxtcchiueh}
+Coriolis: Scalable VM Clustering in Clouds | Daniel Campello {Daniel Campello Dblpbefxcaid}; Carlos Crespo {Carlos Crespo Dblpdjxjihc}; Akshat Verma {Akshat Verma Dblpcdxggj}; Raju Rangaswami {Raju Rangaswami Dblpbdxejhh}; Praveen Jayachandran {Praveen Jayachandran Dblphgxdiag}
+@session Keynote | Calton Pu {Calton Pu Dblppxcaltonpu}
+@keynote Recent Advances on Structured Data and the Web | Alon Halevy
+@session MapReduce Workloads and Key-Value Stores | Christopher Stewart {Christopher Stewart Dblpjjxbhji}
+iShuffle: Improving Hadoop Performance with Shuffle-on-Write | Yanfei Guo {Yanfei Guo Dblpbbhxijfh}; Jia Rao {Jia Rao Dblpdixgbi}; Xiaobo Zhou {Xiaobo Zhou Dblpbdxgdjfyc}
+AUTOPLACER: Scalable Self-Tuning Data Placement in Distributed Key-value Stores | João Paiva {João Paiva Dblpbdfxibfd}; Pedro Ruivo {Pedro Ruivo Dblpjhxbaiab}; Paolo Romano {Paolo Romano Dblprxpaoloromanoa}; Luís E. T. Rodrigues {Luís E. T. Rodrigues Dblprxlrodrigues}
+Adaptive Information Passing for Early State Pruning in MapReduce Data Processing Workflows | Seokyong Hong {Seokyong Hong Dblpbbhxhfdg}; Padmashree Ravindra {Padmashree Ravindra Dblpddxhfcc}; Kemafor Anyanwu {Kemafor Anyanwu Dblpfbxbaci}
+@session Management of Big Data Systems Track | Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}; Vanish Talwar {Vanish Talwar Dblpfjxdfba}
+To Auto Scale or Not to Auto Scale | Nathan D. Mickulicz {Nathan D. Mickulicz Dblpbefxcafg}; Priya Narasimhan {Priya Narasimhan Dblpnxpriyanarasimhan}; Rajeev Gandhi {Rajeev Gandhi Dblpbaxdjfe}
+Big Data Exploration Via Automated Orchestration of Analytic Workflows | Alina Beygelzimer {Alina Beygelzimer Dblpchxbgid}; Anton Riabov {Anton Riabov Dblpiaxfcic}; Daby M. Sow {Daby M. Sow Dblpjaxeace}; Deepak S. Turaga {Deepak S. Turaga Dblptxdsturaga}; Octavian Udrea {Octavian Udrea Dblpdjxegib}
+ThroughputScheduler: Learning to Schedule on Heterogeneous Hadoop Clusters | Shekhar Gupta {Shekhar Gupta Dblpbbhxejbe}; Christian Fritz {Christian Fritz Dblpdixgyb}; Bob Price {Bob Price Dblpehxfbii}; Roger Hoover {Roger Hoover Dblpchxffjc}; Johan de Kleer {Johan de Kleer Dblpdxjohandekleer}; Cees Witteveen {Cees Witteveen Dblpwxceeswitteveen}
+Real-Time User-Centric Management of Time-Intensive Analytics Using Convergence of Local Functions | Vinay Deolalikar {Vinay Deolalikar Dblpibxfbff}
+AutoTune: Optimizing Execution Concurrency and Resource Usage in MapReduce Workflows | Zhuoyao Zhang {Zhuoyao Zhang Dblpbaxhaj}; Ludmila Cherkasova {Ludmila Cherkasova Dblpiixebda}; Boon Thau Loo {Boon Thau Loo Dblphfxdbai}
+@session Self-Aware Internet of Things Track | Levent Gürgen {Levent Gürgen Dblpfbxeafi}
+Self-healing and Optimizing of the HIP-based M2M Overlay Network | Amine Dhraief {Amine Dhraief Dblpabxcahb}; Khalil Drira {Khalil Drira Dblpaixbjde}; Abdelfettah Belghith {Abdelfettah Belghith Dblpjaxbhfd}; Tarek Bouali {Tarek Bouali Dblpbdcxbacb}; Mohamed Amine Ghorbali {Mohamed Amine Ghorbali Dblpbdcxajig}
+Between Neighbors: Neighbor Discovery Analysis in EH-IoTs | Shruti Devasenapathy {Shruti Devasenapathy Dblpgixbahbj}; Vijay S. Rao {Vijay S. Rao Dblpggxhebd}; R. Venkatesha Prasad {R. Venkatesha Prasad Dblpabxghef}; Ignas G. Niemegeers {Ignas G. Niemegeers Dblpcdxdjcc}; Abdur Rahim Biswas {Abdur Rahim Biswas Dblpdcxhiid}
+Towards a Generic Architecture and Methodology for Multi-goal, Highly-distributed and Dynamic Autonomic Systems | Sylvain Frey {Sylvain Frey Dblpdcxjaie}; Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; David Menga {David Menga Dblphjxggaf}; Isabelle M. Demeure {Isabelle M. Demeure Dblpdxisabellemdemeure}
+Learning Deployment Trade-offs for Self-Optimization of Internet of Things Applications | Arun Kishore Ramakrishnan {Arun Kishore Ramakrishnan Dblpaaxdaai}; Nayyab Zia Naqvi {Nayyab Zia Naqvi Dblpbeaxieif}; Zubair Wadood Bhatti {Zubair Wadood Bhatti Dblpbcbxedij}; Davy Preuveneers {Davy Preuveneers Dblpbcxgad}; Yolande Berbers {Yolande Berbers Dblpbxyolandeberbers}
+@session Management of Big Data Systems Panel | 
+@panel Management of Big Data Systems | Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan} [moderator]; Vanish Talwar {Vanish Talwar Dblpfjxdfba} [moderator]
+@session Ph.D. Forum | Rean Griffith {Rean Griffith Dblpdcxgajb}
+Agent-based Autonomic Cloud Computing Infrastructure | Daniela Loreti {Daniela Loreti Dblpbfbxicfd}
+Application Performance Driven Auto-Tuning of Resource Control | Lei Lu {Lei Lu Dblpegxbea}
+Toward Automating Disk Power Savings with Performance Guarantees | Feng Yan {Feng Yan Dblpgcxdjgayb}
+A Framework for Engineering Self-Adaptive Systems | Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}
+Self-adaptive Parallelism Mapping in Dynamic Environments | Murali Emani {Murali Emani Dblpbchxjfje}
+@session Keynote | Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}
+@keynote Opportunities for Autonomic Behavior in Mobile Cloud Computing | Dilma Da Silva {Dilma Da Silva Dblpadxgegd}
+@session Self-Protect/Self-Healing | Xiaohui Gu {Xiaohui Gu Dblpffxgiei}
+Autonomic Fail-over for a Software-Defined Container Computer Network | Chien-Yung Lee {Chien-Yung Lee Dblpbefxcadc}; Yu-Wei Lee {Yu-Wei Lee Dblpcexghgd}; Cheng-Chun Tu {Cheng-Chun Tu Dblpjfxhija}; Pai-Wei Wang {Pai-Wei Wang Dblpgbxiafb}; Yu-Cheng Wang {Yu-Cheng Wang Dblpihxihei}; Chih-Yu Lin {Chih-Yu Lin Dblpfgxchfg}; Tzi-cker Chiueh {Tzi-cker Chiueh Dblpcxtcchiueh}
+Fault Management in Map-Reduce Through Early Detection of Anomalous Nodes | Selvi Kadirvel {Selvi Kadirvel Dblpfcxjahj}; Jeffrey Ho {Jeffrey Ho Dblpcdxbigg}; José A. B. Fortes {José A. B. Fortes Dblpjxjoseabfortes}
+Reliability and Timeliness Analysis of Fault-tolerant Distributed Publish/Subscribe Systems | Thadpong Pongthawornkamol {Thadpong Pongthawornkamol Dblpcjxgcgd}; Klara Nahrstedt {Klara Nahrstedt Dblpefxdcce}; Guijun Wang {Guijun Wang Dblpdfxbjbg}
+Mitigating Anonymity Challenges in Automated Testing and Debugging Systems | Silviu Andrica {Silviu Andrica Dblpeaxjcji}; George Candea {George Candea Dblpcxgeorgecandea}
+@session Scheduling | Yuxiong He {Yuxiong He Dblpfaxbhe}
+Zoolander: Efficiently Meeting Very Strict, Low-Latency SLOs | Christopher Stewart {Christopher Stewart Dblpjjxbhji}; Aniket Chakrabarti {Aniket Chakrabarti Dblpbefxcade}; Rean Griffith {Rean Griffith Dblpdcxgajb}
+Preemptive ReduceTask Scheduling for Fair and Fast Job Completion | Yandong Wang {Yandong Wang Dblpfexgjcgyb}; Jian Tan {Jian Tan Dblpfbxcgchyb}; Weikuan Yu {Weikuan Yu Dblpfaxbifj}; Li Zhang {Li Zhang Dblpijxfjjcyc}; Xiaoqiao Meng {Xiaoqiao Meng Dblpagxcfh}; Xiaobing Li {Xiaobing Li Dblpgcxcbej}
+QoS-Aware Admission Control in Heterogeneous Datacenters | Christina Delimitrou {Christina Delimitrou Dblpgjxjjec}; Nick Bambos {Nick Bambos Dblpbxnicholasbambos}; Christos Kozyrakis {Christos Kozyrakis Dblpkxchristoforosekozyrakis}
+Performance Inconsistency in Large Scale Data Processing Clusters | Mingyuan Xia {Mingyuan Xia Dblpiixgbb}; Nan Zhu {Nan Zhu Dblpahxdgia}; Sameh Elnikety {Sameh Elnikety Dblpbixbjgh}; Xue Liu {Xue Liu Dblplxxueliu}; Yuxiong He {Yuxiong He Dblpfaxbhe}
+@session Power/Temperature-Aware Management | Anders Robertsson {Anders Robertsson Dblpgjxcceh}
+Temperature Aware Workload Management in Geo-distributed Datacenters | Hong Xu {Hong Xu Dblpabxfcgfyb}; Chen Feng {Chen Feng Dblpabxbgbyb}; Baochun Li {Baochun Li Dblplxbaochunli}
+Power-Aware Throughput Control for Database Management Systems | Zichen Xu {Zichen Xu Dblpfhxhjjcyb}; Xiaorui Wang {Xiaorui Wang Dblpbixfgdh}; Yi-Cheng Tu {Yi-Cheng Tu Dblptxyichengtu}
+Wireless Inference-based Notification (WIN) without Packet Decoding | Kevin Chen {Kevin Chen Dblpdjxbdad}; H. T. Kung {H. T. Kung Dblpkxhtkung}

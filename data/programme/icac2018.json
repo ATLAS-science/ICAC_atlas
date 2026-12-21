@@ -1,0 +1,265 @@
+{
+ "year": 2018,
+ "source": "https://web.archive.org/web/20181220151126/http://icac2018.informatik.uni-wuerzburg.de/program/program",
+ "read": "2026-12-21",
+ "note": "The programme was shared with SASO 2018; only the sessions and talks of ICAC and the shared ones are here.",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "A Design for Adaptation Framework for Self-Adaptive Systems",
+     "authors": [
+      "Martina De Sanctis {Martina De Sanctis Dblpbcbxbjfe}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Engineering Self-Adaptive Software Systems: An Organized Tour",
+     "authors": [
+      "Danny Weyns {Danny Weyns Dblpwxdannyweyns}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Antonio Bucchiarone {Antonio Bucchiarone Dblphixgbg}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "On the scope of self: privacy and ethics, who is the self?",
+     "authors": [
+      "Paola Inverardi {Paola Inverardi Dblpixpaolainverardi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cloud Computing",
+   "chairs": [
+    "Arif Merchant {Arif Merchant Dblpeaxdcje}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CEDULE: A Scheduling Framework for Burstable Performance in Cloud Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cloud Application Predictability through Integrated Load-Balancing and Service Time Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SmallTail: Scaling Cores and Probabilistic Cloning Requests for Web Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications",
+   "chairs": [
+    "Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Domain-Specific Language for Autonomic Managers in FPGA Reconfigurable Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Two-Level Autonomous Optimizations Based on ML for Cardiac FEM Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Preparing for the Unexpected: Diversity Improves Planning Resilience in Evolutionary Algorithms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Elisabetta Di Nitto {Elisabetta Di Nitto Dblphgxegdf}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Implementation scenarios of Deep Learning in autonomous Avionics Sensors: Research Challenges and Future Directions",
+     "authors": [
+      "Marco Barbina {Marco Barbina Dblpbiixaadc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Power Management",
+   "chairs": [
+    "Éric Rutten {Éric Rutten Dblpjhxbcdg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ALPACA: Application Performance Aware Server Power Capping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PerfGreen: Performance and Energy Aware Resource Provisioning for Heterogeneous Clouds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HyPPO: Hybrid Performance-Aware Power-Capping Orchestrator",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Cloud, Containers and Security (short papers)",
+   "chairs": [
+    "Christian Krupitzer {Christian Krupitzer Dblpbdaxjhbf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Resource Allocation for Autonomic Service-Based Applications in the Cloud",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Supporting Cloud IaaS Users in Detecting Performance-Based Violation for Streaming Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Run-Time Prediction of Power Consumption for Component Deployments",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Coordination",
+   "chairs": [
+    "Sven Tomforde {Sven Tomforde Dblpfixdiab}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "TScope: Automatic Timeout Bug Identification for Server Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Distributed Dictionary Learning for In-Network Image Compression",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Auto-Tuned Publisher in a Pub/Sub System: Design and Performance Evaluation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Alberto Montresor {Alberto Montresor Dblpmxalbertomontresor}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Bio-inspired collective behaviour of autonomous outdoor drone swarms",
+     "authors": [
+      "Gábor Vásárhelyi {Gábor Vásárhelyi Dblpbecxcjfi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Resource Management",
+   "chairs": [
+    "Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Distributed Cost-Optimized Placement for Latency-Critical Applications in Heterogeneous Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ORiON: Online ResOurce Negotiator for Multiple Big Data Analytics Frameworks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fronthaul-Aware Resource Allocation for Energy Efficiency Maximization in C-RANs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Models and Learning for Adaptation (short papers)",
+   "chairs": [
+    "Christine Julien {Christine Julien Dblpjxchristinejulien}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Model-Driven Elasticity Control for Multi-Server Queues under Traffic Surges in Cloud Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Temporal Model for Interactive Diagnosis of Adaptive Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Runtime Self-adaptation (short papers)",
+   "chairs": [
+    "Dario Pompili {Dario Pompili Dblpehxdcbc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Auto-Adjusting Self-Adaptive Software Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using System Profiling for Effective Degradation Detection",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbcbxbjfe": "121/1954",
+  "Dblpbdaxjhbf": "130/9715",
+  "Dblpbecxcjfi": "142/2958",
+  "Dblpbiixaadc": "188/0032",
+  "Dblpeaxdcje": "40/3294",
+  "Dblpehxdcbc": "47/3212",
+  "Dblpfixdiab": "58/3801",
+  "Dblphgxegdf": "76/4635",
+  "Dblphixgbg": "78/616",
+  "Dblpixpaolainverardi": "i/PaolaInverardi",
+  "Dblpjhxbcdg": "97/1236",
+  "Dblpjxchristinejulien": "j/ChristineJulien",
+  "Dblpmxalbertomontresor": "m/AlbertoMontresor",
+  "Dblppxjeremyvpitt": "p/JeremyVPitt",
+  "Dblprxwolfgangreif": "r/WolfgangReif",
+  "Dblpwxdannyweyns": "w/DannyWeyns"
+ }
+}

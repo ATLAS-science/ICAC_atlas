@@ -1,0 +1,51 @@
+# ICAC 2010
+# source: https://dblp.org/ (conf/icac/2010)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the IEEE and ACM proceedings; 2013 and 2014 against the programme of USENIX): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# programme: https://web.archive.org/web/20100924221211/http://www.cis.fiu.edu/conferences/icac2010/program.shtm (read 2026-12-21)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 27 papers of the proceedings placed in their sessions, 6 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynote | José A. B. Fortes {José A. B. Fortes Dblpjxjoseabfortes}
+@keynote Green Clouds, Red Walls, and Black Swans | Parthasarathy Ranganathan {Parthasarathy Ranganathan Dblpbcxgiei}
+@session Clouds | John D. Strunk {John D. Strunk Dblpeaxbgdd}
+Automated control for elastic storage | Harold Lim {Harold Lim Dblpbixhfec}; Shivnath Babu {Shivnath Babu Dblpbxshivnathbabu}; Jeffrey S. Chase {Jeffrey S. Chase Dblpcxjschase}
+Efficient resource provisioning in compute clouds via VM multiplexing | Xiaoqiao Meng {Xiaoqiao Meng Dblpagxcfh}; Canturk Isci {Canturk Isci Dblpfgxbdbe}; Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}; Li Zhang {Li Zhang Dblpijxfjjcyc}; Eric Bouillet {Eric Bouillet Dblpgexgigi}; Dimitrios E. Pendarakis {Dimitrios E. Pendarakis Dblpabxcebg}
+Autonomic mix-aware provisioning for non-stationary data center workloads | Rahul Singh {Rahul Singh Dblphexffja}; Upendra Sharma {Upendra Sharma Dblpfixdjef}; Emmanuel Cecchet {Emmanuel Cecchet Dblpfixbha}; Prashant J. Shenoy {Prashant J. Shenoy Dblpsxprashantjshenoy}
+@session Power | Vanish Talwar {Vanish Talwar Dblpfjxdfba}
+WattApp: an application aware power meter for shared data centers | Ricardo Koller {Ricardo Koller Dblpccxeici}; Akshat Verma {Akshat Verma Dblpcdxggj}; Anindya Neogi {Anindya Neogi Dblpdexgiii}
+Stochastic approximation control of power and tardiness in a three-tier web-hosting cluster | Julius C. B. Leite {Julius C. B. Leite Dblpbaxfjfj}; Dara Kusic {Dara Kusic Dblpacxcbhj}; Daniel Mossé {Daniel Mossé Dblpmxdanielmosse}; Luciano Bertini {Luciano Bertini Dblpcbxbcfc}
+Display power management policies in practice | Stephen P. Tarzia {Stephen P. Tarzia Dblpjaxheac}; Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}; Robert P. Dick {Robert P. Dick Dblpiexfcd}; Gokhan Memik {Gokhan Memik Dblpbaxcdig}
+Utility-function-driven energy-efficient cooling in data centers | Rajarshi Das {Rajarshi Das Dblpbfxccag}; Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}; Jonathan Lenchner {Jonathan Lenchner Dblpffxebgb}; Hendrik F. Hamann {Hendrik F. Hamann Dblpbhxghhd}
+@session Poster and Demo Session | 
+Prototyping home automation wireless sensor networks with ASSL | Emil Vassev {Emil Vassev Dblpvxemilvassev}; Mike Hinchey {Michael G. Hinchey Dblphxmichaelghinchey}; Paddy Nixon {Paddy Nixon Dblpnxpaddynixon}
+Context-aware reconfiguration of autonomic managers in real-time control applications | Richard John Anthony {Richard John Anthony Dblpaexdacj}; Mariusz Pelc {Mariusz Pelc Dblpdgxcaae}; Witold Byrski {Witold Byrski Dblphcxdbje}
+CoTuner: a framework for coordinated auto-configuration of virtualized resources and appliances | Xiangping Bu {Xiangping Bu Dblpehxheeg}; Jia Rao {Jia Rao Dblpdixgbi}; Cheng-Zhong Xu {Cheng-Zhong Xu Dblpbibxchgfyb}
+A probabilistic approach to distributed system management | Randy Schauer {Randy Schauer Dblpibxhdd}; Anupam Joshi {Anupam Joshi Dblpjxanupamjoshi}
+A GreenIT Autonomic Manager for JavaEE Clusters | Julien Vey; Julien Legrand {Julien Legrand Dblpchexcahg}; Walter Rudametkin {Walter Rudametkin Dblpgfxgbhe}; Didier Donsez {Didier Donsez Dblpacxcfha}; François Exertier {François Exertier Dblpbbxgha}; Benoit Pelletier {Benoit Pelletier Dblpbexedba}
+Towards Autonomic Data Center Energy Management | Hoi Chan {Hoi Y. Chan Dblpbaxff}; Rajarshi Das {Rajarshi Das Dblpbfxccag}; Hendrik F. Hamann {Hendrik F. Hamann Dblpbhxghhd}; Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}; Jonathan Lenchner {Jonathan Lenchner Dblpffxebgb}; Suzanne McIntosh {Suzanne McIntosh Dblpihxdfhg}; Andrew Stepanchuk
+Autonomic Virtual Private Networks and Their Applications | Pierre St. Juste {Pierre St. Juste Dblphcxfdjg}; P. Oscar Boykin {P. Oscar Boykin Dblpibxgijd}; Renato J. O. Figueiredo {Renato J. O. Figueiredo Dblphdxcefa}
+@session Keynote | Renato J. O. Figueiredo {Renato J. O. Figueiredo Dblphdxcefa}
+@keynote A Data Driven Approach to Designing Adaptive Trustworthy Systems | Ravishankar K. Iyer {Ravishankar K. Iyer Dblpixravishankarkiyer}
+@session Performance | Manish Parashar {Manish Parashar Dblppxmanishparashar}
+Application heartbeats: a generic interface for specifying program performance and goals in autonomous computing environments | Henry Hoffmann {Henry Hoffmann Dblphxhenryhoffmann}; Jonathan Eastep {Jonathan Eastep Dblpihxhhfb}; Marco D. Santambrogio {Marco D. Santambrogio Dblpjexfeig}; Jason E. Miller {Jason E. Miller Dblpagxdhha}; Anant Agarwal {Anant Agarwal Dblpaxaagarwal}
+A distributed control framework for performance management of virtualized computing environments | Rui Wang {Rui Wang Dblpagxccjd}; Dara Kusic {Dara Kusic Dblpacxcbhj}; Nagarajan Kandasamy {Nagarajan Kandasamy Dblpgdxgfdh}
+Probabilistic performance modeling of virtualized resource allocation | Brian J. Watson {Brian J. Watson Dblpjfxhgcb}; Manish Marwah {Manish Marwah Dblpgbxgbdc}; Daniel Gmach {Daniel Gmach Dblpgxdanielgmach}; Yuan Chen {Yuan Chen Dblpffxgjfiyb}; Martin F. Arlitt {Martin F. Arlitt Dblphgxgddj}; Zhikui Wang {Zhikui Wang Dblpjjxdbij}
+@session Troubleshooting | Nathan Gnanasambandam {Nathan Gnanasambandam Dblpfbxgbjb}
+On the use of computational geometry to detect software faults at runtime | Edward Stehle {Edward Stehle Dblpehxgfeg}; Kevin Lynch {Kevin Lynch Dblpjdxfeai}; Maxim Shevertalov {Maxim Shevertalov Dblpehxfcji}; Chris Rorres {Chris Rorres Dblpjjxcdc}; Spiros Mancoridis {Spiros Mancoridis Dblpmxspirosmancoridis}
+PeerWatch: a fault detection and diagnosis tool for virtualized consolidation systems | Hui Kang {Hui Kang Dblpcexbcfi}; Haifeng Chen {Haifeng Chen Dblpaixfh}; Guofei Jiang {Guofei Jiang Dblpehxeecc}
+@session Industry Session | Brent A. Miller {Brent A. Miller Dblpggxefdi}; Michael Nunez; Thierry Coupaye {Thierry Coupaye Dblpcxtcoupaye}
+Autonomic exploration of trade-offs between power and performance in disk drives | Alma Riska {Alma Riska Dblpiixeafj}; Evgenia Smirni {Evgenia Smirni Dblpsxevgeniasmirni}
+Monalytics: online monitoring and analytics for managing large scale data centers | Mahendra Kutare {Mahendra Kutare Dblphgxbahib}; Greg Eisenhauer {Greg Eisenhauer Dblpdcxfbe}; Chengwei Wang {Chengwei Wang Dblphixbhga}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}; Vanish Talwar {Vanish Talwar Dblpfjxdfba}; Matthew Wolf {Matthew Wolf Dblpbfxede}
+Autonomic policy adaptation using decentralized online clustering | Andres Quiroz {Andres Quiroz Dblpidxgehi}; Manish Parashar {Manish Parashar Dblppxmanishparashar}; Nathan Gnanasambandam {Nathan Gnanasambandam Dblpfbxgbjb}; Naveen Sharma {Naveen Sharma Dblpcdxbjhc}
+Self-provisioned hybrid clouds | Linton Abraham {Linton Abraham Dblpcdxhede}; Michael A. Murphy {Michael A. Murphy Dblpghxchdg}; Michael Fenn {Michael Fenn Dblpiaxhhf}; Sebastien Goasguen {Sebastien Goasguen Dblpdexfajh}
+Thermal-aware workload scheduling for energy efficient data centers | Nedeljko Vasic {Nedeljko Vasic Dblpjfxibib}; Thomas Scherer {Thomas Scherer Dblphgxfha}; Wolfgang Schott {Wolfgang Schott Dblpcjxgcaj}
+@session Keynote | Emre Kiciman {Emre Kiciman Dblpijxbcgd}
+@keynote A Smarter Planet through Autonomic Computing | Matt Ellis
+@session Software Architecture | Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}
+FORMS: a formal reference model for self-adaptation | Danny Weyns {Danny Weyns Dblpwxdannyweyns}; Sam Malek {Sam Malek Dblpiixegif}; Jesper Andersson {Jesper Andersson Dblpejxgcbc}
+Smartlocks: lock acquisition scheduling for self-aware synchronization | Jonathan Eastep {Jonathan Eastep Dblpihxhhfb}; David Wingate {David Wingate Dblpbexfhdh}; Marco D. Santambrogio {Marco D. Santambrogio Dblpjexfeig}; Anant Agarwal {Anant Agarwal Dblpaxaagarwal}
+Automatically generating adaptive logic to balance non-functional tradeoffs during reconfiguration | Andres J. Ramirez {Andres J. Ramirez Dblpfaxdjfc}; Betty H. C. Cheng {Betty H. C. Cheng Dblpjdxceea}; Philip K. McKinley {Philip K. McKinley Dblpmxphilipkmckinley}; Benjamin E. Beckmann {Benjamin E. Beckmann Dblpjexfdfi}
+@session QoS | Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+Predictable time-sharing for DryadLINQ cluster | Sang-Min Park {Sang-Min Park Dblpdgxfgdb}; Marty Humphrey {Marty Humphrey Dblphxmartyhumphrey}
+Probabilistic QoS modeling for reliability/timeliness prediction in distributed content-based publish/subscribe systems over best-effort networks | Thadpong Pongthawornkamol {Thadpong Pongthawornkamol Dblpcjxgcgd}; Klara Nahrstedt {Klara Nahrstedt Dblpefxdcce}; Guijun Wang {Guijun Wang Dblpdfxbjbg}
+Qos architectural patterns for self-architecting software systems | Daniel A. Menascé {Daniel A. Menascé Dblpmxdamenasce}; João Pedro Sousa {João Pedro Sousa Dblpeixgggb}; Sam Malek {Sam Malek Dblpiixegif}; Hassan Gomaa {Hassan Gomaa Dblpfdxbdj}

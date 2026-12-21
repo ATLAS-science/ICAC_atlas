@@ -1,0 +1,276 @@
+{
+ "year": 2015,
+ "source": "http://icac2015.imag.fr/indexa656.html?page_id=513",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynotes of the workshop day",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "From Pixels to Planets",
+     "authors": [
+      "Lee Brownston {Lee Brownston Dblpdixccid}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "The Holonic Agent: A Building Block for Systems of Systems",
+     "authors": [
+      "Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Lucy Cherkasova {Lucy Cherkasova Dblpiixebda}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Social Frontier for Autonomic Systems",
+     "authors": [
+      "Tarek Abdelzaher {Tarek F. Abdelzaher Dblpaxtarekfabdelzaher}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Automating and Optimizing Emerging Applications and Big Data Systems",
+   "chairs": [
+    "Arif Merchant {Arif Merchant Dblpeaxdcje}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Morphus: Supporting Online Reconfigurations in Sharded NoSQL Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed Real-Time Event Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing Energy, Locality and Priority in a MapReduce Cluster",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Mission-Oriented Service Discovery Mechanism for Highly Dynamic Autonomous Swarms of Unmanned Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Emerging Storage Systems",
+   "chairs": [
+    "Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Social Trove: A Self-Summarizing Storage Service for Social Sensing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Centaur: Host-Side SSD Caching for Storage Performance Control",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Governance, Justice and Paradox in Self-Organising Rule-Oriented Systems",
+     "authors": [
+      "Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cloud and Autonomic Computing",
+   "chairs": [
+    "Ada Diaconescu {Ada Diaconescu Dblphfxbegb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Model-Driven Geo-Elasticity in Database Clouds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Security-Aware Virtual Server Migration Optimization to the Cloud",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "QoS-Driven Cloud Resource Management through Fuzzy Model Predictive Control",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ICE: An Integrated Configuration Engine for Interference Mitigation in Cloud Services",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Experience and Short Papers",
+   "chairs": [
+    "Indranil Gupta {Indranil Gupta Dblpacxgbdf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Organic Architecture for Energy Management and Smart Grids",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Symbiotic Cognitive Computing Perspective on Autonomic Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Reusability in Autonomic Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cost Minimization Using Renewable Cooling and Thermal Energy Storage in CDNs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Server Hang Bug Diagnosis: Feasible Reality or Pipe Dream?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Philippe Lalanda {Philippe Lalanda Dblpdexefab}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "A Service Provider Perspective of the past 12 Years of Autonomic Computing",
+     "authors": [
+      "Alexander Keller"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "QoS, Performance and Management",
+   "chairs": [
+    "Xiaoyun Zhu {Xiaoyun Zhu Dblpaaxgdhd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Measuring and Managing Answer Quality for Online Data-Intensive Services",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "CADRE: Carbon-Aware Data Replication for Geo-Diverse Services",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Behavioural Model-Based Control for Autonomic Software Components",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Revenue Driven Resource Allocation for Virtualized Data Centers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Work In Progress Papers",
+   "chairs": [
+    "Christopher Stewart {Christopher Stewart Dblpjjxbhji}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fossa: Learning ECA Rules for Adaptive Distributed Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Adaptation of Service Bindings Based on Formal Concept Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Workload, Performance and Resource Usage",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Toward Hierarchical Mixed Integer Programming for Pack-to-Swad Placement in Datacenters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Virtual Machine Resource Management Method with Millisecond Precision",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Ranking and Updating Beliefs Based on User Feedback: Industrial Use Cases",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Revisiting Goal-Oriented Models for Self-Aware Systems-of-Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Framework for Intelligent Message Routing Policy Adaptation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Extensible Autonomous Reconfiguration Framework for Complex Component-Based Embedded Systems",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaaxgdhd": "00/6373",
+  "Dblpacxgbdf": "02/6135",
+  "Dblpaxtarekfabdelzaher": "a/TarekFAbdelzaher",
+  "Dblpbaxdcah": "10/3207",
+  "Dblpdexefab": "34/4501",
+  "Dblpdfxihd": "35/873",
+  "Dblpdixccid": "38/2283",
+  "Dblpeaxdcje": "40/3294",
+  "Dblphfxbegb": "75/1461",
+  "Dblpiixebda": "88/4130",
+  "Dblpjjxbhji": "99/1798",
+  "Dblpkxsamuelkounev": "k/SamuelKounev",
+  "Dblppxjeremyvpitt": "p/JeremyVPitt"
+ }
+}

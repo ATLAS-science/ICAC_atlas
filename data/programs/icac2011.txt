@@ -1,0 +1,66 @@
+# ICAC 2011
+# source: https://dblp.org/ (conf/icac/2011)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the IEEE and ACM proceedings; 2013 and 2014 against the programme of USENIX): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# programme: https://web.archive.org/web/20120130050154/http://www3.cis.fiu.edu/conferences/icac2011/program.shtm (read 2026-12-21)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 46 papers of the proceedings placed in their sessions, 2 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynote | Tarek F. Abdelzaher {Tarek F. Abdelzaher Dblpaxtarekfabdelzaher}
+@keynote Autonomic computing: the first decade | Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}
+@session Multicore Systems | Dario Pompili {Dario Pompili Dblpehxdcbc}
+Applying autonomic principles for workload management in multi-core systems on chip | Johannes Zeppenfeld {Johannes Zeppenfeld Dblpjcxchi}; Andreas Herkersdorf {Andreas Herkersdorf Dblpgcxfjii}
+Smart data structures: an online machine learning approach to multicore data structures | Jonathan Eastep {Jonathan Eastep Dblpihxhhfb}; David Wingate {David Wingate Dblpbexfhdh}; Anant Agarwal {Anant Agarwal Dblpaxaagarwal}
+@session Power Management | Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}
+How much power oversubscription is safe and allowed in data centers | Xing Fu {Xing Fu Dblpcexdidg}; Xiaorui Wang {Xiaorui Wang Dblpbixfgdh}; Charles Lefurgy {Charles Lefurgy Dblpdhxgiad}
+Memory power management via dynamic voltage/frequency scaling | Howard David {Howard David Dblpaaxefif}; Chris Fallin {Chris Fallin Dblpfgxjccg}; Eugene Gorbatov {Eugene Gorbatov Dblpfhxbggf}; Ulf R. Hanebutte {Ulf R. Hanebutte Dblpbexgcde}; Onur Mutlu {Onur Mutlu Dblpmxonurmutlu}
+iPOEM: a GPS tool for integrated management in virtualized data centers | Hui Zhang {Hui Zhang Dblpzxhuizhangaaac}; Kenji Yoshihira {Kenji Yoshihira Dblpdixegh}; Ya-Yunn Su {Ya-Yunn Su Dblpgaxcege}; Guofei Jiang {Guofei Jiang Dblpehxeecc}; Ming Chen {Ming Chen Dblpjjxdbbyc}; Xiaorui Wang {Xiaorui Wang Dblpbixfgdh}
+@session Distributed Systems | Maria Kihl {Maria Kihl Dblpgcxbabc}
+A self-organizing P2P system with multi-dimensional structure | Raffaele Giordanelli {Raffaele Giordanelli Dblpbaxfecf}; Carlo Mastroianni {Carlo Mastroianni Dblphixebgi}; Michela Meo {Michela Meo Dblpjixfdaf}
+SILENCE: distributed adaptive sampling for sensor-based autonomic systems | Eun Kyung Lee {Eun Kyung Lee Dblpdbxjhcg}; Hariharasudhan Viswanathan {Hariharasudhan Viswanathan Dblpfdxbbadi}; Dario Pompili {Dario Pompili Dblpehxdcbc}
+Budget-constrained bulk data transfer via internet and shipping networks | Brian Cho {Brian Cho Dblpdcxdcgb}; Indranil Gupta {Indranil Gupta Dblpacxgbdf}
+@session Testing and Diagnostics | Ludmila Cherkasova {Ludmila Cherkasova Dblpiixebda}
+Towards data center self-diagnosis using a mobile robot | Jonathan Lenchner {Jonathan Lenchner Dblpffxebgb}; Canturk Isci {Canturk Isci Dblpfgxbdbe}; Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}; Christopher R. Mansley {Christopher R. Mansley Dblpgjxfgec}; Jonathan Connell {Jonathan Connell Dblpcxjonathanhconnell}; Suzanne McIntosh {Suzanne McIntosh Dblpihxdfhg}
+Autonomic load-testing framework | Cornel Barna {Cornel Barna Dblpjdxfbgb}; Marin Litoiu {Marin Litoiu Dblpffxiih}; Hamoun Ghanbari {Hamoun Ghanbari Dblpffxhih}
+@session Malware Detection and Clean-up | Srikumar Venugopal {Srikumar Venugopal Dblpaaxedje}
+Inoculation against malware infection using kernel-level software sensors | Raymond Canzanese {Raymond Canzanese Dblpbhxbahic}; Moshe Kam {Moshe Kam Dblpdbxgefa}; Spiros Mancoridis {Spiros Mancoridis Dblpmxspirosmancoridis}
+Safe side effects commitment for OS-level virtualization | Zhiyong Shan {Zhiyong Shan Dblpacxeceb}; Xin Wang {Xin Wang Dblpbaxfgdayb}; Tzi-cker Chiueh {Tzi-cker Chiueh Dblpcxtcchiueh}; Xiaofeng Meng {Xiaofeng Meng Dblpmxxiaofengmengyb}
+@session Performance Modeling and Profiling | Xiaoyun Zhu {Xiaoyun Zhu Dblpaaxgdhd}
+A bayesian approach to online performance modeling for database appliances using gaussian models | Muhammad Bilal Sheikh {Muhammad Bilal Sheikh Dblpicxbahib}; Umar Farooq Minhas {Umar Farooq Minhas Dblpjjxgdej}; Omar Zia Khan {Omar Zia Khan Dblpgfxhfgc}; Ashraf Aboulnaga {Ashraf Aboulnaga Dblpabxdjjg}; Pascal Poupart {Pascal Poupart Dblpcgxcbcc}; David J. Taylor {David J. Taylor Dblptxdavidjtaylor}
+Automated control for elastic n-tier workloads based on empirical modeling | Simon Malkowski {Simon Malkowski Dblpcbxfide}; Markus Hedwig {Markus Hedwig Dblpbexbdih}; Jack Li {Jack Li Dblpiaxbeieyb}; Calton Pu {Calton Pu Dblppxcaltonpu}; Dirk Neumann {Dirk Neumann Dblpjaxbeab}
+A flexible architecture integrating monitoring and analytics for managing large-scale data centers | Chengwei Wang {Chengwei Wang Dblphixbhga}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}; Vanish Talwar {Vanish Talwar Dblpfjxdfba}; Greg Eisenhauer {Greg Eisenhauer Dblpdcxfbe}; Liting Hu {Liting Hu Dblpbaxgegc}; Matthew Wolf {Matthew Wolf Dblpbfxede}
+Untangling mixed information to calibrate resource utilization in virtual machines | Lei Lu {Lei Lu Dblpegxbea}; Hui Zhang {Hui Zhang Dblpzxhuizhangaaac}; Guofei Jiang {Guofei Jiang Dblpehxeecc}; Haifeng Chen {Haifeng Chen Dblpaixfh}; Kenji Yoshihira {Kenji Yoshihira Dblpdixegh}; Evgenia Smirni {Evgenia Smirni Dblpsxevgeniasmirni}
+@session Poster and Demo Session | Michael Beigl {Michael Beigl Dblpjhxebhi}
+Replication mechanisms for a distributed time series storage and retrieval service | Mugurel Ionut Andreica {Mugurel Ionut Andreica Dblpgexecdc}; Iosif Legrand {Iosif Legrand Dblpidxdab}; Ramiro Voicu {Ramiro Voicu Dblphaxgcjj}
+Server overload detection and prediction using pattern classification | Cor-Paul Bezemer {Cor-Paul Bezemer Dblpjfxhcfb}; Andy Zaidman {Andy Zaidman Dblpgixgehb}
+A robot as mobile sensor and agent in data center energy management | Hoi Y. Chan {Hoi Y. Chan Dblpbaxff}; Jonathan Connell {Jonathan Connell Dblpcxjonathanhconnell}; Canturk Isci {Canturk Isci Dblpfgxbdbe}; Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}; Jonathan Lenchner {Jonathan Lenchner Dblpffxebgb}; Christopher R. Mansley {Christopher R. Mansley Dblpgjxfgec}; Suzanne McIntosh {Suzanne McIntosh Dblpihxdfhg}
+Composite service optimization through decentralized coordination | Mário Henrique Cruz Torres {Mário Henrique Cruz Torres Dblpjjxiiha}; Tom Holvoet {Tom Holvoet Dblpbfxghhb}
+SmartTecO: context-based ambient sensing and monitoring for optimizing energy consumption | Yong Ding {Yong Ding Dblpefxefajyb}; Naoya Namatame {Naoya Namatame Dblpdixfda}; Till Riedel {Till Riedel Dblphfxfii}; Takashi Miyaki {Takashi Miyaki Dblpaaxgdah}; Matthias Budde {Matthias Budde Dblpfbxiecj}
+Self-organizing spatial publish subscribe | Shun-Yun Hu {Shun-Yun Hu Dblphxshunyunhu}; Kuan-Ta Chen {Kuan-Ta Chen Dblpacxbhid}
+Evolving network protocols | Björn Hurling {Björn Hurling Dblpbaxijce}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Stefan Rudolph {Stefan Rudolph Dblpdfxbahib}; Jörg Hähner {Jörg Hähner Dblpejxefid}; Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}
+Self-aware QoS management in virtualized infrastructures | Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}; Fabian Brosig {Fabian Brosig Dblpehxiddb}; Nikolaus Huber {Nikolaus Huber Dblpbbxibge}
+Uniform and model-driven engineering of feedback control systems | Filip Krikava {Filip Krikava Dblpafxbafii}; Philippe Collet {Philippe Collet Dblpiexbjgh}; Mireille Blay-Fornarino {Mireille Blay-Fornarino Dblpbxmireilleblayfornarino}
+QUAASY: QUality Assurance of Adaptive SYstems | Markus Luckey {Markus Luckey Dblpeexhjai}; Christian Gerth {Christian Gerth Dblpdbxcgde}; Christian Soltenborn {Christian Soltenborn Dblpfaxgfeg}; Gregor Engels {Gregor Engels Dblpexgregorengels}
+A self-management framework for efficient resource discovery in pervasive environments | Apostolos Malatras {Apostolos Malatras Dblpjhxbihj}; Fei Peng {Fei Peng Dblpdexfbgf}; Béat Hirsbrunner {Béat Hirsbrunner Dblpedxbacf}
+Leveraging self-description to visualise autonomic networks | Daniel Rodríguez-Fernández {Daniel Rodríguez-Fernández Dblpihxhaif}; Per-Arne Holtmon Akø {Per-Arne Holtmon Akø Dblpidxbahib}; Thomas Plagemann {Thomas Plagemann Dblppxtplagemann}
+Realizing self-x properties by an automated planner | Julia Schmitt {Julia Schmitt Dblpijxjgej}; Michael Roth {Michael Roth Dblpgdxhgfyc}; Rolf Kiefhaber {Rolf Kiefhaber Dblpiaxihcf}; Florian Kluge {Florian Kluge Dblpecxedai}; Theo Ungerer {Theo Ungerer Dblpuxtheoungerer}
+Simulated annealing-based diffusive load balancing on many-core SoC | Hyunjik Song {Hyunjik Song Dblpjexbgia}; Kiyoung Choi {Kiyoung Choi Dblpfdxcefj}
+Extending WS-Policy4MASC language and MiniZnMASC middleware with BMM business motivation | Vladimir Tosic {Vladimir Tosic Dblpjbxggb}; Paul L. Bannerman {Paul L. Bannerman Dblphixcdjc}; Nahid Ebrahimi Nejad {Nahid Ebrahimi Nejad Dblpchxbahib}; Qinghua Lu {Qinghua Lu Dblpbjxjjhi}
+Adaptive virtual resource management with fuzzy model predictive control | Lixi Wang {Lixi Wang Dblpajxbaadc}; Jing Xu {Jing Xu Dblpahxbjfbybc}; Ming Zhao {Ming Zhao Dblpzxmingzhaoc}; José A. B. Fortes {José A. B. Fortes Dblpjxjoseabfortes}
+Towards quantitative analysis of data intensive computing: a case study of Hadoop | Peng Wang {Peng Wang Dblpjfxeeecyci}; Dan Meng {Dan Meng Dblpabxcfdiyc}; Zhaoxia Han {Zhaoxia Han Dblpbdxbahic}; Xu Liu {Xu Liu Dblpjdxdbghyb}
+Self-Configuration in Hard Realtime Systems | Moritz Neukirchner {Moritz Neukirchner Dblpfaxibii}; Steffen Stein {Steffen Stein Dblpjfxgdeh}; Harald Schrom {Harald Schrom Dblpdbxibja}; Rolf Ernst {Rolf Ernst Dblpexrolfernst}
+Augmented Service in the Factory of the Future | Matthias Berning {Matthias Berning Dblpgdxhdfg}; Till Riedel {Till Riedel Dblphfxfii}; Yong Ding {Yong Ding Dblpefxefajyb}; Takashi Miyaki {Takashi Miyaki Dblpaaxgdah}; Michael Beigl {Michael Beigl Dblpjhxebhi}; Nicolaie L. Fantana
+@session Keynote | Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}
+@keynote Organic computing - quo vadis | Christian Müller-Schloer {Christian Müller-Schloer Dblpdfxihd}
+@session Short Paper Session | Lei Liu
+Self-adaptive software system monitoring for performance anomaly localization | Jens Ehlers {Jens Ehlers Dblpehxjdce}; André van Hoorn {André van Hoorn Dblpbhxcjef}; Jan Waller {Jan Waller Dblpjhxbahib}; Wilhelm Hasselbring {Wilhelm Hasselbring Dblphxwilhelmhasselbring}
+Decision making in autonomic computing systems: comparison of approaches and techniques | Martina Maggio {Martina Maggio Dblpacxifhf}; Henry Hoffmann {Henry Hoffmann Dblphxhenryhoffmann}; Marco D. Santambrogio {Marco D. Santambrogio Dblpjexfeig}; Anant Agarwal {Anant Agarwal Dblpaxaagarwal}; Alberto Leva {Alberto Leva Dblpbgxfcjg}
+Using reinforcement learning for controlling an elastic web application hosting platform | Han Li {Han Li Dblpahxbecjyc}; Srikumar Venugopal {Srikumar Venugopal Dblpaaxedje}
+Bootstrapped migration for Linux OS | Jui-Hao Chiang {Jui-Hao Chiang Dblpchxdddc}; Maohua Lu {Maohua Lu Dblpbjxebea}; Tzi-cker Chiueh {Tzi-cker Chiueh Dblpcxtcchiueh}
+Autonomous multi-processor-SoC optimization with distributed learning classifier systems XCS | Andreas Bernauer {Andreas Bernauer Dblpiaxdebb}; Gunnar Arndt {Gunnar Arndt Dblphjxbahib}; Oliver Bringmann {Oliver Bringmann Dblpagxgied}; Wolfgang Rosenstiel {Wolfgang Rosenstiel Dblprxwrosenstiel}
+A control theory based approach for self-healing of un-handled runtime exceptions | Benoit Gaudin {Benoit Gaudin Dblpdixbaj}; Emil Vassev {Emil Vassev Dblpvxemilvassev}; Patrick Nixon {Paddy Nixon Dblpnxpaddynixon}; Michael G. Hinchey {Michael G. Hinchey Dblphxmichaelghinchey}
+Clustering performance anomalies in web applications based on root causes | Satoshi Iwata {Satoshi Iwata Dblpggxibgg}; Kenji Kono {Kenji Kono Dblpfhxdjfi}
+@session Resource Management | Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+A multi-objective approach to virtual machine management in datacenters | Jing Xu {Jing Xu Dblpahxbjfbybc}; José A. B. Fortes {José A. B. Fortes Dblpjxjoseabfortes}
+ARIA: automatic resource inference and allocation for mapreduce environments | Abhishek Verma {Abhishek Verma Dblpfexdfbc}; Ludmila Cherkasova {Ludmila Cherkasova Dblpiixebda}; Roy H. Campbell {Roy H. Campbell Dblpcxroyhcampbell}
+Maestro: quality-of-service in large disk arrays | Arif Merchant {Arif Merchant Dblpeaxdcje}; Mustafa Uysal {Mustafa Uysal Dblphjxcbie}; Pradeep Padala {Pradeep Padala Dblpcdxgfci}; Xiaoyun Zhu {Xiaoyun Zhu Dblpaaxgdhd}; Sharad Singhal {Sharad Singhal Dblpbbxdaec}; Kang G. Shin {Kang G. Shin Dblpsxkanggshin}
+Enhancing virtualized application performance through dynamic adaptive paging mode selection | Chang Bae {Chang Bae Dblpeaxhiad}; John R. Lange {John R. Lange Dblpgfxdhea}; Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}

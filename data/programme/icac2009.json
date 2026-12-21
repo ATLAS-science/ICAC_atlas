@@ -1,0 +1,359 @@
+{
+ "year": 2009,
+ "source": "https://web.archive.org/web/20091230071616/http://icac2009.acis.ufl.edu/program.shtm",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Manish Parashar {Manish Parashar Dblppxmanishparashar}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Autonomic business service management",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Autonomic Diagnosis and Resolution",
+   "chairs": [
+    "Onn Shehory {Onn Shehory Dblpcaxbdia}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Ranking the importance of alerts for problem determination in large computer systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "System monitoring with metric-correlation models: problems and solutions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An adaptive feedback controller for SIP server memory overload protection",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-correlating predictive information tracking for large-scale production systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Industry session",
+   "chairs": [
+    "Brent A. Miller {Brent A. Miller Dblpggxefdi}",
+    "Michael Nunez"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Industry session keynote",
+     "authors": [
+      "Emre Kiciman {Emre Kiciman Dblpijxbcgd}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "An Industry Survey of Autonomic Infrastructure",
+     "authors": [
+      "Michael Nunez"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Poster Presentations",
+   "chairs": [
+    "Brent A. Miller {Brent A. Miller Dblpggxefdi}",
+    "Michael Nunez"
+   ],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Run-time correlation engine for system monitoring and testing",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Resilient workload manager: taming bursty workload of scaling internet applications",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "GreenCloud: A New Architecture for Green Data Center",
+     "authors": [
+      "Liang Liu",
+      "Hao Wang {Hao Wang Dblpwxhaowangycc}",
+      "Xue Liu {Xue Liu Dblpcahxhbaj}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Self-tuning BPEL processes",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Knowledge delivery mechanism for autonomic overlay network management",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "ParaDisE: parallel discovery engine for enterprise datacenters",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Identifying performance bottlenecks based on the local parameter tuning",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "A decentralized, architecture-based framework for self-growing applications",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Self-management for neural dynamics in brain-like information processing",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Multi-perspective evaluation of self-healing systems using simple probabilistic models",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Overlay self-organization for traffic reduction in multi-broker publish-subscribe systems",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Using distributed w-learning for multi-policy optimization in decentralized autonomic systems",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Threat-model-driven runtime adaptation and evaluation of intrusion detection system",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Model-driven architectural monitoring and adaptation for autonomic systems",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Applying adaptation design patterns",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Out-of-band detection of boot-sequence termination events",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Experiences with scheduling and mapping games for adaptive distributed systems: summary",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Simon Dobson {Simon Dobson Dblpdxsimonadobson}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Engineering Autonomic Systems",
+     "authors": [
+      "Joseph L. Hellerstein {Joseph L. Hellerstein Dblpdcxcefj}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Advanced Self* Approaches",
+   "chairs": [
+    "Omer F. Rana {Omer F. Rana Dblprxomerfrana}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "AdaptGuard: guarding adaptive systems from instability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enabling the autonomic data center with a smart bare-metal server platform",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Applying genetic algorithms to decision making in autonomic computing systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Elicitation and utilization of application-level utility functions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Autonomics & Virtualization",
+   "chairs": [
+    "Mazin S. Yousif {Mazin S. Yousif Dblphaxgehf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Self-adaptive and self-configured CPU resource provisioning for virtualized servers using Kalman filters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "vManage: loosely coupled platform and virtualization management in data centers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "VCONF: a reinforcement learning approach to virtual machines auto-configuration",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Green Clouds: Power Consumption as a First Order Criterion?",
+     "authors": [
+      "Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan} [moderator]",
+      "Renato J. O. Figueiredo {Renato J. O. Figueiredo Dblphdxcefa} [moderator]",
+      "Jeffrey S. Chase {Jeffrey S. Chase Dblpcxjschase}",
+      "Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}",
+      "Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}",
+      "Vanish Talwar {Vanish Talwar Dblpfjxdfba}",
+      "Eno Thereska {Eno Thereska Dblpeexfjdb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Onn Shehory {Onn Shehory Dblpcaxbdia}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Flexible Behavior Regulation in Agent Based Systems",
+     "authors": [
+      "Michael Luck {Michael Luck Dblpajxggeb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Self Configuration & Self Optimization",
+   "chairs": [
+    "Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Injecting realistic burstiness to a traditional client-server benchmark",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast scalable optimization to configure service systems having cost and quality of service constraints",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Determining configuration parameter dependencies via analysis of configuration data from multi-tiered enterprise applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NAP: a building block for remediating performance bottlenecks via black box network analysis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Special Session on EU Autonomic Computing Projects",
+   "chairs": [
+    "Simon Dobson {Simon Dobson Dblpdxsimonadobson}",
+    "Giuseppe Valetto {Giuseppe Valetto Dblpacxbgfb}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "The NSF Center for Autonomic Computing",
+     "authors": [
+      "José A. B. Fortes {José A. B. Fortes Dblpjxjoseabfortes}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "CASCADAS: Component-ware for Autonomic Situation-aware communications",
+     "authors": [
+      "Franco Zambonelli {Franco Zambonelli Dblpfexdbea}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Lero: Engineering Evolving Critical Systems",
+     "authors": [
+      "Mike Hinchey {Michael G. Hinchey Dblphxmichaelghinchey}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Shadows",
+     "authors": [
+      "Onn Shehory {Onn Shehory Dblpcaxbdia}"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpacxbgfb": "02/1651",
+  "Dblpajxggeb": "09/6641",
+  "Dblpbaxdcah": "10/3207",
+  "Dblpcahxhbaj": "207/7109",
+  "Dblpcaxbdia": "20/1380",
+  "Dblpcxjschase": "c/JSChase",
+  "Dblpdcxcefj": "32/2459",
+  "Dblpdxsimonadobson": "d/SimonADobson",
+  "Dblpeexfjdb": "44/5931",
+  "Dblpfexdbea": "54/3140",
+  "Dblpfjxdfba": "59/3510",
+  "Dblpggxefdi": "66/4538",
+  "Dblphaxgehf": "70/6475",
+  "Dblphdxcefa": "73/2450",
+  "Dblphxmichaelghinchey": "h/MichaelGHinchey",
+  "Dblpijxbcgd": "89/1263",
+  "Dblpjxjoseabfortes": "j/JoseABFortes",
+  "Dblppxmanishparashar": "p/ManishParashar",
+  "Dblprxomerfrana": "r/OmerFRana",
+  "Dblpsxhartmutschmeck": "s/HartmutSchmeck",
+  "Dblpsxkarstenschwan": "s/KarstenSchwan",
+  "Dblpwxhaowangycc": "w/HaoWang-22"
+ }
+}

@@ -1,18 +1,18 @@
-"""Add what the conference programmes show to the HPDC programme files (the same tool as in the FPL, SAC and VLSI-SoC atlases).
+"""Add what the conference programmes show to the programme files (the same tool as in the FPL, SAC, VLSI-SoC and HPDC atlases).
 
 dblp lists the papers of the proceedings only. The programme of the conference also shows the sessions
 and their chairs, keynotes, invited talks, tutorials, panels and special sessions. They are read once
 from the programme of each year (the conference web site, its copy on https://web.archive.org/, or the
-printed programme) and saved as data/programme/hpdc<year>.json. This tool adds them to
-data/programs/hpdc<year>.txt, which tools/import_dblp.py has written just before.
+printed programme) and saved as data/programme/icac<year>.json. This tool adds them to
+data/programs/icac<year>.txt, which tools/import_dblp.py has written just before.
 
-data/programme/hpdc<year>.json:
+data/programme/icac<year>.json:
     {"year": 2011, "source": "<address of the programme>", "read": "<date>", "note": "...",
      "sessions": [{"title": "...", "chairs": ["Name {Main Name Dblp...}", ...],
                    "items": [{"kind": "paper|poster|keynote|invited|talk|panel", "title": "...",
                               "authors": ["Name {Main Name Dblp...}", "Name [organizer]", ...]}]}],
      "dblp": {"Dblp...": "<dblp person id>", ...}}
-A name in braces is joined to a dblp person: an HPDC author of the same or a nearby year with this
+A name in braces is joined to a dblp person: an ICAC or ACSOS author of the same or a nearby year with this
 name (or the same surname and first initial), else the only person with this name in another
 conference atlas, else the only dblp person with this full name. A name without braces is shown as
 printed. For a paper or poster, "title" is the line of the programme (it may hold the authors too).
@@ -77,10 +77,10 @@ def same_paper(prog, who, proc, line):
 def main():
     people = DATA / "people.yaml"
     pids = {}
-    for src in sorted((DATA / "programme").glob("hpdc*.json")):
+    for src in sorted((DATA / "programme").glob("icac*.json")):
         prog = json.loads(src.read_text(encoding="utf-8"))
         pids.update(prog.get("dblp", {}))
-        path = PROGRAMS / f"hpdc{prog['year']}.txt"
+        path = PROGRAMS / f"icac{prog['year']}.txt"
         lines = path.read_text(encoding="utf-8").splitlines()
         head = [l for l in lines if l.startswith("#")]
         body, phd = [], []
@@ -140,7 +140,7 @@ def main():
     text = people.read_text(encoding="utf-8")
     have = set(re.findall(r"id: (name:[a-z0-9-]+),", text))
     new = []
-    for p in sorted((DATA / "programme").glob("hpdc*.json")):
+    for p in sorted((DATA / "programme").glob("icac*.json")):
         for m in re.finditer(r"\{([^{}]+ (Dblp[a-z0-9]+))\}", p.read_text(encoding="utf-8")):
             k = name_key(m.group(1))
             if k not in have and m.group(2) in pids:

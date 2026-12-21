@@ -22,7 +22,7 @@
 - {n: 13, year: 2016, dates: "July 18-22, 2016", place: "Würzburg, Germany (as ICAC 2016)", web: "https://dblp.org/db/conf/icac/", program: "icac2016.txt", checked: true}
 - {n: 14, year: 2017, dates: "July 17-21, 2017", place: "Columbus, OH, USA (as ICAC 2017)", web: "https://dblp.org/db/conf/icac/", program: "icac2017.txt", checked: true}
 - {n: 15, year: 2018, dates: "September 3-7, 2018", place: "Trento, Italy (as ICAC 2018)", web: "https://dblp.org/db/conf/icac/", program: "icac2018.txt", checked: true}
-- {n: 16, year: 2019, dates: "June 16-20, 2019", place: "Umeå, Sweden (as ICAC 2019)", web: "https://dblp.org/db/conf/icac/", program: "icac2019.txt", checked: false}
+- {n: 16, year: 2019, dates: "June 16-20, 2019", place: "Umeå, Sweden (as ICAC 2019)", web: "https://dblp.org/db/conf/icac/", program: "icac2019.txt", checked: true}
 - {n: 17, year: 2020, dates: "August 17-21, 2020", place: "online (planned in Washington, DC, USA) (as ACSOS 2020, the 1st under this name)", web: "https://2020.acsos.org/", program: "icac2020.txt", checked: true}
 - {n: 18, year: 2021, dates: "September 27 - October 1, 2021", place: "online (planned in Washington, DC, USA) (as ACSOS 2021, the 2nd under this name)", web: "https://2021.acsos.org/", program: "icac2021.txt", checked: true}
 - {n: 19, year: 2022, dates: "September 19-23, 2022", place: "online (as ACSOS 2022, the 3rd under this name)", web: "https://2022.acsos.org/", program: "icac2022.txt", checked: true}

@@ -1,0 +1,381 @@
+{
+ "year": 2025,
+ "source": "https://2025.acsos.org/program/program-acsos-2025/",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Complex systems, self-organisation, and simulation",
+     "authors": [
+      "Simon Dobson {Simon Dobson Dblpdxsimonadobson}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "From Bio-Inspired Computing Back to Computing-Inspired Biology",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Ada Diaconescu {Ada Diaconescu Dblphfxbegb}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Trustworthy Federated Learning Systems",
+     "authors": [
+      "Lydia Y. Chen {Lydia Y. Chen Dblpjdxcijg}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Swarm Intelligence and Collective Behavior",
+   "chairs": [
+    "Elsy Kaddoum {Elsy Kaddoum Dblpfexccjc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Field-Based Approach for Runtime Replanning in Swarm Robotics Missions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Swarmalators with Discrete-Time Coupling: Which Step Size to Choose?",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FLAg-SwaP: Distributed Federated Learning Aggregation using Particle Swarm-based Placement",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Posters and Demos",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Reducing Onboard Power Consumption in CubeSats via Adaptive Telemetry and Monitoring",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Towards Verification of Autonomous Machine Learning Systems On-Board Spacecraft",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Unified Architecture for Expectations in Adaptive Agents",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Using Modern Agent Toolkits with Logical Agents",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "A Run-Time Verification Toolkit for Self-Adaptive Systems Supporting Dynamic Model Changes",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Sunsift: Solar-Powered Intelligent Sensing Through Informative Sample Selection",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Doctoral Symposium",
+   "chairs": [
+    "Ilias Gerostathopoulos {Ilias Gerostathopoulos Dblpbdaxejfj}",
+    "Gabriel A. Moreno {Gabriel A. Moreno Dblpbaxefid}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cognitive Agents in the Field: A Hybrid Approach Between Agent-Oriented and Aggregate Computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Defense Mechanisms Against Dynamic Poisoning Attacks in Decentralized Federated Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Preventing Consent Violations Due to Self-Adaptation at Runtime in Self-Adaptive Systems that Process Personal Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving Adaptability in Agents Through Popperian Expectations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Open Multi-Scale Self-Explanations for Complex Cyber-Physical Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Flexible and Integrative Centralized Planning in Self-Adaptive Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Development and Evaluation of Self-Organizing Models for Applications in Energy Networks",
+     "authors": []
+    },
+    {
+     "kind": "keynote",
+     "title": "Doctoral symposium keynote",
+     "authors": [
+      "David Garlan {David Garlan Dblpabxccab}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vision Papers",
+   "chairs": [
+    "Christos Tsigkanos {Christos Tsigkanos Dblpbefxeaci}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Reflective Architecture for LLM-Based Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "How Much Does it Cost to Adapt a System?",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Artifacts",
+   "chairs": [
+    "Christos Tsigkanos {Christos Tsigkanos Dblpbefxeaci}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "AEROGRAM: Adaptive Environment & Rerouting Optimiser with GMM-Augmented LSTM Airspace Model",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Customizable Wrapper for Domain-Grounded and Well-Informed Use of Large Language Models in Existing Artifacts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HS-ims: A Platform for Human-Swarm Interactive Music Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Comprehensible Self-Aware Behavioral Programming",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FedLAD: A Modular and Adaptive Testbed for Federated Log Anomaly Detection",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Peter R. Lewis {Peter R. Lewis Dblpcexeeia}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Towards Guaranteed AI Safety",
+     "authors": [
+      "Jun Sun"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Self-Adaptive Systems and Online Learning",
+   "chairs": [
+    "Gabriel A. Moreno {Gabriel A. Moreno Dblpbaxefid}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Neuro-Symbolic Causal Reasoning for Cautious Self-Adaptation Under Distribution Shifts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Antifragility via Online Learning and Monitoring: An IoT Case Study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Coordinated Online Reinforcement Learning for Self-Adaptive Systems Using Factored Q-Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "ACSOS Expert Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Uncertainty Interaction in Self-Adaptive and Self-organizing Systems",
+     "authors": [
+      "Javier Cámara {Javier Cámara Dblpbdxcihc} [moderator]",
+      "Alessandro V. Papadopoulos {Alessandro V. Papadopoulos Dblpjcxjfjg}",
+      "Lola Burgueño",
+      "David Garlan {David Garlan Dblpabxccab}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ML and Autonomic Systems",
+   "chairs": [
+    "Alessandro V. Papadopoulos {Alessandro V. Papadopoulos Dblpjcxjfjg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Uncertainty-Driven Monitoring for ML-Based Autonomic Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Robust Communication Through Collective Adaptive Relay Schemes for Maritime Vessels",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Sven Tomforde {Sven Tomforde Dblpfixdiab}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Towards a Life with BuddyAI for a Symbiotic Society of Humans and Next Generation AI",
+     "authors": [
+      "Satoshi Kurihara {Satoshi Kurihara Dblpiexcefj}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Complex Systems Analysis and Modeling",
+   "chairs": [
+    "Danilo Pianini {Danilo Pianini Dblpdfxjaie}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Macro-Types in Multi-Scale Feedback Systems: A Conceptual Framework",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Self-Calibration for Agent-Based Modelling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Finding Relevant Causes in Complex Systems: a Generic Method Adaptable to Users and Contexts",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Coordination and Distributed Intelligence",
+   "chairs": [
+    "Elia Henrichs {Elia Henrichs Dblpdahxegch}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Less is More: An Analysis of Minimal Information Sharing on the Performance of Robot Swarms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Empirical Expectations and Coordination Games",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FedMAC: Federated Multi-Algorithm Clustering for Autonomic Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "LLM-Guided Reconciliation for Explainable Robotic Path Planning: A Case Study",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "System Management and Performance Optimization",
+   "chairs": [
+    "Sona Ghahremani {Sona Ghahremani Dblpbjbxdbhb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Identifying Failure Root Causes for Cloud-Native Microservice Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Render Cost Driven Caching for Object-Based Media",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Autonomous Goal Management: A Decision Theoretic Approach and Key Challenges",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpabxccab": "01/2201",
+  "Dblpbaxefid": "10/4583",
+  "Dblpbdaxejfj": "130/4959",
+  "Dblpbdxcihc": "13/2872",
+  "Dblpbefxeaci": "145/4028",
+  "Dblpbjbxdbhb": "191/3171",
+  "Dblpcexeeia": "24/4480",
+  "Dblpdahxegch": "307/4627",
+  "Dblpdfxjaie": "35/9084",
+  "Dblpdxsimonadobson": "d/SimonADobson",
+  "Dblpfexccjc": "54/2292",
+  "Dblpfixdiab": "58/3801",
+  "Dblphfxbegb": "75/1461",
+  "Dblpiexcefj": "84/2459",
+  "Dblpjcxjfjg": "92/9596",
+  "Dblpjdxcijg": "93/2896"
+ }
+}

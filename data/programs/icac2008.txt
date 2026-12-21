@@ -1,0 +1,50 @@
+# ICAC 2008
+# source: https://dblp.org/ (conf/icac/2008)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the IEEE and ACM proceedings; 2013 and 2014 against the programme of USENIX): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# programme: https://web.archive.org/web/20150822032345/http://icac2008.acis.ufl.edu/program.shtm (read 2026-12-21)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 27 papers of the proceedings placed in their sessions, 4 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynote | 
+@keynote Scalable management for global services | Kenneth P. Birman {Kenneth P. Birman Dblpbxkpbirman}
+@session Virtualisation and data centers (1) | Manish Parashar {Manish Parashar Dblppxmanishparashar}
+Power and Performance Management of Virtualized Computing Environments Via Lookahead Control | Dara Kusic {Dara Kusic Dblpacxcbhj}; Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}; James E. Hanson {James E. Hanson Dblpajxghbi}; Nagarajan Kandasamy {Nagarajan Kandasamy Dblpgdxgfdh}; Guofei Jiang {Guofei Jiang Dblpehxeecc}
+PQR: Predicting Query Execution Times for Autonomous Workload Management | Chetan Gupta {Chetan Gupta Dblphfxefjgyb}; Abhay Mehta {Abhay Mehta Dblphaxdfe}; Umeshwar Dayal {Umeshwar Dayal Dblphgxcbji}
+Generating Adaptation Policies for Multi-tier Applications in Consolidated Server Environments | Gueyoung Jung {Gueyoung Jung Dblpjjxgica}; Kaustubh R. Joshi {Kaustubh R. Joshi Dblpddxccdc}; Matti A. Hiltunen {Matti A. Hiltunen Dblpdexbdag}; Richard D. Schlichting {Richard D. Schlichting Dblpsxricharddschlichting}; Calton Pu {Calton Pu Dblppxcaltonpu}
+@session Fault management | Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+Semantic-Driven Model Composition for Accurate Anomaly Diagnosis | Saeed Ghanbari {Saeed Ghanbari Dblpdfxeaij}; Cristiana Amza {Cristiana Amza Dblpaxcristianaamza}
+Guided Problem Diagnosis through Active Learning | Songyun Duan {Songyun Duan Dblpjbxdcfa}; Shivnath Babu {Shivnath Babu Dblpbxshivnathbabu}
+Clustering Analysis for the Management of Self-Monitoring Device Networks | Andres Quiroz {Andres Quiroz Dblpidxgehi}; Manish Parashar {Manish Parashar Dblppxmanishparashar}; Nathan Gnanasambandam {Nathan Gnanasambandam Dblpfbxgbjb}; Naveen Sharma {Naveen Sharma Dblpcdxbjhc}
+@session Poster presentations | Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}
+Towards a Self-Configurable Weather Research and Forecasting System | Khalid Saleem {Khalid Saleem Dblpbdxdbh}; Seyed Masoud Sadjadi {Seyed Masoud Sadjadi Dblpsxseyedmasoudsadjadi}; Shu-Ching Chen {Shu-Ching Chen Dblpcxshuchingchen}
+Tailoring Resources: The Energy Efficient Consolidation Strategy Goes Beyond Virtualization | Jordi Torres {Jordi Torres Dblpjexghfb}; David Carrera {David Carrera Dblpbdxgcja}; Vicenç Beltran {Vicenç Beltran Dblpaixcbfi}; Nicolás Poggi {Nicolás Poggi Dblpcbxhgee}; Kevin Hogan {Kevin Hogan Dblpffxfcfc}; Josep Lluis Berral {Josep Lluis Berral Dblpfgxfddg}; Ricard Gavaldà {Ricard Gavaldà Dblpigxecfj}; Eduard Ayguadé {Eduard Ayguadé Dblpgcxgidf}; Toni Moreno {Toni Moreno Dblpehxdegf}; Jordi Guitart {Jordi Guitart Dblpibxfbdf}
+Enabling Autonomic Meta-Scheduling in Grid Environments | Yanbin Liu {Yanbin Liu Dblpeexbeei}; Seyed Masoud Sadjadi {Seyed Masoud Sadjadi Dblpsxseyedmasoudsadjadi}; Liana Fong {Liana Fong Dblpidxedic}; Ivan Rodero {Ivan Rodero Dblpifxbdci}; David Villegas {David Villegas Dblpdjxffd}; Selim Kalayci {Selim Kalayci Dblpigxfhhj}; Norman Bobroff {Norman Bobroff Dblpedxdgih}; Juan Carlos Martínez {Juan Carlos Martínez Dblphgxddgj}
+Runtime Fault-Handling for Job-Flow Management in Grid Environments | Gargi Dasgupta {Gargi Dasgupta Dblpeaxgggg}; Onyeka Ezenwoye {Onyeka Ezenwoye Dblpdjxdcea}; Liana Fong {Liana Fong Dblpidxedic}; Selim Kalayci {Selim Kalayci Dblpigxfhhj}; Seyed Masoud Sadjadi {Seyed Masoud Sadjadi Dblpsxseyedmasoudsadjadi}; Balaji Viswanathan {Balaji Viswanathan Dblpdexccba}
+Autonomic Software Development Methodology Based on Darwinian Evolution | Benjamin E. Beckmann {Benjamin E. Beckmann Dblpjexfdfi}; Laura M. Grabowski {Laura M. Grabowski Dblphixgdib}; Philip K. McKinley {Philip K. McKinley Dblpmxphilipkmckinley}; Charles Ofria {Charles Ofria Dblpaixfbih}
+Utility-Based Reinforcement Learning for Reactive Grids | Julien Perez {Julien Perez Dblpjbxfjdb}; Cécile Germain-Renaud {Cécile Germain-Renaud Dblpgaxbhdc}; Balázs Kégl {Balázs Kégl Dblpkxbalazskegl}; Charles Loomis {Charles Loomis Dblpgfxcjha}
+A Run-Time Configurable Software Architecture for Self-Managing Systems | Richard Anthony {Richard Anthony Dblpbixcfac}; Mariusz Pelc {Mariusz Pelc Dblpdgxcaae}; Paul Ward {Paul Ward Dblpjexffij}; James Hawthorne {James Hawthorne Dblpifxbfab}; Kaveesh Pulnah {Kaveesh Pulnah Dblpjexhged}
+Policy-Based Automation in the Autonomic Data Center | David Kaminsky {David Kaminsky Dblpdcxfe}; Brent A. Miller {Brent A. Miller Dblpggxefdi}; Abdi Salahshour {Abdi Salahshour Dblphjxdcaf}; Jim Whitmore {Jim Whitmore Dblpcixhgee}
+Self-Configuration in Autonomic Systems Using Clustered CBR Approach | Malik Jahan Khan {Malik Jahan Khan Dblphdxhgee}; Mian M. Awais {Mian M. Awais Dblpgaxdcbd}; Shafay Shamail {Shafay Shamail Dblpdhxfhda}
+@session Keynote | 
+@keynote Data aggregation over networks via integration | Robert Ghrist {Robert Ghrist Dblphaxcaad}
+@session Intelligent systems | Kumar Goswami
+Automatic Configuration of an Autonomic Controller: An Experimental Study with Zero-Configuration Policies | Thomas Heinis {Thomas Heinis Dblphxthomasheinis}; Cesare Pautasso {Cesare Pautasso Dblppxcesarepautasso}
+Dealing with Quality Tradeoffs during Service Selection | Caroline Herssens {Caroline Herssens Dblphgxed}; Ivan Jureta {Ivan Jureta Dblpeexheg}; Stéphane Faulkner {Stéphane Faulkner Dblpgjxbfbb}
+Digital Evolution of Behavioral Models for Autonomic Systems | Heather Goldsby {Heather Goldsby Dblpidxccj}; Betty H. C. Cheng {Betty H. C. Cheng Dblpjdxceea}; Philip K. McKinley {Philip K. McKinley Dblpmxphilipkmckinley}; David B. Knoester {David B. Knoester Dblpjjxgbef}; Charles Ofria {Charles Ofria Dblpaixfbih}
+@session Middleware | Simon Dobson {Simon Dobson Dblpdxsimonadobson}
+An Adaptive Middleware for Supporting Time-Critical Event Response | Qian Zhu {Qian Zhu Dblpacxfgcyb}; Gagan Agrawal {Gagan Agrawal Dblpaxgagrawal}
+Tracking Transaction Footprints for Non-intrusive End-to-End Monitoring | Bikram Sengupta {Bikram Sengupta Dblpgdxbed}; Nilanjan Banerjee {Nilanjan Banerjee Dblpbhxejbj}
+The Design of a New Context-Aware Policy Model for Autonomic Networking | John Strassner {John Strassner Dblpgcxdhdc}; Srini Samudrala {Srini Samudrala Dblpifxbiij}; Greg W. Cox {Greg W. Cox Dblphaxgafj}; Yan Liu {Yan Liu Dblplxyanliud}; Michael Jiang {Michael Jiang Dblpgexebbc}; Jing Zhang {Jing Zhang Dblpafxdejjyd}; Sven van der Meer {Sven van der Meer Dblpicxdced}; Mícheál Ó Foghlú {Mícheál Ó Foghlú Dblpjjxgggg}; Willie Donnelly {Willie Donnelly Dblpabxcgc}
+@session Hot topics discussion | Fabian E. Bustamante {Fabián E. Bustamante Dblpbxfabianebustamante}
+@session Panel | 
+@panel Next Generation Management Challenges | John Strassner {John Strassner Dblpgcxdhdc} [moderator]; Mark Burgess {Mark Burgess Dblpccxfdjf}; Matt Ellis; Simon Dobson {Simon Dobson Dblpdxsimonadobson}
+@session Intrusion management | Richard John Anthony {Richard John Anthony Dblpaexdacj}
+Multi-Level Intrusion Detection System (ML-IDS) | Youssif B. Al-Nashif {Youssif B. Al-Nashif Dblpadxcgeb}; Aarthi Arun Kumar {Aarthi Arun Kumar Dblpgdxhgee}; Salim Hariri {Salim Hariri Dblpdixccic}; Yi Luo {Yi Luo Dblpfgxeedhyi}; Ferenc Szidarovszky {Ferenc Szidarovszky Dblpafxhaec}; Guangzhi Qu {Guangzhi Qu Dblpbcxbhjj}
+Automating ITSM Incident Management Process | Rajeev Gupta {Rajeev Gupta Dblphaxcfda}; K. Hima Prasad {K. Hima Prasad Dblpiaxcheg}; Mukesh K. Mohania {Mukesh K. Mohania Dblpifxggha}
+Anatomy of a Real-Time Intrusion Prevention System | Ricardo Koller {Ricardo Koller Dblpccxeici}; Raju Rangaswami {Raju Rangaswami Dblpbdxejhh}; Joseph Marrero {Joseph Marrero Dblpdfxhgee}; Igor Hernandez {Igor Hernandez Dblpijxhged}; Geoffrey Smith {Geoffrey Smith Dblpdgxceha}; Mandy Barsilai {Mandy Barsilai Dblpjdxhgee}; Silviu Necula {Silviu Necula Dblpjgxhged}; Seyed Masoud Sadjadi {Seyed Masoud Sadjadi Dblpsxseyedmasoudsadjadi}; Tao Li {Tao Li Dblphfxegabyb}; Krista Merrill {Krista Merrill Dblpjdxhged}
+@session Keynote | 
+@keynote The promise of self-adapting equilibrium | Mark Burgess {Mark Burgess Dblpccxfdjf}
+@session Virtualisation and data centres (2) | José A. B. Fortes {José A. B. Fortes Dblpjxjoseabfortes}
+Just-in-Time Server Provisioning Using Virtual Machine Standby and Request Prediction | Fumio Machida {Fumio Machida Dblpgaxgfig}; Masahiro Kawato {Masahiro Kawato Dblpdcxcgfe}; Yoshiharu Maeno {Yoshiharu Maeno Dblpafxjdb}
+1000 Islands: Integrated Capacity and Workload Management for the Next Generation Data Center | Xiaoyun Zhu {Xiaoyun Zhu Dblpaaxgdhd}; Donald Young {Donald Young Dblpddxgahe}; Brian J. Watson {Brian J. Watson Dblpjfxhgcb}; Zhikui Wang {Zhikui Wang Dblpjjxdbij}; Jerry Rolia {Jerry Rolia Dblprxjerryrolia}; Sharad Singhal {Sharad Singhal Dblpbbxdaec}; Bret McKee {Bret McKee Dblpigxhgcb}; Chris Hyser {Chris Hyser Dblpihxhgcb}; Daniel Gmach {Daniel Gmach Dblpgxdanielgmach}; Rob Gardner {Rob Gardner Dblpihxcifh}; Tom Christian {Tom Christian Dblpehxfbfb}; Ludmila Cherkasova {Ludmila Cherkasova Dblpiixebda}
+CARVE: A Cognitive Agent for Resource Value Estimation | Jonathan Wildstrom {Jonathan Wildstrom Dblpfgxchci}; Peter Stone {Peter Stone Dblpsxpeterstone}; Emmett Witchel {Emmett Witchel Dblphgxgaic}

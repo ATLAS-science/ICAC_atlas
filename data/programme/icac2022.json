@@ -1,0 +1,433 @@
+{
+ "year": 2022,
+ "source": "https://2022.acsos.org/program/program-acsos-2022/",
+ "read": "2026-12-21",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Tutorials",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reinforcement Learning for Sustainability: Adapting in large-scale heterogeneous dynamic environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Designing Self-Adaptive Software Systems with Control Theory: An Overview",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Digital Twins for Autonomous Intelligent Systems: From Development to Deployment",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Sven Tomforde {Sven Tomforde Dblpfixdiab}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Self-Organisation Rooted in Deep Social Knowledge: Towards Contributive Justice and Civic Dignity in the Digital Society",
+     "authors": [
+      "Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Explainability and Trustworthiness",
+   "chairs": [
+    "Peter R. Lewis {Peter R. Lewis Dblpcexeeia}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Explaining Online Reinforcement Learning Decisions of Self-Adaptive Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A generic and modular reference architecture for self-explainable smart homes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Modular and Composable Approach to Develop Trusted Artificial Intelligence",
+     "authors": []
+    },
+    {
+     "kind": "panel",
+     "title": "Panel Discussion: Explainability and Trustworthiness",
+     "authors": [
+      "Ivana Dusparic {Ivana Dusparic Dblphhxhcd}",
+      "Andreas Metzger {Andreas Metzger Dblpdcxcffi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Microservices and Cyber-Physical Systems",
+   "chairs": [
+    "Valeria Cardellini {Valeria Cardellini Dblpcxvaleriacardellini}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "BLOC: Balancing Load with Overload Control In the Microservices Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reducing the Tail Latency of Microservices Applications via Optimal Configuration Tuning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards High-Quality Battery Life for Autonomous Mobile Robot Fleets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Detecting and Mitigating Jamming Attacks in IoT Networks Using Self-Adaptation",
+     "authors": []
+    },
+    {
+     "kind": "panel",
+     "title": "Panel Discussion: Microservices and Cyber-Physical Systems",
+     "authors": [
+      "Sebastian Götz {Sebastian Götz Dblpifxibje}",
+      "Timothy Wood {Timothy Wood Dblpwxtimothywood}",
+      "Christopher Stewart {Christopher Stewart Dblpjjxbhji}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ACSOS In Practice",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Automating Invoice Processing at scale at Plate IQ",
+     "authors": [
+      "Krishna Janakiraman {Krishna Janakiraman Dblpebxgdeh}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Foundation Models at the Edge",
+     "authors": [
+      "Mudhakar Srivatsa {Mudhakar Srivatsa Dblpbgxghee}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Autonomy in Industrial Systems: Are we there yet?",
+     "authors": [
+      "Thanikesavan Sivanthi {Thanikesavan Sivanthi Dblpbhxbada}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Key Research Challenges for Improving Deep Vision Applications at Edge",
+     "authors": [
+      "Rui Han {Rui Han Dblpihxhfbd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Peter R. Lewis {Peter R. Lewis Dblpcexeeia}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Failure - a hallmark of biological adaptive systems, and a design guide for artificial adaptive systems",
+     "authors": [
+      "Lana Sinapayen {Lana Sinapayen Dblpbhdxgdfi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hybrid and Reinforcement Learning",
+   "chairs": [
+    "Lukas Esterle {Lukas Esterle Dblpbjxbadch}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SHIL: Self-Supervised Hybrid Learning for Security Attack Detection in Containerized Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Control of Data Center Cooling using Deep Reinforcement Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Antifragility in Contested Environments: Using Adversarial Search to Learn, Predict, and Counter Open-Ended Threats",
+     "authors": []
+    },
+    {
+     "kind": "panel",
+     "title": "Panel Discussion: Hybrid and Reinforcement Learning",
+     "authors": [
+      "David W. King {David W. King Dblpcbcxfgbd}",
+      "Marco Brocanelli {Marco Brocanelli Dblpbebxfgif}",
+      "Stefano Iannucci {Stefano Iannucci Dblpbgxidcg}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Frameworks and Languages for Adaptive Machine Learning",
+   "chairs": [
+    "Genaína Nunes Rodrigues {Genaína Nunes Rodrigues Dblpdexge}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Rango: An Intuitive Rule Language for Learning Classifier Systems in Cyber-Physical Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards a Framework for Adapting Machine Learning Components",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "FedACA: An Adaptive Communication-Efficient Asynchronous Framework for Federated Learning",
+     "authors": []
+    },
+    {
+     "kind": "panel",
+     "title": "Panel Discussion: Frameworks and Languages for Adaptive Machine Learning",
+     "authors": [
+      "David W. King {David W. King Dblpcbcxfgbd}",
+      "Anwesha Das {Anwesha Das Dblpbbixjgagyb}",
+      "Gilbert L. Peterson {Gilbert L. Peterson Dblpfjxhcc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Artifacts in ACSOS",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ML-DEECo: a Machine-Learning-Enabled Framework for Self-organizing Components",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Posters and Demos",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Towards Adaptive, Real-Time Monitoring of Food Quality Using Smart Sensors",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Specifying Reactive Robotic Applications With Reference Attribute Motion Grammars",
+     "authors": []
+    },
+    {
+     "kind": "poster",
+     "title": "Towards Resilient Execution of Adaptation in Decentralized Self-Adaptive Software Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Evaluation and Reviews of Adaptive Systems",
+   "chairs": [
+    "Antonio Bucchiarone {Antonio Bucchiarone Dblphixgbg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "On Evaluating Self-Adaptive and Self-Healing Systems using Chaos Engineering",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Systematic Review of Fault Tolerance Techniques for Adaptive and Context-Aware Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards an Evaluation Framework for Autonomous Systems",
+     "authors": []
+    },
+    {
+     "kind": "panel",
+     "title": "Panel Discussion: Evaluation and Reviews of Adaptive Systems",
+     "authors": [
+      "Danilo Pianini {Danilo Pianini Dblpdfxjaie}",
+      "Andreas Metzger {Andreas Metzger Dblpdcxcffi}",
+      "Genaína Nunes Rodrigues {Genaína Nunes Rodrigues Dblpdexge}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Collective Intelligence",
+   "chairs": [
+    "Phyllis R. Nelson {Phyllis R. Nelson Dblpidxdgad}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Addressing Collective Computations Efficiency: Towards a Platform-level Reinforcement Learning Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-stabilising Priority-Based Multi-Leader Election and Network Partitioning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Impact of Multi-scale Control Topology on Asset Distribution in Dynamic Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Dynamic Evolution of Distributed Computational Aggregates",
+     "authors": []
+    },
+    {
+     "kind": "panel",
+     "title": "Panel Discussion: Collective Intelligence",
+     "authors": [
+      "Evangelos Pournaras {Evangelos Pournaras Dblpdcxdhff}",
+      "Christopher Stewart {Christopher Stewart Dblpjjxbhji}",
+      "Ada Diaconescu {Ada Diaconescu Dblphfxbegb}",
+      "Miaoqing Huang {Miaoqing Huang Dblpefxfijh}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Hot Topics and Current Trends in ACSOS Research",
+     "authors": [
+      "Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf} [moderator]",
+      "Ada Diaconescu {Ada Diaconescu Dblphfxbegb}",
+      "Lukas Esterle {Lukas Esterle Dblpbjxbadch}",
+      "Christopher Landauer {Christopher Landauer Dblpdcxbef}",
+      "David W. King {David W. King Dblpcbcxfgbd}",
+      "Danilo Pianini {Danilo Pianini Dblpdfxjaie}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Doctoral Symposium",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "How to Write an Engaging Paper",
+     "authors": [
+      "Timothy Wood {Timothy Wood Dblpwxtimothywood}"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Integration and Self-Organisation of Autonomous Surface Vessels in Traffic Busy Waterways",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Heterogeneous Multi-Source Deep Adaptive Knowledge-Aware Learning for E-Mobility",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Balancing Three Important Goals for Runtimes - Isolation, High Performance, and Resource Efficiency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Load Balancing for Microservice Service Meshes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Theory and Control",
+   "chairs": [
+    "Ganapathy Mani {Ganapathy Mani Dblpbdbxhjif}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Automatic Differentiation over Fluid Models for Holistic Load Balancing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Of Diamonds, Rings, and Bracelets: Local Values of the Response Parameter can Increase the Synchronization Probability in Pulse-Coupled Oscillators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance Variability and Causality in Complex Systems",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbbixjgagyb": "118/9606-1",
+  "Dblpbdbxhjif": "131/7985",
+  "Dblpbebxfgif": "141/5685",
+  "Dblpbgxghee": "16/6744",
+  "Dblpbgxidcg": "16/8326",
+  "Dblpbhdxgdfi": "173/6358",
+  "Dblpbhxbada": "17/1030",
+  "Dblpbjxbadch": "19/10327",
+  "Dblpcbcxfgbd": "212/5613",
+  "Dblpcexeeia": "24/4480",
+  "Dblpcxvaleriacardellini": "c/ValeriaCardellini",
+  "Dblpdcxbef": "32/145",
+  "Dblpdcxcffi": "32/2558",
+  "Dblpdcxdhff": "32/3755",
+  "Dblpdexge": "34/64",
+  "Dblpdfxjaie": "35/9084",
+  "Dblpebxgdeh": "41/6347",
+  "Dblpefxfijh": "45/5897",
+  "Dblpfixdiab": "58/3801",
+  "Dblpfjxhcc": "59/722",
+  "Dblphfxbegb": "75/1461",
+  "Dblphhxhcd": "77/723",
+  "Dblphixgbg": "78/616",
+  "Dblpidxdgad": "83/3603",
+  "Dblpifxgajf": "85/6095",
+  "Dblpifxibje": "85/8194",
+  "Dblpihxhfbd": "87/7513",
+  "Dblpjjxbhji": "99/1798",
+  "Dblppxjeremyvpitt": "p/JeremyVPitt",
+  "Dblpwxtimothywood": "w/TimothyWood"
+ }
+}

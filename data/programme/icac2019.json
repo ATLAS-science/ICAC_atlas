@@ -1,0 +1,265 @@
+{
+ "year": 2019,
+ "source": "https://icac2019.cs.umu.se/program/",
+ "read": "2026-12-21",
+ "note": "The six tutorials are not in: their speakers were not found.",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Samuel Kounev {Samuel Kounev Dblpkxsamuelkounev}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Capacity Efficiency in the Cloud",
+     "authors": [
+      "Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Simon Dobson {Simon Dobson Dblpdxsimonadobson}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Future of Technology Will Not Be Technological",
+     "authors": [
+      "Indranil Gupta {Indranil Gupta Dblpacxgbdf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [
+    "José A. B. Fortes {José A. B. Fortes Dblpjxjoseabfortes}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Software Engineering for ML/AI",
+     "authors": [
+      "Patrizio Pelliccione {Patrizio Pelliccione Dblppxpatriziopelliccione}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Industry talk",
+   "chairs": [
+    "Kirstie L. Bellman {Kirstie L. Bellman Dblpifxgajf}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "End-to-end orchestration automation in distributed cloud",
+     "authors": [
+      "Robert Szabo"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Industry Panel",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Towards the era of Autonomous Systems",
+     "authors": [
+      "Alessandro V. Papadopoulos {Alessandro V. Papadopoulos Dblpjcxjfjg} [moderator]",
+      "Azimeh Sefidcon {Azimeh Sefidcon Dblpbbfxeged}",
+      "Johan Tordsson {Johan Tordsson Dblpadxcfec}",
+      "Robert Birke {Robert Birke Dblpajxceji}",
+      "K. R. Jayaram {K. R. Jayaram Dblpcbxcjid}",
+      "Christian Grante {Christian Grante Dblpfcxdjdb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Cyber-physical systems",
+   "chairs": [
+    "Connor Imes {Connor Imes Dblpbfexebhe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "GreenRoute: A Generalizable Fuel-Saving Vehicular Navigation Service",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomic Computing Challenges in Fully Autonomous Precision Agriculture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Self-Improving Autonomic Systems for Antifragile Cyber Defence: Challenges and Opportunities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Workflow Variability for Autonomic IoT Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Resource management and cloud 1",
+   "chairs": [
+    "Asser N. Tantawi {Asser N. Tantawi Dblpfhxcbbg}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CoPPer: Soft Real-Time Application Performance Using Hardware Power Capping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Chisel: Reshaping Queries to Trim Latency in Key-Value Stores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quality-Elasticity: Improved Resource Utilization, Throughput, and Response Times Via Adjusting Output Quality to Current Operating Conditions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Power Consumption Estimation for Functions in Cloud Applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Internet of Things",
+   "chairs": [
+    "Betty H. C. Cheng {Betty H. C. Cheng Dblpjdxceea}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "EMU-IoT - A Virtual Internet of Things Lab",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Elastic Node: An Experimentation Platform for Hardware Accelerator Research in the Internet of Things",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Model Checking a Self-Adaptive Camera Network with Physical Disturbances",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Deep learning",
+   "chairs": [
+    "Geir Horn {Geir Horn Dblpdhxcjec}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Adaptively Accelerating Map-Reduce/Spark with GPUs: A Case Study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enhancing Learning-Enabled Software Systems to Address Environmental Uncertainty",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Speeding up Deep Learning with Transient Servers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Forecasting a Storm: Divining Optimal Configurations using Genetic Algorithms and Supervised Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Analytical methods",
+   "chairs": [
+    "Nikolas Herbst {Nikolas Herbst Dblpbdaxeaie}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Affine Scalarization of Two-Dimensional Utility Using the Pareto Front",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterizing Disk Health Degradation and Proactively Protecting Against Disk Failures for Reliable Storage Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomic Forecasting Method Selection: Examination and Ways Ahead",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Resource management and cloud 2",
+   "chairs": [
+    "Christopher Stewart {Christopher Stewart Dblpjjxbhji}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Capacity-Driven Scaling Schedules Derivation for Coordinated Elasticity of Containers and Virtual Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomic Cloud Placement of Mixed Workload: An Adaptive Bin Packing Algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Express-Lane Scheduling and Multithreading to Minimize the Tail Latency of Microservices",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterizing Service Level Objectives for Cloud Services: Realities and Myths",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpacxgbdf": "02/6135",
+  "Dblpadxcfec": "03/2542",
+  "Dblpajxceji": "09/2498",
+  "Dblpbbfxeged": "115/4643",
+  "Dblpbdaxeaie": "130/4084",
+  "Dblpbfexebhe": "154/4174",
+  "Dblpcbxcjid": "21/2983",
+  "Dblpdhxcjec": "37/2942",
+  "Dblpdxsimonadobson": "d/SimonADobson",
+  "Dblpfcxdjdb": "52/3931",
+  "Dblpfhxcbbg": "57/2116",
+  "Dblpifxgajf": "85/6095",
+  "Dblpjcxjfjg": "92/9596",
+  "Dblpjdxceea": "93/2440",
+  "Dblpjjxbhji": "99/1798",
+  "Dblpjxjoseabfortes": "j/JoseABFortes",
+  "Dblpkxsamuelkounev": "k/SamuelKounev",
+  "Dblpmxksmckinley": "m/KSMcKinley",
+  "Dblppxpatriziopelliccione": "p/PatrizioPelliccione"
+ }
+}

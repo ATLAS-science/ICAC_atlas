@@ -1,0 +1,30 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: icac                       # short id, lower case; ids of papers start with it ("icac2025:004")
+short: "ACSOS (ICAC)"          # ACSOS since 2020, ICAC until 2019
+name: "IEEE International Conference on Autonomic Computing and Self-Organizing Systems (International Conference on Autonomic Computing until 2019)"
+edition_word: conference       # "workshop" or "symposium" or "conference"
+repo: https://github.com/ZeboZebo702/ICAC_atlas
+site: https://zebozebo702.github.io/ICAC_atlas/
+intro: >-
+  Every circle is a person who wrote at least one paper at ICAC, the International Conference on Autonomic
+  Computing, or at ACSOS, the name of the conference since 2020: the meeting on computer systems that manage
+  themselves (they tune, repair, protect and organize themselves, with little help from people).
+  ICAC began in 2004 in New York. In 2020 it was joined with another conference, SASO (Self-Adaptive and
+  Self-Organizing Systems), and got the name ACSOS. The atlas counts the meetings of both names in one row:
+  ICAC 2004 is number 1, ACSOS 2026 is number 23.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are authors who wrote alone at the conference.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  The programmes (sessions, session chairs, keynotes, tutorials, panels) are in for every year. Not in yet: the
+  posters of 2012, 2014 and 2019 that were not printed in the proceedings, and the speakers of the tutorials
+  of 2019. The workshops held with the conference are atlases of their own (see the README of the repository).
+talks_note: >-
+  The keynotes, invited talks, tutorials and panels are shown with a label and
+  counted apart from the papers; turn them off with the box “talks, panels and session chairs”.
+  The short texts of the poster and demo sessions are counted as posters.

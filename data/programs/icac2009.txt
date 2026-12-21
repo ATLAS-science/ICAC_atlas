@@ -1,0 +1,60 @@
+# ICAC 2009
+# source: https://dblp.org/ (conf/icac/2009)
+#   (dblp XML dump https://dblp.org/xml/ of 2026-12-03, read 2026-12-21)
+# checked 2026-12-21 against OpenAlex (the records of the IEEE and ACM proceedings; 2013 and 2014 against the programme of USENIX): dblp lists every paper.
+# All papers of the proceedings, in the order of their first pages.
+# programme: https://web.archive.org/web/20091230071616/http://icac2009.acis.ufl.edu/program.shtm (read 2026-12-21)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 34 papers of the proceedings placed in their sessions, 8 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynote | Manish Parashar {Manish Parashar Dblppxmanishparashar}
+@keynote Autonomic business service management | Donald F. Ferguson {Donald F. Ferguson Dblpeaxdgbi}
+@session Autonomic Diagnosis and Resolution | Onn Shehory {Onn Shehory Dblpcaxbdia}
+Ranking the importance of alerts for problem determination in large computer systems | Guofei Jiang {Guofei Jiang Dblpehxeecc}; Haifeng Chen {Haifeng Chen Dblpaixfh}; Kenji Yoshihira {Kenji Yoshihira Dblpdixegh}; Akhilesh Saxena {Akhilesh Saxena Dblpejxbjhg}
+System monitoring with metric-correlation models: problems and solutions | Miao Jiang {Miao Jiang Dblpdgxcbbcyc}; Mohammad Ahmad Munawar {Mohammad Ahmad Munawar Dblpcdxcdif}; Thomas Reidemeister {Thomas Reidemeister Dblpjdxhaaj}; Paul A. S. Ward {Paul A. S. Ward Dblpcexehha}
+An adaptive feedback controller for SIP server memory overload protection | Yixin Diao {Yixin Diao Dblpeixghbj}; Xiaolei Hu {Xiaolei Hu Dblpejxhhga}; Asser N. Tantawi {Asser N. Tantawi Dblpfhxcbbg}; Haishan Wu {Haishan Wu Dblpbcxffb}
+Self-correlating predictive information tracking for large-scale production systems | Ying Zhao {Ying Zhao Dblpaaxeaij}; Yongmin Tan {Yongmin Tan Dblpgixhhgd}; Zhenhuan Gong {Zhenhuan Gong Dblpjexhhgd}; Xiaohui Gu {Xiaohui Gu Dblpffxgiei}; Mike Wamboldt {Mike Wamboldt Dblphbxhhga}
+@session Industry session | Brent A. Miller {Brent A. Miller Dblpggxefdi}; Michael Nunez
+@invited Industry session keynote | Emre Kiciman {Emre Kiciman Dblpijxbcgd}
+@talk An Industry Survey of Autonomic Infrastructure | Michael Nunez
+@session Poster Presentations | Brent A. Miller {Brent A. Miller Dblpggxefdi}; Michael Nunez
+Run-time correlation engine for system monitoring and testing | Viliam Holub {Viliam Holub Dblpgexeib}; Trevor Parsons {Trevor Parsons Dblpajxiie}; Patrick O'Sullivan {Patrick O'Sullivan Dblpcgxbjjf}; John Murphy {John Murphy Dblpihxegejyb}
+Resilient workload manager: taming bursty workload of scaling internet applications | Hui Zhang {Hui Zhang Dblpzxhuizhangaaac}; Guofei Jiang {Guofei Jiang Dblpehxeecc}; Kenji Yoshihira {Kenji Yoshihira Dblpdixegh}; Haifeng Chen {Haifeng Chen Dblpaixfh}; Akhilesh Saxena {Akhilesh Saxena Dblpejxbjhg}
+GreenCloud: A New Architecture for Green Data Center | Liang Liu; Hao Wang {Hao Wang Dblpwxhaowangycc}; Xue Liu {Xue Liu Dblpcahxhbaj}
+Self-tuning BPEL processes | Adina D. Mosincat {Adina D. Mosincat Dblpjhxebga}; Walter Binder {Walter Binder Dblpafxdgjf}
+Knowledge delivery mechanism for autonomic overlay network management | Dominic Jones {Dominic Jones Dblpcdxfcif}; John Keeney {John Keeney Dblpagxfahf}; David Lewis {David Lewis Dblpiaxgfjdyb}; Declan O'Sullivan {Declan O'Sullivan Dblpbgxfai}
+ParaDisE: parallel discovery engine for enterprise datacenters | Sandip Agarwala {Sandip Agarwala Dblpihxfjj}; Luis Angel D. Bathen {Luis Angel D. Bathen Dblpghxcdce}; Divyesh Jadav {Divyesh Jadav Dblphhxfeaa}; Ramani Routray {Ramani Routray Dblpcbxfiif}
+Identifying performance bottlenecks based on the local parameter tuning | Teruyoshi Zenmyo {Teruyoshi Zenmyo Dblpafxegea}
+A decentralized, architecture-based framework for self-growing applications | Ada Diaconescu {Ada Diaconescu Dblphfxbegb}; Philippe Lalanda {Philippe Lalanda Dblpdexefab}
+Self-management for neural dynamics in brain-like information processing | Benjamin Dittes {Benjamin Dittes Dblpidxheeg}; Alexander Rainer Tassilo Gepperth {Alexander Rainer Tassilo Gepperth Dblpafxbbbgg}; Antonello Ceravola {Antonello Ceravola Dblpjjxhje}; Jannik Fritsch {Jannik Fritsch Dblpdbxgfbb}; Christian Goerick {Christian Goerick Dblpdjxfdcj}
+Multi-perspective evaluation of self-healing systems using simple probabilistic models | Rean Griffith {Rean Griffith Dblpdcxgajb}; Gail E. Kaiser {Gail E. Kaiser Dblpkxgailekaiser}; Javier Alonso López {Javier Alonso López Dblpefxhhgc}
+Overlay self-organization for traffic reduction in multi-broker publish-subscribe systems | Elisabetta Di Nitto {Elisabetta Di Nitto Dblphgxegdf}; Daniel J. Dubois {Daniel J. Dubois Dblpgjxhhfj}; Raffaela Mirandola {Raffaela Mirandola Dblpiaxbjb}
+Using distributed w-learning for multi-policy optimization in decentralized autonomic systems | Ivana Dusparic {Ivana Dusparic Dblphhxhcd}; Vinny Cahill {Vinny Cahill Dblpcxvcahill}
+Threat-model-driven runtime adaptation and evaluation of intrusion detection system | Martin Rehák {Martin Rehák Dblphhxdid}; Eugen Staab {Eugen Staab Dblpggxgeb}; Volker Fusenig {Volker Fusenig Dblpabxegfh}; Jan Stiborek {Jan Stiborek Dblphdxhbbi}; Martin Grill {Martin Grill Dblpbhxcdf}; Karel Bartos {Karel Bartos Dblpjjxfdhh}; Michal Pechoucek {Michal Pechoucek Dblppxmichalpechoucek}; Thomas Engel {Thomas Engel Dblpexthomasengel}
+Model-driven architectural monitoring and adaptation for autonomic systems | Thomas Vogel {Thomas Vogel Dblpgdxffigyb}; Stefan Neumann {Stefan Neumann Dblpbjxdgjfyc}; Stephan Hildebrandt {Stephan Hildebrandt Dblpdcxhhga}; Holger Giese {Holger Giese Dblpbdxbdei}; Basil Becker {Basil Becker Dblpdfxgebh}
+Applying adaptation design patterns | Andres J. Ramirez {Andres J. Ramirez Dblpfaxdjfc}; Betty H. C. Cheng {Betty H. C. Cheng Dblpjdxceea}
+Out-of-band detection of boot-sequence termination events | Naama Parush {Naama Parush Dblpfcxhhge}; Dan Pelleg {Dan Pelleg Dblpdexddfb}; Muli Ben-Yehuda {Muli Ben-Yehuda Dblpcjxgjeg}; Paula Ta-Shma {Paula Ta-Shma Dblpdixbihh}
+Experiences with scheduling and mapping games for adaptive distributed systems: summary | Bin Lin {Bin Lin Dblpbbxbbigyc}; Peter A. Dinda {Peter A. Dinda Dblpjfxcaea}
+@session Keynote | Simon Dobson {Simon Dobson Dblpdxsimonadobson}
+@keynote Engineering autonomic systems | Joseph L. Hellerstein {Joseph L. Hellerstein Dblpdcxcefj}
+@session Advanced Self* Approaches | Omer F. Rana {Omer F. Rana Dblprxomerfrana}
+AdaptGuard: guarding adaptive systems from instability | Jin Heo {Jin Heo Dblphxjinheo}; Tarek F. Abdelzaher {Tarek F. Abdelzaher Dblpaxtarekfabdelzaher}
+Enabling the autonomic data center with a smart bare-metal server platform | Arzhan Kinzhalin {Arzhan Kinzhalin Dblpgjxhhge}; Rodolfo Kohn {Rodolfo Kohn Dblpiaxdidh}; David N. Lombard {David N. Lombard Dblpbhaxfdha}; Ricardo Morin {Ricardo Morin Dblpehxgjfd}
+Applying genetic algorithms to decision making in autonomic computing systems | Andres J. Ramirez {Andres J. Ramirez Dblpfaxdjfc}; David B. Knoester {David B. Knoester Dblpjjxgbef}; Betty H. C. Cheng {Betty H. C. Cheng Dblpjdxceea}; Philip K. McKinley {Philip K. McKinley Dblpmxphilipkmckinley}
+Elicitation and utilization of application-level utility functions | Paul deGrandis {Paul deGrandis Dblpgexhhaa}; Giuseppe Valetto {Giuseppe Valetto Dblpacxbgfb}
+@session Autonomics & Virtualization | Mazin S. Yousif {Mazin S. Yousif Dblphaxgehf}
+Self-adaptive and self-configured CPU resource provisioning for virtualized servers using Kalman filters | Evangelia Kalyvianaki {Evangelia Kalyvianaki Dblpfcxcghf}; Themistoklis Charalambous {Themistoklis Charalambous Dblpfixhbdi}; Steven Hand {Steven Hand Dblpgjxgefh}
+vManage: loosely coupled platform and virtualization management in data centers | Sanjay Kumar {Sanjay Kumar Dblpgfxejda}; Vanish Talwar {Vanish Talwar Dblpfjxdfba}; Vibhore Kumar {Vibhore Kumar Dblphixdjgd}; Parthasarathy Ranganathan {Parthasarathy Ranganathan Dblpbcxgiei}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+VCONF: a reinforcement learning approach to virtual machines auto-configuration | Jia Rao {Jia Rao Dblpdixgbi}; Xiangping Bu {Xiangping Bu Dblpehxheeg}; Cheng-Zhong Xu {Cheng-Zhong Xu Dblpbibxchgfyb}; Le Yi Wang {Le Yi Wang Dblpiixdbad}; Gang George Yin {Gang George Yin Dblpyxganggeorgeyin}
+@session Panel | 
+@panel Green Clouds: Power Consumption as a First Order Criterion? | Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan} [moderator]; Renato J. O. Figueiredo {Renato J. O. Figueiredo Dblphdxcefa} [moderator]; Jeffrey S. Chase {Jeffrey S. Chase Dblpcxjschase}; Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}; Hartmut Schmeck {Hartmut Schmeck Dblpsxhartmutschmeck}; Vanish Talwar {Vanish Talwar Dblpfjxdfba}; Eno Thereska {Eno Thereska Dblpeexfjdb}
+@session Keynote | Onn Shehory {Onn Shehory Dblpcaxbdia}
+@keynote Flexible behaviour regulation in agent based systems | Michael Luck {Michael Luck Dblpajxggeb}
+@session Self Configuration & Self Optimization | Jeffrey O. Kephart {Jeffrey O. Kephart Dblpbaxdcah}
+Injecting realistic burstiness to a traditional client-server benchmark | Ningfang Mi {Ningfang Mi Dblpadxehbi}; Giuliano Casale {Giuliano Casale Dblpbgxcdgf}; Ludmila Cherkasova {Ludmila Cherkasova Dblpiixebda}; Evgenia Smirni {Evgenia Smirni Dblpsxevgeniasmirni}
+Fast scalable optimization to configure service systems having cost and quality of service constraints | Jim Zhanwen Li {Jim Zhanwen Li Dblpcexbbj}; John W. Chinneck {John W. Chinneck Dblphixbjhe}; C. Murray Woodside {C. Murray Woodside Dblpwxcmurraywoodside}; Marin Litoiu {Marin Litoiu Dblpffxiih}
+Determining configuration parameter dependencies via analysis of configuration data from multi-tiered enterprise applications | Vinod Ramachandran {Vinod Ramachandran Dblpjixejga}; Manish Gupta {Manish Gupta Dblpgxmanishguptah}; Manish Sethi {Manish Sethi Dblpcjxfgi}; Soudip Roy Chowdhury {Soudip Roy Chowdhury Dblpacxhhgc}
+NAP: a building block for remediating performance bottlenecks via black box network analysis | Muli Ben-Yehuda {Muli Ben-Yehuda Dblpcjxgjeg}; David Breitgand {David Breitgand Dblpfjxedff}; Michael Factor {Michael Factor Dblpfxmichaelfactor}; Hillel Kolodner {Hillel Kolodner Dblpffxhbbi}; Valentin Kravtsov {Valentin Kravtsov Dblpjfxghad}; Dan Pelleg {Dan Pelleg Dblpdexddfb}
+@session Special Session on EU Autonomic Computing Projects | Simon Dobson {Simon Dobson Dblpdxsimonadobson}; Giuseppe Valetto {Giuseppe Valetto Dblpacxbgfb}
+@talk The NSF Center for Autonomic Computing | José A. B. Fortes {José A. B. Fortes Dblpjxjoseabfortes}
+@talk CASCADAS: Component-ware for Autonomic Situation-aware communications | Franco Zambonelli {Franco Zambonelli Dblpfexdbea}
+@talk Lero: Engineering Evolving Critical Systems | Mike Hinchey {Michael G. Hinchey Dblphxmichaelghinchey}
+@talk Shadows | Onn Shehory {Onn Shehory Dblpcaxbdia}
