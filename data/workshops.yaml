@@ -1,0 +1,32 @@
+# All meetings of the conference: ICAC (International Conference on Autonomic Computing) 2004-2019 and, since 2020,
+# ACSOS (IEEE International Conference on Autonomic Computing and Self-Organizing Systems), which was made by joining
+# ICAC with SASO (Self-Adaptive and Self-Organizing Systems, 2007-2019).
+# n runs on over the change of the name (n = year - 2003); ACSOS itself counts from 1 again (ACSOS 2020 = 1st).
+# Dates and places: the lists of past meetings of ICAC (dblp list, https://icac2019.cs.umu.se/past-conferences/) and of
+# ACSOS (https://conf.researchr.org/series/acsos).
+#
+# n, year, dates, place, web, program (file in data/programs/), checked (dates and place read on a page of the conference)
+
+- {n: 1, year: 2004, dates: "May 17-19, 2004", place: "New York, NY, USA (as ICAC 2004)", web: "https://dblp.org/db/conf/icac/", program: "icac2004.txt", checked: true}
+- {n: 2, year: 2005, dates: "June 13-16, 2005", place: "Seattle, WA, USA (as ICAC 2005)", web: "https://dblp.org/db/conf/icac/", program: "icac2005.txt", checked: true}
+- {n: 3, year: 2006, dates: "June 13-16, 2006", place: "Dublin, Ireland (as ICAC 2006)", web: "https://dblp.org/db/conf/icac/", program: "icac2006.txt", checked: true}
+- {n: 4, year: 2007, dates: "June 11-15, 2007", place: "Jacksonville, FL, USA (as ICAC 2007)", web: "https://dblp.org/db/conf/icac/", program: "icac2007.txt", checked: true}
+- {n: 5, year: 2008, dates: "June 2-6, 2008", place: "Chicago, IL, USA (as ICAC 2008)", web: "https://dblp.org/db/conf/icac/", program: "icac2008.txt", checked: true}
+- {n: 6, year: 2009, dates: "June 15-19, 2009", place: "Barcelona, Spain (as ICAC 2009)", web: "https://dblp.org/db/conf/icac/", program: "icac2009.txt", checked: true}
+- {n: 7, year: 2010, dates: "June 7-11, 2010", place: "Washington, DC, USA (as ICAC 2010)", web: "https://dblp.org/db/conf/icac/", program: "icac2010.txt", checked: true}
+- {n: 8, year: 2011, dates: "June 14-18, 2011", place: "Karlsruhe, Germany (as ICAC 2011)", web: "https://dblp.org/db/conf/icac/", program: "icac2011.txt", checked: true}
+- {n: 9, year: 2012, dates: "September 17-21, 2012", place: "San Jose, CA, USA (as ICAC 2012)", web: "https://dblp.org/db/conf/icac/", program: "icac2012.txt", checked: true}
+- {n: 10, year: 2013, dates: "June 26-28, 2013", place: "San Jose, CA, USA (as ICAC 2013)", web: "https://dblp.org/db/conf/icac/", program: "icac2013.txt", checked: true}
+- {n: 11, year: 2014, dates: "June 18-20, 2014", place: "Philadelphia, PA, USA (as ICAC 2014)", web: "https://dblp.org/db/conf/icac/", program: "icac2014.txt", checked: true}
+- {n: 12, year: 2015, dates: "July 7-10, 2015", place: "Grenoble, France (as ICAC 2015)", web: "https://dblp.org/db/conf/icac/", program: "icac2015.txt", checked: true}
+- {n: 13, year: 2016, dates: "July 18-22, 2016", place: "Würzburg, Germany (as ICAC 2016)", web: "https://dblp.org/db/conf/icac/", program: "icac2016.txt", checked: true}
+- {n: 14, year: 2017, dates: "July 17-21, 2017", place: "Columbus, OH, USA (as ICAC 2017)", web: "https://dblp.org/db/conf/icac/", program: "icac2017.txt", checked: true}
+- {n: 15, year: 2018, dates: "September 3-7, 2018", place: "Trento, Italy (as ICAC 2018)", web: "https://dblp.org/db/conf/icac/", program: "icac2018.txt", checked: true}
+- {n: 16, year: 2019, dates: "June 16-20, 2019", place: "Umeå, Sweden (as ICAC 2019)", web: "https://dblp.org/db/conf/icac/", program: "icac2019.txt", checked: false}
+- {n: 17, year: 2020, dates: "August 17-21, 2020", place: "online (planned in Washington, DC, USA) (as ACSOS 2020, the 1st under this name)", web: "https://2020.acsos.org/", program: "icac2020.txt", checked: true}
+- {n: 18, year: 2021, dates: "September 27 - October 1, 2021", place: "online (planned in Washington, DC, USA) (as ACSOS 2021, the 2nd under this name)", web: "https://2021.acsos.org/", program: "icac2021.txt", checked: true}
+- {n: 19, year: 2022, dates: "September 19-23, 2022", place: "online (as ACSOS 2022, the 3rd under this name)", web: "https://2022.acsos.org/", program: "icac2022.txt", checked: true}
+- {n: 20, year: 2023, dates: "September 25-29, 2023", place: "Toronto, Canada (as ACSOS 2023, the 4th under this name)", web: "https://2023.acsos.org/", program: "icac2023.txt", checked: true}
+- {n: 21, year: 2024, dates: "September 16-20, 2024", place: "Aarhus, Denmark (as ACSOS 2024, the 5th under this name)", web: "https://2024.acsos.org/", program: "icac2024.txt", checked: true}
+- {n: 22, year: 2025, dates: "September 29 - October 3, 2025", place: "Tokyo, Japan (as ACSOS 2025, the 6th under this name)", web: "https://2025.acsos.org/", program: "icac2025.txt", checked: true}
+- {n: 23, year: 2026, dates: "September 7-11, 2026", place: "Cesena, Italy (as ACSOS 2026, the 7th under this name)", web: "https://2026.acsos.org/", program: "icac2026.txt", checked: true}
