@@ -1,17 +1,17 @@
-person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:arnak-v-poghosyan-dblpbddxdhgf,Arnak V. Poghosyan,,2,0,0,0,2016,2017,2016 2017,2,2,high,one spelling of the name
-name:ashot-n-harutyunyan-dblphixcihb,Ashot N. Harutyunyan,,2,0,0,0,2016,2017,2016 2017,2,2,high,one spelling of the name
-name:naira-m-grigoryan-dblpcfxjccf,Naira M. Grigoryan,,2,0,0,0,2016,2017,2016 2017,2,2,high,one spelling of the name
-name:ciprian-craciun-dblpffxiebd,Ciprian Craciun,,1,0,0,0,2016,2016,2016,3,0,high,one spelling of the name
-name:daniel-pop-dblpiixfdab,Daniel Pop,,1,0,0,0,2016,2016,2016,3,0,high,one spelling of the name
-name:elisabetta-di-nitto-dblphgxegdf,Elisabetta Di Nitto,,1,0,0,0,2016,2016,2016,1,4,high,one spelling of the name
-name:emiliano-casalicchio-dblpbaxcedi,Emiliano Casalicchio,,1,0,0,0,2016,2016,2016,2,3,high,one spelling of the name
-name:gabriel-iuhasz-dblpbcaxbige,Gabriel Iuhasz,,1,0,0,0,2016,2016,2016,3,0,high,one spelling of the name
-name:gunnar-brataas-dblpehxfhcf,Gunnar Brataas,,1,0,0,0,2017,2017,2017,3,1,high,one spelling of the name
-name:jure-polutnik-dblpbbixcgcf,Jure Polutnik,,1,0,0,0,2017,2017,2017,3,1,high,one spelling of the name
-name:lars-lundberg-dblpfixdfg,Lars Lundberg,,1,0,0,0,2016,2016,2016,2,3,high,one spelling of the name
-name:luca-florio-dblpbghxhifb,Luca Florio,,1,0,0,0,2016,2016,2016,1,4,high,one spelling of the name
-name:nikolas-herbst-dblpbdaxeaie,Nikolas Herbst,,1,0,0,0,2017,2017,2017,3,1,high,one spelling of the name
-name:silviu-panica-dblpedxhgbg,Silviu Panica,,1,0,0,0,2016,2016,2016,3,0,high,one spelling of the name
-name:simon-ivansek-dblpbhjxighd,Simon Ivansek,,1,0,0,0,2017,2017,2017,3,1,high,one spelling of the name
-name:sogand-shirinbab-dblpbdixacga,Sogand Shirinbab,,1,0,0,0,2016,2016,2016,2,3,high,one spelling of the name
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:arnak-v-poghosyan-dblpbddxdhgf,Arnak V. Poghosyan,,2,0,0,0,0,0,0,2016,2017,2016 2017,2,2,high,one spelling of the name
+name:ashot-n-harutyunyan-dblphixcihb,Ashot N. Harutyunyan,,2,0,0,0,0,0,0,2016,2017,2016 2017,2,2,high,one spelling of the name
+name:naira-m-grigoryan-dblpcfxjccf,Naira M. Grigoryan,,2,0,0,0,0,0,0,2016,2017,2016 2017,2,2,high,one spelling of the name
+name:ciprian-craciun-dblpffxiebd,Ciprian Craciun,,1,0,0,0,0,0,0,2016,2016,2016,3,0,high,one spelling of the name
+name:daniel-pop-dblpiixfdab,Daniel Pop,,1,0,0,0,0,0,0,2016,2016,2016,3,0,high,one spelling of the name
+name:elisabetta-di-nitto-dblphgxegdf,Elisabetta Di Nitto,,1,0,0,0,0,0,0,2016,2016,2016,1,4,high,one spelling of the name
+name:emiliano-casalicchio-dblpbaxcedi,Emiliano Casalicchio,,1,0,0,0,0,0,0,2016,2016,2016,2,3,high,one spelling of the name
+name:gabriel-iuhasz-dblpbcaxbige,Gabriel Iuhasz,,1,0,0,0,0,0,0,2016,2016,2016,3,0,high,one spelling of the name
+name:gunnar-brataas-dblpehxfhcf,Gunnar Brataas,,1,0,0,0,0,0,0,2017,2017,2017,3,1,high,one spelling of the name
+name:jure-polutnik-dblpbbixcgcf,Jure Polutnik,,1,0,0,0,0,0,0,2017,2017,2017,3,1,high,one spelling of the name
+name:lars-lundberg-dblpfixdfg,Lars Lundberg,,1,0,0,0,0,0,0,2016,2016,2016,2,3,high,one spelling of the name
+name:luca-florio-dblpbghxhifb,Luca Florio,,1,0,0,0,0,0,0,2016,2016,2016,1,4,high,one spelling of the name
+name:nikolas-herbst-dblpbdaxeaie,Nikolas Herbst,,1,0,0,0,0,0,0,2017,2017,2017,3,1,high,one spelling of the name
+name:silviu-panica-dblpedxhgbg,Silviu Panica,,1,0,0,0,0,0,0,2016,2016,2016,3,0,high,one spelling of the name
+name:simon-ivansek-dblpbhjxighd,Simon Ivansek,,1,0,0,0,0,0,0,2017,2017,2017,3,1,high,one spelling of the name
+name:sogand-shirinbab-dblpbdixacga,Sogand Shirinbab,,1,0,0,0,0,0,0,2016,2016,2016,2,3,high,one spelling of the name

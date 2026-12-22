@@ -1,28 +1,28 @@
-person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:charles-loomis-dblpgfxcjha,Charles Loomis,,2,0,1,0,2009,2010,2009 2010,3,2,high,one spelling of the name
-name:cecile-germain-renaud-dblpgaxbhdc,Cécile Germain-Renaud,,2,0,0,0,2009,2010,2009 2010,3,2,high,one spelling of the name
-name:lorenza-saitta-dblpsxlorenzasaitta,Lorenza Saitta,,2,0,0,0,2009,2010,2009 2010,1,6,high,one spelling of the name
-name:lovro-ilijasic-dblpdbxhebe,Lovro Ilijašić,,2,0,0,0,2009,2010,2009 2010,1,6,high,one spelling of the name
-name:shantenu-jha-dblpfcxeeah,Shantenu Jha,,2,0,0,0,2009,2009,2009,3,3,high,one spelling of the name
-name:manish-parashar-dblppxmanishparashar,Manish Parashar,,1,0,1,0,2009,2009,2009,2,3,high,one spelling of the name
-name:balazs-kegl-dblpkxbalazskegl,Balázs Kégl,,1,0,0,0,2009,2009,2009,3,2,high,one spelling of the name
-name:ceriel-jacobs-dblphdxgabj,Ceriel Jacobs,,1,0,0,0,2009,2009,2009,1,5,high,one spelling of the name
-name:chuen-teck-mark-ching,Chuen Teck Mark Ching,,1,0,0,0,2010,2010,2010,4,1,high,one spelling of the name
-name:david-manset-dblpjhxgdej,David Manset,,1,0,0,0,2010,2010,2010,4,0,high,one spelling of the name
-name:dejan-music-dblpcgxhceh,Dejan Music,,1,0,0,0,2009,2009,2009,2,4,high,one spelling of the name
-name:filip-krikava-dblpafxbafii,Filip Křikava,,1,0,0,0,2010,2010,2010,4,0,high,one spelling of the name
-name:ivona-brandic-dblphbxcbdg,Ivona Brandic,,1,0,0,0,2009,2009,2009,2,4,high,one spelling of the name
-name:johan-montagnat-dblpgexffjf,Johan Montagnat,,1,0,0,0,2010,2010,2010,4,0,high,one spelling of the name
-name:julien-perez-dblpjbxfjdb,Julien Perez,,1,0,0,0,2009,2009,2009,3,2,high,one spelling of the name
-name:mireille-blay-fornarino-dblpbxmireilleblayfornarino,Mireille Blay-Fornarino,,1,0,0,0,2010,2010,2010,4,0,high,one spelling of the name
-name:omer-rana-dblprxomerfrana,Omer Rana,,1,0,0,0,2009,2009,2009,2,3,high,one spelling of the name
-name:pascal-calvat-dblpgbxedce,Pascal Calvat,,1,0,0,0,2010,2010,2010,4,1,high,one spelling of the name
-name:philippe-collet-dblpiexbjgh,Philippe Collet,,1,0,0,0,2010,2010,2010,4,0,high,one spelling of the name
-name:schahram-dustdar-dblpdxsdustdar,Schahram Dustdar,,1,0,0,0,2009,2009,2009,2,4,high,one spelling of the name
-name:sorina-camarasu-pop-dblphjxicdj,Sorina Camarasu-Pop,,1,0,0,0,2010,2010,2010,4,1,high,one spelling of the name
-name:tristan-glatard-dblpjgxefbd,Tristan Glatard,,1,0,0,0,2010,2010,2010,4,1,high,one spelling of the name
-name:wen-jun-tan-dblpbbhxgjih,Wen-Jun Tan,,1,0,0,0,2010,2010,2010,4,1,high,one spelling of the name
-name:wico-mulder-dblpdaxbaji,Wico Mulder,,1,0,0,0,2009,2009,2009,1,5,high,one spelling of the name
-name:yaakoub-el-khamra-dblpagxbjce,Yaakoub El-Khamra,,1,0,0,0,2009,2009,2009,1,3,high,one spelling of the name
-name:bob-jones-dblpfaxgebf,Bob Jones,,0,0,1,0,2009,2009,2009,0,-1,medium,"speaker or session chair only, known by name"
-name:leandro-navarro-dblpnxlnavarrom,Leandro Navarro,,0,0,1,0,2009,2009,2009,0,-1,medium,"speaker or session chair only, known by name"
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:charles-loomis-dblpgfxcjha,Charles Loomis,,2,0,0,0,0,1,0,2009,2010,2009 2010,3,2,high,one spelling of the name
+name:cecile-germain-renaud-dblpgaxbhdc,Cécile Germain-Renaud,,2,0,0,0,0,0,0,2009,2010,2009 2010,3,2,high,one spelling of the name
+name:lorenza-saitta-dblpsxlorenzasaitta,Lorenza Saitta,,2,0,0,0,0,0,0,2009,2010,2009 2010,1,6,high,one spelling of the name
+name:lovro-ilijasic-dblpdbxhebe,Lovro Ilijašić,,2,0,0,0,0,0,0,2009,2010,2009 2010,1,6,high,one spelling of the name
+name:shantenu-jha-dblpfcxeeah,Shantenu Jha,,2,0,0,0,0,0,0,2009,2009,2009,3,3,high,one spelling of the name
+name:manish-parashar-dblppxmanishparashar,Manish Parashar,,1,0,0,0,0,1,0,2009,2009,2009,2,3,high,one spelling of the name
+name:balazs-kegl-dblpkxbalazskegl,Balázs Kégl,,1,0,0,0,0,0,0,2009,2009,2009,3,2,high,one spelling of the name
+name:ceriel-jacobs-dblphdxgabj,Ceriel Jacobs,,1,0,0,0,0,0,0,2009,2009,2009,1,5,high,one spelling of the name
+name:chuen-teck-mark-ching,Chuen Teck Mark Ching,,1,0,0,0,0,0,0,2010,2010,2010,4,1,high,one spelling of the name
+name:david-manset-dblpjhxgdej,David Manset,,1,0,0,0,0,0,0,2010,2010,2010,4,0,high,one spelling of the name
+name:dejan-music-dblpcgxhceh,Dejan Music,,1,0,0,0,0,0,0,2009,2009,2009,2,4,high,one spelling of the name
+name:filip-krikava-dblpafxbafii,Filip Křikava,,1,0,0,0,0,0,0,2010,2010,2010,4,0,high,one spelling of the name
+name:ivona-brandic-dblphbxcbdg,Ivona Brandic,,1,0,0,0,0,0,0,2009,2009,2009,2,4,high,one spelling of the name
+name:johan-montagnat-dblpgexffjf,Johan Montagnat,,1,0,0,0,0,0,0,2010,2010,2010,4,0,high,one spelling of the name
+name:julien-perez-dblpjbxfjdb,Julien Perez,,1,0,0,0,0,0,0,2009,2009,2009,3,2,high,one spelling of the name
+name:mireille-blay-fornarino-dblpbxmireilleblayfornarino,Mireille Blay-Fornarino,,1,0,0,0,0,0,0,2010,2010,2010,4,0,high,one spelling of the name
+name:omer-rana-dblprxomerfrana,Omer Rana,,1,0,0,0,0,0,0,2009,2009,2009,2,3,high,one spelling of the name
+name:pascal-calvat-dblpgbxedce,Pascal Calvat,,1,0,0,0,0,0,0,2010,2010,2010,4,1,high,one spelling of the name
+name:philippe-collet-dblpiexbjgh,Philippe Collet,,1,0,0,0,0,0,0,2010,2010,2010,4,0,high,one spelling of the name
+name:schahram-dustdar-dblpdxsdustdar,Schahram Dustdar,,1,0,0,0,0,0,0,2009,2009,2009,2,4,high,one spelling of the name
+name:sorina-camarasu-pop-dblphjxicdj,Sorina Camarasu-Pop,,1,0,0,0,0,0,0,2010,2010,2010,4,1,high,one spelling of the name
+name:tristan-glatard-dblpjgxefbd,Tristan Glatard,,1,0,0,0,0,0,0,2010,2010,2010,4,1,high,one spelling of the name
+name:wen-jun-tan-dblpbbhxgjih,Wen-Jun Tan,,1,0,0,0,0,0,0,2010,2010,2010,4,1,high,one spelling of the name
+name:wico-mulder-dblpdaxbaji,Wico Mulder,,1,0,0,0,0,0,0,2009,2009,2009,1,5,high,one spelling of the name
+name:yaakoub-el-khamra-dblpagxbjce,Yaakoub El-Khamra,,1,0,0,0,0,0,0,2009,2009,2009,1,3,high,one spelling of the name
+name:bob-jones-dblpfaxgebf,Bob Jones,,0,0,0,0,0,1,0,2009,2009,2009,0,-1,medium,"speaker or session chair only, known by name"
+name:leandro-navarro-dblpnxlnavarrom,Leandro Navarro,,0,0,0,0,0,1,0,2009,2009,2009,0,-1,medium,"speaker or session chair only, known by name"

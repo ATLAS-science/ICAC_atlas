@@ -29,7 +29,9 @@ The exact numbers of the current build are in [`data/stats.json`](data/stats.jso
 
 - **Papers**: the papers of the proceedings, also the short papers, and, for ACSOS, the vision, artifact and
   doctoral symposium papers of the companion book.
-- **Posters**: the short texts of the poster and demo sessions are counted as **posters**, apart from the papers.
+- **Posters**: the short texts of the poster and demo sessions are counted as **posters**, apart from the papers;
+  a text that calls itself a demo is counted as a **demonstration**.
+- **Industry papers**: the papers of the industry sessions (ICAC 2010) and of "ACSOS in Practice" are counted apart.
 - **Talks**: keynotes, invited talks, tutorials, panels and the talks of "ACSOS In Practice" are shown with a
   label and counted apart from the papers.
 - **Workshops**: the books of 2015-2017 and the companion books of ACSOS also hold the workshops held with the

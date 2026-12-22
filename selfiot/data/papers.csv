@@ -1,13 +1,13 @@
-edition,year,kind,title,people,session,programme
-1,2012,paper,Dynamic trust management for internet of things applications,Fenye Bao; Ing-Ray Chen,,selfiot2012.txt
-1,2012,paper,Mining network relationships in the internet of things,Pat Doody; Andrew Shields,,selfiot2012.txt
-1,2012,paper,Activity duration analysis for context-aware services using foursquare check-ins,Joan Melià-Seguí; Rui Zhang; Eugene Bart; Bob Price; Oliver Brdiczka,,selfiot2012.txt
-1,2012,paper,Autonomic pervasive applications driven by abstract specifications,Ozan Günalp; Levent Gürgen; Vincent Lestideau; Philippe Lalanda,,selfiot2012.txt
-1,2012,paper,Autonomic computing system for self-management of machine-to-machine networks,Mahdi Ben Alaya; Salma Matoussi; Thierry Monteil; Khalil Drira,,selfiot2012.txt
-1,2012,paper,A distributed model for approximate service provisioning in internet of things,Chayan Sarkar; Vijay S. Rao; R. Venkatesha Prasad; Abdur Rahim; Ignas Niemegeers,,selfiot2012.txt
-3,2015,paper,Constructing Execution and Life-Cycle Models for Smart City Services with Self-Aware IoT,Masahide Nakamura; Lydie du Bousquet,,selfiot2015.txt
-3,2015,paper,A Self-Healing Framework for Online Sensor Data,Tuan Anh Nguyen; Marco Aiello; Takuro Yonezawa; Kenji Tei,,selfiot2015.txt
-3,2015,paper,iKaaS Data Modeling: A Data Model for Community Services and Environment Monitoring in Smart City,Kazuo Hashimoto; Keiji Yamada; Kenichi Tabata; Michio Oda; Takuo Suganuma; Abdur Rahim Biswas; Panagiotis Vlacheas; Vera Stavroulaki; Dimitris Kelaidonis; Andreas Georgakopoulos,,selfiot2015.txt
-3,2015,paper,Responsible Objects: Towards Self-Healing Internet of Things Applications,Rafael Angarita,,selfiot2015.txt
-3,2015,paper,Secure OM2M Service Platform,Sabrina Sicari; Alessandra Rizzardi; Alberto Coen-Porisini; Luigi Alfredo Grieco; Thierry Monteil,,selfiot2015.txt
-3,2015,paper,Design and Implementation of Data Management Scheme to Enable Efficient Analysis of Sensing Data,Yuichi Hashi; Kazuyoshi Matsumoto; Yoshinori Seki; Masahiro Hiji; Toru Abe; Takuo Suganuma,,selfiot2015.txt
+edition,year,kind,title,people,session,track,programme
+1,2012,paper,Dynamic trust management for internet of things applications,Fenye Bao; Ing-Ray Chen,,,selfiot2012.txt
+1,2012,paper,Mining network relationships in the internet of things,Pat Doody; Andrew Shields,,,selfiot2012.txt
+1,2012,paper,Activity duration analysis for context-aware services using foursquare check-ins,Joan Melià-Seguí; Rui Zhang; Eugene Bart; Bob Price; Oliver Brdiczka,,,selfiot2012.txt
+1,2012,paper,Autonomic pervasive applications driven by abstract specifications,Ozan Günalp; Levent Gürgen; Vincent Lestideau; Philippe Lalanda,,,selfiot2012.txt
+1,2012,paper,Autonomic computing system for self-management of machine-to-machine networks,Mahdi Ben Alaya; Salma Matoussi; Thierry Monteil; Khalil Drira,,,selfiot2012.txt
+1,2012,paper,A distributed model for approximate service provisioning in internet of things,Chayan Sarkar; Vijay S. Rao; R. Venkatesha Prasad; Abdur Rahim; Ignas Niemegeers,,,selfiot2012.txt
+3,2015,paper,Constructing Execution and Life-Cycle Models for Smart City Services with Self-Aware IoT,Masahide Nakamura; Lydie du Bousquet,,,selfiot2015.txt
+3,2015,paper,A Self-Healing Framework for Online Sensor Data,Tuan Anh Nguyen; Marco Aiello; Takuro Yonezawa; Kenji Tei,,,selfiot2015.txt
+3,2015,paper,iKaaS Data Modeling: A Data Model for Community Services and Environment Monitoring in Smart City,Kazuo Hashimoto; Keiji Yamada; Kenichi Tabata; Michio Oda; Takuo Suganuma; Abdur Rahim Biswas; Panagiotis Vlacheas; Vera Stavroulaki; Dimitris Kelaidonis; Andreas Georgakopoulos,,,selfiot2015.txt
+3,2015,paper,Responsible Objects: Towards Self-Healing Internet of Things Applications,Rafael Angarita,,,selfiot2015.txt
+3,2015,paper,Secure OM2M Service Platform,Sabrina Sicari; Alessandra Rizzardi; Alberto Coen-Porisini; Luigi Alfredo Grieco; Thierry Monteil,,,selfiot2015.txt
+3,2015,paper,Design and Implementation of Data Management Scheme to Enable Efficient Analysis of Sensing Data,Yuichi Hashi; Kazuyoshi Matsumoto; Yoshinori Seki; Masahiro Hiji; Toru Abe; Takuo Suganuma,,,selfiot2015.txt

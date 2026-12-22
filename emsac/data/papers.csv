@@ -1,4 +1,4 @@
-edition,year,kind,title,people,session,programme
-1,2019,paper,Performance Evaluation for Self-Healing Systems: Current Practice & Open Issues,Sona Ghahremani; Holger Giese,,emsac2019.txt
-1,2019,paper,Systematic Search for Optimal Resource Configurations of Distributed Applications,André Bauer; Simon Eismann; Johannes Grohmann; Nikolas Herbst; Samuel Kounev,,emsac2019.txt
-1,2019,paper,"From ""Normal"" to ""Abnormal"": A Concept for Determining Expected Self-Adaptation Behaviour",Sven Tomforde,,emsac2019.txt
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Performance Evaluation for Self-Healing Systems: Current Practice & Open Issues,Sona Ghahremani; Holger Giese,,,emsac2019.txt
+1,2019,paper,Systematic Search for Optimal Resource Configurations of Distributed Applications,André Bauer; Simon Eismann; Johannes Grohmann; Nikolas Herbst; Samuel Kounev,,,emsac2019.txt
+1,2019,paper,"From ""Normal"" to ""Abnormal"": A Concept for Determining Expected Self-Adaptation Behaviour",Sven Tomforde,,,emsac2019.txt

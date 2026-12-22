@@ -1,3 +1,3 @@
-edition,year,kind,title,people,session,programme
-1,2025,paper,Towards First-Class Human Involvement in Digital Twin-Enabled Socio-Cyber-Physical Systems,Javier Cámara; Lola Burgueño,,dat2025.txt
-1,2025,paper,Towards Autonomous Food Processing Using Interpretable Digital Twins,Daniel Einsiedel; Florian Kaltenecker; Elia Henrichs; Christian Krupitzer,,dat2025.txt
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Towards First-Class Human Involvement in Digital Twin-Enabled Socio-Cyber-Physical Systems,Javier Cámara; Lola Burgueño,,,dat2025.txt
+1,2025,paper,Towards Autonomous Food Processing Using Interpretable Digital Twins,Daniel Einsiedel; Florian Kaltenecker; Elia Henrichs; Christian Krupitzer,,,dat2025.txt

@@ -1,9 +1,9 @@
-edition,year,kind,title,people,session,programme
-1,2012,paper,Optimizing VM placement for HPC in the cloud,Abhishek Gupta; Dejan Milojicic; Laxmikant V. Kalé,,fedclouds2012.txt
-1,2012,paper,Virtualizing HPC applications using modern hypervisors,Alexander Kudryavtsev; Vladimir Koshelev; Boris Pavlovic; Arutyun Avetisyan,,fedclouds2012.txt
-1,2012,paper,GENICloud and transcloud,Andy Bavier; Yvonne Coady; Tony Mack; Chris Matthews; Joe Mambretti; Rick McGeer; Paul Mueller; Alex Snoeren; Marco Yuen,,fedclouds2012.txt
-1,2012,paper,A mechanism to measure quality-of-service in a federated cloud environment,Shoumen Bardhan; Dejan Milojicic,,fedclouds2012.txt
-1,2012,paper,Design of an accounting and metric-based cloud-shifting and cloud-seeding framework for federated clouds and bare-metal environments,Gregor von Laszewski; Hyungro Lee; Javier Diaz; Fugang Wang; Koji Tanaka; Shubhada Karavinkoppa; Geoffrey C. Fox; Tom Furlani,,fedclouds2012.txt
-1,2012,paper,Infrastructure outsourcing in multi-cloud environment,Kate Keahey; Patrick Armstrong; John Bresnahan; David LaBissoniere; Pierre Riteau,,fedclouds2012.txt
-1,2012,paper,Network-aware scheduling of mapreduce framework on distributed clusters over high speed networks,Praveenkumar Kondikoppa; Chui-Hui Chiu; Cheng Cui; Lin Xue; Seung-Jong Park,,fedclouds2012.txt
-1,2012,paper,Federated cloud-based big data platform in telecommunications,Chao Deng; Ling Qian; Meng Xu; Yujian Du; Zhiguo Luo; Shaoling Sun,,fedclouds2012.txt
+edition,year,kind,title,people,session,track,programme
+1,2012,paper,Optimizing VM placement for HPC in the cloud,Abhishek Gupta; Dejan Milojicic; Laxmikant V. Kalé,,,fedclouds2012.txt
+1,2012,paper,Virtualizing HPC applications using modern hypervisors,Alexander Kudryavtsev; Vladimir Koshelev; Boris Pavlovic; Arutyun Avetisyan,,,fedclouds2012.txt
+1,2012,paper,GENICloud and transcloud,Andy Bavier; Yvonne Coady; Tony Mack; Chris Matthews; Joe Mambretti; Rick McGeer; Paul Mueller; Alex Snoeren; Marco Yuen,,,fedclouds2012.txt
+1,2012,paper,A mechanism to measure quality-of-service in a federated cloud environment,Shoumen Bardhan; Dejan Milojicic,,,fedclouds2012.txt
+1,2012,paper,Design of an accounting and metric-based cloud-shifting and cloud-seeding framework for federated clouds and bare-metal environments,Gregor von Laszewski; Hyungro Lee; Javier Diaz; Fugang Wang; Koji Tanaka; Shubhada Karavinkoppa; Geoffrey C. Fox; Tom Furlani,,,fedclouds2012.txt
+1,2012,paper,Infrastructure outsourcing in multi-cloud environment,Kate Keahey; Patrick Armstrong; John Bresnahan; David LaBissoniere; Pierre Riteau,,,fedclouds2012.txt
+1,2012,paper,Network-aware scheduling of mapreduce framework on distributed clusters over high speed networks,Praveenkumar Kondikoppa; Chui-Hui Chiu; Cheng Cui; Lin Xue; Seung-Jong Park,,,fedclouds2012.txt
+1,2012,paper,Federated cloud-based big data platform in telecommunications,Chao Deng; Ling Qian; Meng Xu; Yujian Du; Zhiguo Luo; Shaoling Sun,,,fedclouds2012.txt
