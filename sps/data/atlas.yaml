@@ -5,8 +5,8 @@ id: sps
 short: "SPS"
 name: "International Workshop on Self-Protecting Systems"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/ICAC_atlas
-site: https://zebozebo702.github.io/ICAC_atlas/sps/
+repo: https://github.com/ATLAS-science/ICAC_atlas
+site: https://atlas-science.github.io/ICAC_atlas/sps/
 intro: >-
   Every circle is a person who gave a paper or a talk at SPS, the International Workshop on Self-Protecting Systems:
   a workshop on computer systems that protect themselves against attacks.

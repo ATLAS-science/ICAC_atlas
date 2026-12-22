@@ -5,8 +5,8 @@ id: sasso
 short: "SaSSO"
 name: "International Workshop on Sustainable and Scalable Self-Organisation"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/ICAC_atlas
-site: https://zebozebo702.github.io/ICAC_atlas/sasso/
+repo: https://github.com/ATLAS-science/ICAC_atlas
+site: https://atlas-science.github.io/ICAC_atlas/sasso/
 intro: >-
   Every circle is a person who gave a paper or a talk at SaSSO, the International Workshop on Sustainable and Scalable Self-Organisation:
   a workshop on self-organisation that saves resources and still works when the system grows.

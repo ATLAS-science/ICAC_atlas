@@ -5,8 +5,8 @@ id: fedclouds
 short: "FederatedClouds"
 name: "Workshop on Cloud Services, Federation, and the 8th Open Cirrus Summit"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/ICAC_atlas
-site: https://zebozebo702.github.io/ICAC_atlas/fedclouds/
+repo: https://github.com/ATLAS-science/ICAC_atlas
+site: https://atlas-science.github.io/ICAC_atlas/fedclouds/
 intro: >-
   Every circle is a person who gave a paper or a talk at FederatedClouds, the Workshop on Cloud Services, Federation, and the 8th Open Cirrus Summit:
   a one-time workshop on joining the clouds of several owners.

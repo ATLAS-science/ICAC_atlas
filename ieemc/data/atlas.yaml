@@ -5,8 +5,8 @@ id: ieemc
 short: "IEEMC"
 name: "Workshop on E-Energy Market Challenge"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/ICAC_atlas
-site: https://zebozebo702.github.io/ICAC_atlas/ieemc/
+repo: https://github.com/ATLAS-science/ICAC_atlas
+site: https://atlas-science.github.io/ICAC_atlas/ieemc/
 intro: >-
   Every circle is a person who gave a paper or a talk at IEEMC, the Workshop on E-Energy Market Challenge:
   a one-time workshop on electricity markets run by software agents.

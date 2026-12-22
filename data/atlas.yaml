@@ -4,8 +4,8 @@ id: icac                       # short id, lower case; ids of papers start with 
 short: "ACSOS (ICAC)"          # ACSOS since 2020, ICAC until 2019
 name: "IEEE International Conference on Autonomic Computing and Self-Organizing Systems (International Conference on Autonomic Computing until 2019)"
 edition_word: conference       # "workshop" or "symposium" or "conference"
-repo: https://github.com/ZeboZebo702/ICAC_atlas
-site: https://zebozebo702.github.io/ICAC_atlas/
+repo: https://github.com/ATLAS-science/ICAC_atlas
+site: https://atlas-science.github.io/ICAC_atlas/
 intro: >-
   Every circle is a person who wrote at least one paper at ICAC, the International Conference on Autonomic
   Computing, or at ACSOS, the name of the conference since 2020: the meeting on computer systems that manage

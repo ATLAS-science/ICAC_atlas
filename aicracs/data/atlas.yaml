@@ -5,8 +5,8 @@ id: aicracs
 short: "AICR-ACS"
 name: "International Workshop on AI-Driven Cyber-Resilience for Autonomous Cyber-Physical Systems"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/ICAC_atlas
-site: https://zebozebo702.github.io/ICAC_atlas/aicracs/
+repo: https://github.com/ATLAS-science/ICAC_atlas
+site: https://atlas-science.github.io/ICAC_atlas/aicracs/
 intro: >-
   Every circle is a person who gave a paper or a talk at AICR-ACS, the International Workshop on AI-Driven Cyber-Resilience for Autonomous Cyber-Physical Systems:
   a workshop on artificial intelligence that helps machines controlled by computers (power grids, robots) to survive attacks and failures.

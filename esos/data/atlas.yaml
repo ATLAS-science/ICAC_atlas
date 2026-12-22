@@ -5,8 +5,8 @@ id: esos
 short: "ESOS"
 name: "Workshop on Embedded Self-Organizing Systems"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/ICAC_atlas
-site: https://zebozebo702.github.io/ICAC_atlas/esos/
+repo: https://github.com/ATLAS-science/ICAC_atlas
+site: https://atlas-science.github.io/ICAC_atlas/esos/
 intro: >-
   Every circle is a person who gave a paper or a talk at ESOS, the Workshop on Embedded Self-Organizing Systems:
   a one-time workshop on small built-in computers that organize themselves.

@@ -5,8 +5,8 @@ id: oc
 short: "OC"
 name: "Workshop on Organic Computing"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/ICAC_atlas
-site: https://zebozebo702.github.io/ICAC_atlas/oc/
+repo: https://github.com/ATLAS-science/ICAC_atlas
+site: https://atlas-science.github.io/ICAC_atlas/oc/
 intro: >-
   Every circle is a person who gave a paper or a talk at OC, the Workshop on Organic Computing:
   a one-time workshop on organic computing: technical systems that organize themselves like living beings.

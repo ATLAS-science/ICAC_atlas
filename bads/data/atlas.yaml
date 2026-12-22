@@ -5,8 +5,8 @@ id: bads
 short: "BADS"
 name: "Workshop on Bio-Inspired Algorithms for Distributed Systems"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/ICAC_atlas
-site: https://zebozebo702.github.io/ICAC_atlas/bads/
+repo: https://github.com/ATLAS-science/ICAC_atlas
+site: https://atlas-science.github.io/ICAC_atlas/bads/
 intro: >-
   Every circle is a person who gave a paper or a talk at BADS, the Workshop on Bio-Inspired Algorithms for Distributed Systems:
   a workshop on algorithms that copy nature (ants, evolution, swarms) to run large distributed computer systems.

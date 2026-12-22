@@ -5,8 +5,8 @@ id: gmac
 short: "GMAC"
 name: "Workshop on Grids Meets Autonomic Computing"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/ICAC_atlas
-site: https://zebozebo702.github.io/ICAC_atlas/gmac/
+repo: https://github.com/ATLAS-science/ICAC_atlas
+site: https://atlas-science.github.io/ICAC_atlas/gmac/
 intro: >-
   Every circle is a person who gave a paper or a talk at GMAC, the Workshop on Grids Meets Autonomic Computing:
   a workshop on self-managing computing grids (many computers of many owners joined into one).

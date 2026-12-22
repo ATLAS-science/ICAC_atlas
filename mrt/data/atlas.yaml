@@ -5,8 +5,8 @@ id: mrt
 short: "MRT-ICAC"
 name: "International Workshop on Models@run.time for Self-Aware Computing Systems"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/ICAC_atlas
-site: https://zebozebo702.github.io/ICAC_atlas/mrt/
+repo: https://github.com/ATLAS-science/ICAC_atlas
+site: https://atlas-science.github.io/ICAC_atlas/mrt/
 intro: >-
   Every circle is a person who gave a paper or a talk at MRT-ICAC, the International Workshop on Models@run.time for Self-Aware Computing Systems:
   a workshop on systems that keep a model of themselves while they run and use it to decide what to change.

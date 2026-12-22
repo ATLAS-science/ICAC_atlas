@@ -1,6 +1,6 @@
 # ACSOS (ICAC) Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/ICAC_atlas/**
+**Open the atlas: https://atlas-science.github.io/ICAC_atlas/**
 
 A map of the people of **ICAC, the International Conference on Autonomic Computing**, called **ACSOS, the IEEE
 International Conference on Autonomic Computing and Self-Organizing Systems**, since 2020: the meeting on
@@ -71,27 +71,27 @@ atlases of their own in other repositories.
 
 | Workshop | Full name | Years | Folder |
 |---|---|---|---|
-| [ACDC](https://zebozebo702.github.io/ICAC_atlas/acdc/) | Workshop on Automated Control for Datacenters and Clouds | 2009 | [`acdc/`](acdc/) |
-| [BADS](https://zebozebo702.github.io/ICAC_atlas/bads/) | Workshop on Bio-Inspired Algorithms for Distributed Systems | 2009, 2010, 2011 | [`bads/`](bads/) |
-| [GMAC](https://zebozebo702.github.io/ICAC_atlas/gmac/) | Workshop on Grids Meets Autonomic Computing | 2009, 2010 | [`gmac/`](gmac/) |
-| [ACE](https://zebozebo702.github.io/ICAC_atlas/ace/) | Workshop on Autonomic Computing in Economics | 2011 | [`ace/`](ace/) |
-| [IEEMC](https://zebozebo702.github.io/ICAC_atlas/ieemc/) | Workshop on E-Energy Market Challenge | 2011 | [`ieemc/`](ieemc/) |
-| [OC](https://zebozebo702.github.io/ICAC_atlas/oc/) | Workshop on Organic Computing | 2011 | [`oc/`](oc/) |
-| [FederatedClouds](https://zebozebo702.github.io/ICAC_atlas/fedclouds/) | Workshop on Cloud Services, Federation, and the 8th Open Cirrus Summit | 2012 | [`fedclouds/`](fedclouds/) |
-| [MBDS](https://zebozebo702.github.io/ICAC_atlas/mbds/) | Workshop on Management of Big Data Systems | 2012, 2013 | [`mbds/`](mbds/) |
-| [Self-IoT](https://zebozebo702.github.io/ICAC_atlas/selfiot/) | International Workshop on Self-Aware Internet of Things | 2012, 2013, 2015 | [`selfiot/`](selfiot/) |
-| [ESOS](https://zebozebo702.github.io/ICAC_atlas/esos/) | Workshop on Embedded Self-Organizing Systems | 2013 | [`esos/`](esos/) |
-| [DAS](https://zebozebo702.github.io/ICAC_atlas/das/) | Workshop on Distributed Adaptive Systems | 2015, 2016 | [`das/`](das/) |
-| [MRT-ICAC](https://zebozebo702.github.io/ICAC_atlas/mrt/) | International Workshop on Models@run.time for Self-Aware Computing Systems | 2016, 2017 | [`mrt/`](mrt/) |
-| [SOSeMC](https://zebozebo702.github.io/ICAC_atlas/sosemc/) | Workshop on Self-Organizing Self-Managing Clouds | 2016, 2017 | [`sosemc/`](sosemc/) |
-| [SeAC (MRT-SeAC)](https://zebozebo702.github.io/ICAC_atlas/seac/) | Workshop on Self-Aware Computing | 2017, 2018, 2019, 2020, 2021 | [`seac/`](seac/) |
-| [EMSAC](https://zebozebo702.github.io/ICAC_atlas/emsac/) | Workshop on Evaluations and Measurements in Self-Aware Computing Systems | 2019 | [`emsac/`](emsac/) |
-| [SPS](https://zebozebo702.github.io/ICAC_atlas/sps/) | International Workshop on Self-Protecting Systems | 2019, 2020, 2021, 2022 | [`sps/`](sps/) |
-| [AI4AS](https://zebozebo702.github.io/ICAC_atlas/ai4as/) | International Workshop on Artificial Intelligence for Autonomous Computing Systems | 2023, 2024, 2025, 2026 | [`ai4as/`](ai4as/) |
-| [ASMECC](https://zebozebo702.github.io/ICAC_atlas/asmecc/) | Workshop on Autonomic and Self-* Management for the Edge-Cloud Continuum | 2023 | [`asmecc/`](asmecc/) |
-| [SaSSO](https://zebozebo702.github.io/ICAC_atlas/sasso/) | International Workshop on Sustainable and Scalable Self-Organisation | 2023, 2024, 2025, 2026 | [`sasso/`](sasso/) |
-| [DAT](https://zebozebo702.github.io/ICAC_atlas/dat/) | International Workshop on Digital Twin-enabled Autonomous Systems and Agents | 2025 | [`dat/`](dat/) |
-| [AICR-ACS](https://zebozebo702.github.io/ICAC_atlas/aicracs/) | International Workshop on AI-Driven Cyber-Resilience for Autonomous Cyber-Physical Systems | 2026 | [`aicracs/`](aicracs/) |
+| [ACDC](https://atlas-science.github.io/ICAC_atlas/acdc/) | Workshop on Automated Control for Datacenters and Clouds | 2009 | [`acdc/`](acdc/) |
+| [BADS](https://atlas-science.github.io/ICAC_atlas/bads/) | Workshop on Bio-Inspired Algorithms for Distributed Systems | 2009, 2010, 2011 | [`bads/`](bads/) |
+| [GMAC](https://atlas-science.github.io/ICAC_atlas/gmac/) | Workshop on Grids Meets Autonomic Computing | 2009, 2010 | [`gmac/`](gmac/) |
+| [ACE](https://atlas-science.github.io/ICAC_atlas/ace/) | Workshop on Autonomic Computing in Economics | 2011 | [`ace/`](ace/) |
+| [IEEMC](https://atlas-science.github.io/ICAC_atlas/ieemc/) | Workshop on E-Energy Market Challenge | 2011 | [`ieemc/`](ieemc/) |
+| [OC](https://atlas-science.github.io/ICAC_atlas/oc/) | Workshop on Organic Computing | 2011 | [`oc/`](oc/) |
+| [FederatedClouds](https://atlas-science.github.io/ICAC_atlas/fedclouds/) | Workshop on Cloud Services, Federation, and the 8th Open Cirrus Summit | 2012 | [`fedclouds/`](fedclouds/) |
+| [MBDS](https://atlas-science.github.io/ICAC_atlas/mbds/) | Workshop on Management of Big Data Systems | 2012, 2013 | [`mbds/`](mbds/) |
+| [Self-IoT](https://atlas-science.github.io/ICAC_atlas/selfiot/) | International Workshop on Self-Aware Internet of Things | 2012, 2013, 2015 | [`selfiot/`](selfiot/) |
+| [ESOS](https://atlas-science.github.io/ICAC_atlas/esos/) | Workshop on Embedded Self-Organizing Systems | 2013 | [`esos/`](esos/) |
+| [DAS](https://atlas-science.github.io/ICAC_atlas/das/) | Workshop on Distributed Adaptive Systems | 2015, 2016 | [`das/`](das/) |
+| [MRT-ICAC](https://atlas-science.github.io/ICAC_atlas/mrt/) | International Workshop on Models@run.time for Self-Aware Computing Systems | 2016, 2017 | [`mrt/`](mrt/) |
+| [SOSeMC](https://atlas-science.github.io/ICAC_atlas/sosemc/) | Workshop on Self-Organizing Self-Managing Clouds | 2016, 2017 | [`sosemc/`](sosemc/) |
+| [SeAC (MRT-SeAC)](https://atlas-science.github.io/ICAC_atlas/seac/) | Workshop on Self-Aware Computing | 2017, 2018, 2019, 2020, 2021 | [`seac/`](seac/) |
+| [EMSAC](https://atlas-science.github.io/ICAC_atlas/emsac/) | Workshop on Evaluations and Measurements in Self-Aware Computing Systems | 2019 | [`emsac/`](emsac/) |
+| [SPS](https://atlas-science.github.io/ICAC_atlas/sps/) | International Workshop on Self-Protecting Systems | 2019, 2020, 2021, 2022 | [`sps/`](sps/) |
+| [AI4AS](https://atlas-science.github.io/ICAC_atlas/ai4as/) | International Workshop on Artificial Intelligence for Autonomous Computing Systems | 2023, 2024, 2025, 2026 | [`ai4as/`](ai4as/) |
+| [ASMECC](https://atlas-science.github.io/ICAC_atlas/asmecc/) | Workshop on Autonomic and Self-* Management for the Edge-Cloud Continuum | 2023 | [`asmecc/`](asmecc/) |
+| [SaSSO](https://atlas-science.github.io/ICAC_atlas/sasso/) | International Workshop on Sustainable and Scalable Self-Organisation | 2023, 2024, 2025, 2026 | [`sasso/`](sasso/) |
+| [DAT](https://atlas-science.github.io/ICAC_atlas/dat/) | International Workshop on Digital Twin-enabled Autonomous Systems and Agents | 2025 | [`dat/`](dat/) |
+| [AICR-ACS](https://atlas-science.github.io/ICAC_atlas/aicracs/) | International Workshop on AI-Driven Cyber-Resilience for Autonomous Cyber-Physical Systems | 2026 | [`aicracs/`](aicracs/) |
 
 ## Not in yet
 
@@ -102,7 +102,7 @@ atlases of their own in other repositories.
 ## One of several conference atlases
 
 This atlas is built with the same tools and the same data format as the other conference atlases
-(for example the [IWLS Authors Atlas](https://github.com/ZeboZebo702/IWLS_ATLAS)). Every build also writes
+(for example the [IWLS Authors Atlas](https://github.com/ATLAS-science/IWLS_ATLAS)). Every build also writes
 [`docs/exchange.json`](docs/exchange.json) in the shared format described in
 [`CONFERENCE-ATLAS.md`](CONFERENCE-ATLAS.md), so that a combined atlas can follow one person
 across conferences.

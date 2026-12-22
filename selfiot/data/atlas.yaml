@@ -5,8 +5,8 @@ id: selfiot
 short: "Self-IoT"
 name: "International Workshop on Self-Aware Internet of Things"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/ICAC_atlas
-site: https://zebozebo702.github.io/ICAC_atlas/selfiot/
+repo: https://github.com/ATLAS-science/ICAC_atlas
+site: https://atlas-science.github.io/ICAC_atlas/selfiot/
 intro: >-
   Every circle is a person who gave a paper or a talk at Self-IoT, the International Workshop on Self-Aware Internet of Things:
   a workshop on the internet of things (many small connected devices) that watches and repairs itself.

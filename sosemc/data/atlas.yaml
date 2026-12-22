@@ -5,8 +5,8 @@ id: sosemc
 short: "SOSeMC"
 name: "Workshop on Self-Organizing Self-Managing Clouds"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/ICAC_atlas
-site: https://zebozebo702.github.io/ICAC_atlas/sosemc/
+repo: https://github.com/ATLAS-science/ICAC_atlas
+site: https://atlas-science.github.io/ICAC_atlas/sosemc/
 intro: >-
   Every circle is a person who gave a paper or a talk at SOSeMC, the Workshop on Self-Organizing Self-Managing Clouds:
   a workshop on clouds that organize and manage themselves.

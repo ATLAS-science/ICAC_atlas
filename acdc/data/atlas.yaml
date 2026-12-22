@@ -5,8 +5,8 @@ id: acdc
 short: "ACDC"
 name: "Workshop on Automated Control for Datacenters and Clouds"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/ICAC_atlas
-site: https://zebozebo702.github.io/ICAC_atlas/acdc/
+repo: https://github.com/ATLAS-science/ICAC_atlas
+site: https://atlas-science.github.io/ICAC_atlas/acdc/
 intro: >-
   Every circle is a person who gave a paper or a talk at ACDC, the Workshop on Automated Control for Datacenters and Clouds:
   a one-time workshop on data centres and clouds that control themselves.

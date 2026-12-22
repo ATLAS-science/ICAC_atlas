@@ -5,8 +5,8 @@ id: ace
 short: "ACE"
 name: "Workshop on Autonomic Computing in Economics"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/ICAC_atlas
-site: https://zebozebo702.github.io/ICAC_atlas/ace/
+repo: https://github.com/ATLAS-science/ICAC_atlas
+site: https://atlas-science.github.io/ICAC_atlas/ace/
 intro: >-
   Every circle is a person who gave a paper or a talk at ACE, the Workshop on Autonomic Computing in Economics:
   a one-time workshop on using economic ideas (prices, markets) to control computer systems.

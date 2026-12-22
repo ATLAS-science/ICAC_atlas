@@ -5,8 +5,8 @@ id: dat
 short: "DAT"
 name: "International Workshop on Digital Twin-enabled Autonomous Systems and Agents"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/ICAC_atlas
-site: https://zebozebo702.github.io/ICAC_atlas/dat/
+repo: https://github.com/ATLAS-science/ICAC_atlas
+site: https://atlas-science.github.io/ICAC_atlas/dat/
 intro: >-
   Every circle is a person who gave a paper or a talk at DAT, the International Workshop on Digital Twin-enabled Autonomous Systems and Agents:
   a one-time workshop on digital twins: exact computer copies of real things, used to control them.
