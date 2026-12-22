@@ -1,9 +1,9 @@
-person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:andre-bauer-dblpbhxdbhi,André Bauer,,1,0,0,0,2019,2019,2019,4,0,high,one spelling of the name
-name:holger-giese-dblpbdxbdei,Holger Giese,,1,0,0,0,2019,2019,2019,1,1,high,one spelling of the name
-name:johannes-grohmann-dblpcaexdidf,Johannes Grohmann,,1,0,0,0,2019,2019,2019,4,0,high,one spelling of the name
-name:nikolas-herbst-dblpbdaxeaie,Nikolas Herbst,,1,0,0,0,2019,2019,2019,4,0,high,one spelling of the name
-name:samuel-kounev-dblpkxsamuelkounev,Samuel Kounev,,1,0,0,0,2019,2019,2019,4,0,high,one spelling of the name
-name:simon-eismann-dblpbhixebhc,Simon Eismann,,1,0,0,0,2019,2019,2019,4,0,high,one spelling of the name
-name:sona-ghahremani-dblpbjbxdbhb,Sona Ghahremani,,1,0,0,0,2019,2019,2019,1,1,high,one spelling of the name
-name:sven-tomforde-dblpfixdiab,Sven Tomforde,,1,0,0,0,2019,2019,2019,0,2,high,one spelling of the name
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:andre-bauer-dblpbhxdbhi,André Bauer,,1,0,0,0,0,0,0,2019,2019,2019,4,0,high,one spelling of the name
+name:holger-giese-dblpbdxbdei,Holger Giese,,1,0,0,0,0,0,0,2019,2019,2019,1,1,high,one spelling of the name
+name:johannes-grohmann-dblpcaexdidf,Johannes Grohmann,,1,0,0,0,0,0,0,2019,2019,2019,4,0,high,one spelling of the name
+name:nikolas-herbst-dblpbdaxeaie,Nikolas Herbst,,1,0,0,0,0,0,0,2019,2019,2019,4,0,high,one spelling of the name
+name:samuel-kounev-dblpkxsamuelkounev,Samuel Kounev,,1,0,0,0,0,0,0,2019,2019,2019,4,0,high,one spelling of the name
+name:simon-eismann-dblpbhixebhc,Simon Eismann,,1,0,0,0,0,0,0,2019,2019,2019,4,0,high,one spelling of the name
+name:sona-ghahremani-dblpbjbxdbhb,Sona Ghahremani,,1,0,0,0,0,0,0,2019,2019,2019,1,1,high,one spelling of the name
+name:sven-tomforde-dblpfixdiab,Sven Tomforde,,1,0,0,0,0,0,0,2019,2019,2019,0,2,high,one spelling of the name

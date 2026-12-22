@@ -1,10 +1,10 @@
-edition,year,kind,title,people,session,programme
-1,2011,keynote,Morphogenetic self-organization of collective systems,Yaochu Jin,,oc2011.txt
-1,2011,paper,Ensuring correct self-reconfiguration in safety-critical applications by verified result checking,Peter Fischer; Florian Nafz; Hella Seebach; Wolfgang Reif,,oc2011.txt
-1,2011,paper,Context-aware device self-configuration using self-organizing maps,Leonid Batyuk; Christian Scheel; Seyit Ahmet Çamtepe; Sahin Albayrak,,oc2011.txt
-1,2011,paper,Self-optimized collaborative data communication in wireless sensor networks,Behnam Banitalebi; Takashi Miyaki; Hedda R. Schmidtke; Michael Beigl,,oc2011.txt
-1,2011,paper,Self-adaptation in a network of social drivers: using random boolean networks,André M. Machado; Ana L. C. Bazzan,,oc2011.txt
-1,2011,paper,Towards a real-world scenario for investigating organic computing principles in heterogeneous societies of robots,Alexander Jungmann; Jan Lutterbeck; Benjamin Werdehausen; Bernd Kleinjohann; Lisa Kleinjohann,,oc2011.txt
-1,2011,paper,Introducing a simplified implementation of the AHS organic middleware,Alexander von Renteln; Uwe Brinkschulte; Mathias Pacher,,oc2011.txt
-1,2011,paper,Self-stabilizing embedded systems,Torben Weis; Arno Wacker,,oc2011.txt
-1,2011,paper,Organic smart home: architecture for energy management in intelligent buildings,Florian Allerding; Hartmut Schmeck,,oc2011.txt
+edition,year,kind,title,people,session,track,programme
+1,2011,keynote,Morphogenetic self-organization of collective systems,Yaochu Jin,,,oc2011.txt
+1,2011,paper,Ensuring correct self-reconfiguration in safety-critical applications by verified result checking,Peter Fischer; Florian Nafz; Hella Seebach; Wolfgang Reif,,,oc2011.txt
+1,2011,paper,Context-aware device self-configuration using self-organizing maps,Leonid Batyuk; Christian Scheel; Seyit Ahmet Çamtepe; Sahin Albayrak,,,oc2011.txt
+1,2011,paper,Self-optimized collaborative data communication in wireless sensor networks,Behnam Banitalebi; Takashi Miyaki; Hedda R. Schmidtke; Michael Beigl,,,oc2011.txt
+1,2011,paper,Self-adaptation in a network of social drivers: using random boolean networks,André M. Machado; Ana L. C. Bazzan,,,oc2011.txt
+1,2011,paper,Towards a real-world scenario for investigating organic computing principles in heterogeneous societies of robots,Alexander Jungmann; Jan Lutterbeck; Benjamin Werdehausen; Bernd Kleinjohann; Lisa Kleinjohann,,,oc2011.txt
+1,2011,paper,Introducing a simplified implementation of the AHS organic middleware,Alexander von Renteln; Uwe Brinkschulte; Mathias Pacher,,,oc2011.txt
+1,2011,paper,Self-stabilizing embedded systems,Torben Weis; Arno Wacker,,,oc2011.txt
+1,2011,paper,Organic smart home: architecture for energy management in intelligent buildings,Florian Allerding; Hartmut Schmeck,,,oc2011.txt

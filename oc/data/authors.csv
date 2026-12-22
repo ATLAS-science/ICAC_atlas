@@ -1,28 +1,28 @@
-person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:alexander-jungmann-dblpdaxbaiic,Alexander Jungmann,,1,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
-name:alexander-von-renteln-dblpfcxhac,Alexander von Renteln,,1,0,0,0,2011,2011,2011,2,4,high,one spelling of the name
-name:ana-l-c-bazzan-dblpbxanalcbazzan,Ana L. C. Bazzan,,1,0,0,0,2011,2011,2011,1,5,high,one spelling of the name
-name:andre-m-machado-dblpbbixdjge,André M. Machado,,1,0,0,0,2011,2011,2011,1,5,high,one spelling of the name
-name:arno-wacker-dblpcjxcjii,Arno Wacker,,1,0,0,0,2011,2011,2011,1,6,high,one spelling of the name
-name:behnam-banitalebi-dblpgdxfdhd,Behnam Banitalebi,,1,0,0,0,2011,2011,2011,3,1,high,one spelling of the name
-name:benjamin-werdehausen-dblpceexccfe,Benjamin Werdehausen,,1,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
-name:bernd-kleinjohann-dblpaaxchbh,Bernd Kleinjohann,,1,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
-name:christian-scheel-dblpdixfdfb,Christian Scheel,,1,0,0,0,2011,2011,2011,3,2,high,one spelling of the name
-name:florian-allerding-dblpibxdgcg,Florian Allerding,,1,0,0,0,2011,2011,2011,1,7,high,one spelling of the name
-name:florian-nafz-dblpejxdjag,Florian Nafz,,1,0,0,0,2011,2011,2011,3,3,high,one spelling of the name
-name:hartmut-schmeck-dblpsxhartmutschmeck,Hartmut Schmeck,,1,0,0,0,2011,2011,2011,1,7,high,one spelling of the name
-name:hedda-r-schmidtke-dblpffxfcaf,Hedda R. Schmidtke,,1,0,0,0,2011,2011,2011,3,1,high,one spelling of the name
-name:hella-seebach-dblpcccxaeea,Hella Seebach,,1,0,0,0,2011,2011,2011,3,3,high,one spelling of the name
-name:jan-lutterbeck-dblpceexceae,Jan Lutterbeck,,1,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
-name:leonid-batyuk-dblphdxefe,Leonid Batyuk,,1,0,0,0,2011,2011,2011,3,2,high,one spelling of the name
-name:lisa-kleinjohann-dblpbhxfehg,Lisa Kleinjohann,,1,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
-name:mathias-pacher-dblphexfgdd,Mathias Pacher,,1,0,0,0,2011,2011,2011,2,4,high,one spelling of the name
-name:michael-beigl-dblpjhxebhi,Michael Beigl,,1,0,0,0,2011,2011,2011,3,1,high,one spelling of the name
-name:peter-fischer-dblpcjxgbc,Peter Fischer,,1,0,0,0,2011,2011,2011,3,3,high,one spelling of the name
-name:sahin-albayrak-dblpaxsahinalbayrak,Sahin Albayrak,,1,0,0,0,2011,2011,2011,3,2,high,one spelling of the name
-name:seyit-ahmet-camtepe-dblpffxdfei,Seyit Ahmet Çamtepe,,1,0,0,0,2011,2011,2011,3,2,high,one spelling of the name
-name:takashi-miyaki-dblpaaxgdah,Takashi Miyaki,,1,0,0,0,2011,2011,2011,3,1,high,one spelling of the name
-name:torben-weis-dblpdjxgafh,Torben Weis,,1,0,0,0,2011,2011,2011,1,6,high,one spelling of the name
-name:uwe-brinkschulte-dblpafxddjg,Uwe Brinkschulte,,1,0,0,0,2011,2011,2011,2,4,high,one spelling of the name
-name:wolfgang-reif-dblprxwolfgangreif,Wolfgang Reif,,1,0,0,0,2011,2011,2011,3,3,high,one spelling of the name
-name:yaochu-jin-dblpjxyaochujin,Yaochu Jin,,0,0,1,0,2011,2011,2011,0,-1,medium,"speaker or session chair only, known by name"
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:alexander-jungmann-dblpdaxbaiic,Alexander Jungmann,,1,0,0,0,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
+name:alexander-von-renteln-dblpfcxhac,Alexander von Renteln,,1,0,0,0,0,0,0,2011,2011,2011,2,4,high,one spelling of the name
+name:ana-l-c-bazzan-dblpbxanalcbazzan,Ana L. C. Bazzan,,1,0,0,0,0,0,0,2011,2011,2011,1,5,high,one spelling of the name
+name:andre-m-machado-dblpbbixdjge,André M. Machado,,1,0,0,0,0,0,0,2011,2011,2011,1,5,high,one spelling of the name
+name:arno-wacker-dblpcjxcjii,Arno Wacker,,1,0,0,0,0,0,0,2011,2011,2011,1,6,high,one spelling of the name
+name:behnam-banitalebi-dblpgdxfdhd,Behnam Banitalebi,,1,0,0,0,0,0,0,2011,2011,2011,3,1,high,one spelling of the name
+name:benjamin-werdehausen-dblpceexccfe,Benjamin Werdehausen,,1,0,0,0,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
+name:bernd-kleinjohann-dblpaaxchbh,Bernd Kleinjohann,,1,0,0,0,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
+name:christian-scheel-dblpdixfdfb,Christian Scheel,,1,0,0,0,0,0,0,2011,2011,2011,3,2,high,one spelling of the name
+name:florian-allerding-dblpibxdgcg,Florian Allerding,,1,0,0,0,0,0,0,2011,2011,2011,1,7,high,one spelling of the name
+name:florian-nafz-dblpejxdjag,Florian Nafz,,1,0,0,0,0,0,0,2011,2011,2011,3,3,high,one spelling of the name
+name:hartmut-schmeck-dblpsxhartmutschmeck,Hartmut Schmeck,,1,0,0,0,0,0,0,2011,2011,2011,1,7,high,one spelling of the name
+name:hedda-r-schmidtke-dblpffxfcaf,Hedda R. Schmidtke,,1,0,0,0,0,0,0,2011,2011,2011,3,1,high,one spelling of the name
+name:hella-seebach-dblpcccxaeea,Hella Seebach,,1,0,0,0,0,0,0,2011,2011,2011,3,3,high,one spelling of the name
+name:jan-lutterbeck-dblpceexceae,Jan Lutterbeck,,1,0,0,0,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
+name:leonid-batyuk-dblphdxefe,Leonid Batyuk,,1,0,0,0,0,0,0,2011,2011,2011,3,2,high,one spelling of the name
+name:lisa-kleinjohann-dblpbhxfehg,Lisa Kleinjohann,,1,0,0,0,0,0,0,2011,2011,2011,4,0,high,one spelling of the name
+name:mathias-pacher-dblphexfgdd,Mathias Pacher,,1,0,0,0,0,0,0,2011,2011,2011,2,4,high,one spelling of the name
+name:michael-beigl-dblpjhxebhi,Michael Beigl,,1,0,0,0,0,0,0,2011,2011,2011,3,1,high,one spelling of the name
+name:peter-fischer-dblpcjxgbc,Peter Fischer,,1,0,0,0,0,0,0,2011,2011,2011,3,3,high,one spelling of the name
+name:sahin-albayrak-dblpaxsahinalbayrak,Sahin Albayrak,,1,0,0,0,0,0,0,2011,2011,2011,3,2,high,one spelling of the name
+name:seyit-ahmet-camtepe-dblpffxdfei,Seyit Ahmet Çamtepe,,1,0,0,0,0,0,0,2011,2011,2011,3,2,high,one spelling of the name
+name:takashi-miyaki-dblpaaxgdah,Takashi Miyaki,,1,0,0,0,0,0,0,2011,2011,2011,3,1,high,one spelling of the name
+name:torben-weis-dblpdjxgafh,Torben Weis,,1,0,0,0,0,0,0,2011,2011,2011,1,6,high,one spelling of the name
+name:uwe-brinkschulte-dblpafxddjg,Uwe Brinkschulte,,1,0,0,0,0,0,0,2011,2011,2011,2,4,high,one spelling of the name
+name:wolfgang-reif-dblprxwolfgangreif,Wolfgang Reif,,1,0,0,0,0,0,0,2011,2011,2011,3,3,high,one spelling of the name
+name:yaochu-jin-dblpjxyaochujin,Yaochu Jin,,0,0,0,0,0,1,0,2011,2011,2011,0,-1,medium,"speaker or session chair only, known by name"

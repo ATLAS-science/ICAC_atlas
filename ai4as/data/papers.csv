@@ -1,23 +1,23 @@
-edition,year,kind,title,people,session,programme
-1,2023,keynote,Keynote,Sherif Abdelwahed,,ai4as2023.txt
-1,2023,paper,Automated Extraction of Security Profile Information from XAI Outcomes,Sharmin Jahan; Sarra M. Alqahtani; Rose F. Gamble; Masrufa Bayesh,,ai4as2023.txt
-1,2023,paper,Dataset Augmentation for Robust Spiking Neural Networks,Anthony Baietto; Christopher Stewart; Trevor J. Bihl,,ai4as2023.txt
-1,2023,paper,Variability-Aware Architecture for Human-Chatbot Interactions: Taming Levels of Automation,Glaucia Melo; Nathalia Moraes do Nascimento; Paulo S. C. Alencar; Donald D. Cowan,,ai4as2023.txt
-2,2024,keynote,From Attack Trees to Timed Stochastic Games,Stefano Iannucci,,ai4as2024.txt
-2,2024,paper,Principled Transfer Learning for Autonomic Systems: A Neuro-Symbolic Vision,Christian Medeiros Adriano; Sona Ghahremani; Holger Giese,,ai4as2024.txt
-2,2024,paper,Machine Learning to Predict Risk Management Applications Performance,Laura De Giorgi; Danilo Ardagna,,ai4as2024.txt
-2,2024,paper,Meta-Adaptation Goals: Leveraging Feedback Loop Requirements for Effective Self-Adaptation,Raffaela Groner; Ricardo Diniz Caldas; Rebekka Wohlrab,,ai4as2024.txt
-2,2024,paper,Multi-Objective Deep Reinforcement Learning Optimisation in Autonomous Systems,Juan C. Rosero; Nicolás Cardozo; Ivana Dusparic,,ai4as2024.txt
-2,2024,paper,Towards a Multi-Armed Bandit Approach for Adaptive Load Balancing in Function-as-a-Service Systems,Gabriele Russo Russo; Enrico D'Alessandro; Valeria Cardellini; Francesco Lo Presti,,ai4as2024.txt
-2,2024,paper,Generative Models for Temporal-Based Task Definition,Lukas Koch Vindbjerg; Lukas Esterle,,ai4as2024.txt
-2,2024,paper,Safety-Aware Adaptive Reinforcement Learning for Mobile Assistive-Care Robots,Qi Zhang; Ioannis Stefanakos; Javier Cámara; Radu Calinescu,,ai4as2024.txt
-3,2025,keynote,Towards an Autonomous Patient Recommendation System,Shahram Rahimi,,ai4as2025.txt
-3,2025,paper,Adapting the Behavior of Reinforcement Learning Agents to Changing Action Spaces and Reward Functions,Raúl de la Rosa; Ivana Dusparic; Nicolás Cardozo,,ai4as2025.txt
-3,2025,paper,Causal Knowledge Transfer for Multi-Agent Reinforcement Learning in Dynamic Environments,Kathrin Korte; Christian Medeiros Adriano; Sona Ghahremani; Holger Giese,,ai4as2025.txt
-3,2025,paper,Lightweight Temporal Consistency for Grid-Based Obstacle Detection in Edge Devices,Omer Kurkutlu; Arman Roohi,,ai4as2025.txt
-4,2026,paper,3NLM: A Normative Logic Framework for Expectation-Driven Self-Adaptive Explanations,Zahra Atf; Nathan Lloyd; Peter R. Lewis,,ai4as2026.txt
-4,2026,paper,S3Eval: A Three-Layer Pipeline for Automated Evaluation of PDDL-Encoded Attack Paths,Lin Cui; Vincenzo Scotti; Raffaela Mirandola,,ai4as2026.txt
-4,2026,paper,Discovering Collaboration from Novelty: Random Network Distillation for Clustered Federated Learning,Davide Domini; Gianluca Aguzzi; Ivana Dusparic; Danilo Pianini; Mirko Viroli,,ai4as2026.txt
-4,2026,paper,Perception-Risk for Path Planning in Autonomous Rover Navigation,Christian Medeiros Adriano; Mostafa Wael Aboalfotoh; Sona Ghahremani; Holger Giese,,ai4as2026.txt
-4,2026,paper,Towards Autonomous Surface Vessels: A World-Model-Centric Approach,Raphael Schwinger; Nils Bischoff; Mats Kurz; Lukas Nolte; Tim Nolte; Bahne Thiel-Peters; Sven Tomforde,,ai4as2026.txt
-4,2026,paper,Adaptive Incremental Learning for Anomaly Detection under Domain Shift: An Additive Manufacturing Case Study,Akram Zarchini; Denis Dowling; Fatemeh Golpayegani,,ai4as2026.txt
+edition,year,kind,title,people,session,track,programme
+1,2023,keynote,Keynote,Sherif Abdelwahed,,,ai4as2023.txt
+1,2023,paper,Automated Extraction of Security Profile Information from XAI Outcomes,Sharmin Jahan; Sarra M. Alqahtani; Rose F. Gamble; Masrufa Bayesh,,,ai4as2023.txt
+1,2023,paper,Dataset Augmentation for Robust Spiking Neural Networks,Anthony Baietto; Christopher Stewart; Trevor J. Bihl,,,ai4as2023.txt
+1,2023,paper,Variability-Aware Architecture for Human-Chatbot Interactions: Taming Levels of Automation,Glaucia Melo; Nathalia Moraes do Nascimento; Paulo S. C. Alencar; Donald D. Cowan,,,ai4as2023.txt
+2,2024,keynote,From Attack Trees to Timed Stochastic Games,Stefano Iannucci,,,ai4as2024.txt
+2,2024,paper,Principled Transfer Learning for Autonomic Systems: A Neuro-Symbolic Vision,Christian Medeiros Adriano; Sona Ghahremani; Holger Giese,,,ai4as2024.txt
+2,2024,paper,Machine Learning to Predict Risk Management Applications Performance,Laura De Giorgi; Danilo Ardagna,,,ai4as2024.txt
+2,2024,paper,Meta-Adaptation Goals: Leveraging Feedback Loop Requirements for Effective Self-Adaptation,Raffaela Groner; Ricardo Diniz Caldas; Rebekka Wohlrab,,,ai4as2024.txt
+2,2024,paper,Multi-Objective Deep Reinforcement Learning Optimisation in Autonomous Systems,Juan C. Rosero; Nicolás Cardozo; Ivana Dusparic,,,ai4as2024.txt
+2,2024,paper,Towards a Multi-Armed Bandit Approach for Adaptive Load Balancing in Function-as-a-Service Systems,Gabriele Russo Russo; Enrico D'Alessandro; Valeria Cardellini; Francesco Lo Presti,,,ai4as2024.txt
+2,2024,paper,Generative Models for Temporal-Based Task Definition,Lukas Koch Vindbjerg; Lukas Esterle,,,ai4as2024.txt
+2,2024,paper,Safety-Aware Adaptive Reinforcement Learning for Mobile Assistive-Care Robots,Qi Zhang; Ioannis Stefanakos; Javier Cámara; Radu Calinescu,,,ai4as2024.txt
+3,2025,keynote,Towards an Autonomous Patient Recommendation System,Shahram Rahimi,,,ai4as2025.txt
+3,2025,paper,Adapting the Behavior of Reinforcement Learning Agents to Changing Action Spaces and Reward Functions,Raúl de la Rosa; Ivana Dusparic; Nicolás Cardozo,,,ai4as2025.txt
+3,2025,paper,Causal Knowledge Transfer for Multi-Agent Reinforcement Learning in Dynamic Environments,Kathrin Korte; Christian Medeiros Adriano; Sona Ghahremani; Holger Giese,,,ai4as2025.txt
+3,2025,paper,Lightweight Temporal Consistency for Grid-Based Obstacle Detection in Edge Devices,Omer Kurkutlu; Arman Roohi,,,ai4as2025.txt
+4,2026,paper,3NLM: A Normative Logic Framework for Expectation-Driven Self-Adaptive Explanations,Zahra Atf; Nathan Lloyd; Peter R. Lewis,,,ai4as2026.txt
+4,2026,paper,S3Eval: A Three-Layer Pipeline for Automated Evaluation of PDDL-Encoded Attack Paths,Lin Cui; Vincenzo Scotti; Raffaela Mirandola,,,ai4as2026.txt
+4,2026,paper,Discovering Collaboration from Novelty: Random Network Distillation for Clustered Federated Learning,Davide Domini; Gianluca Aguzzi; Ivana Dusparic; Danilo Pianini; Mirko Viroli,,,ai4as2026.txt
+4,2026,paper,Perception-Risk for Path Planning in Autonomous Rover Navigation,Christian Medeiros Adriano; Mostafa Wael Aboalfotoh; Sona Ghahremani; Holger Giese,,,ai4as2026.txt
+4,2026,paper,Towards Autonomous Surface Vessels: A World-Model-Centric Approach,Raphael Schwinger; Nils Bischoff; Mats Kurz; Lukas Nolte; Tim Nolte; Bahne Thiel-Peters; Sven Tomforde,,,ai4as2026.txt
+4,2026,paper,Adaptive Incremental Learning for Anomaly Detection under Domain Shift: An Additive Manufacturing Case Study,Akram Zarchini; Denis Dowling; Fatemeh Golpayegani,,,ai4as2026.txt

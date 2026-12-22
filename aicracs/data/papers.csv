@@ -1,4 +1,4 @@
-edition,year,kind,title,people,session,programme
-1,2026,paper,Towards a Digital-Twin Cyber Range for MTD against ML Traffic Fingerprinting in Smart Grid,Tommaso Caiazzi; Simone Albero; Stefano Iannucci; Riccardo Torlone; Giovanna Adinolfi; Maria Valenti; Massimo Celino,,aicracs2026.txt
-1,2026,paper,Cloud-Native Smart Grids: Threat Modeling and Impact Analysis for TSO Services,Annachiara Fortuna; Domenico Siracusa,,aicracs2026.txt
-1,2026,paper,Security Assurance Cases as a Runtime Compliance Check on an LLM Adaptation Planning,Logan Quirk; Rose F. Gamble,,aicracs2026.txt
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,Towards a Digital-Twin Cyber Range for MTD against ML Traffic Fingerprinting in Smart Grid,Tommaso Caiazzi; Simone Albero; Stefano Iannucci; Riccardo Torlone; Giovanna Adinolfi; Maria Valenti; Massimo Celino,,,aicracs2026.txt
+1,2026,paper,Cloud-Native Smart Grids: Threat Modeling and Impact Analysis for TSO Services,Annachiara Fortuna; Domenico Siracusa,,,aicracs2026.txt
+1,2026,paper,Security Assurance Cases as a Runtime Compliance Check on an LLM Adaptation Planning,Logan Quirk; Rose F. Gamble,,,aicracs2026.txt

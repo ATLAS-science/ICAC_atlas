@@ -1,33 +1,33 @@
-person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:amar-phanishayee-dblpbexihh,Amar Phanishayee,,1,0,0,0,2012,2012,2012,4,0,high,one spelling of the name
-name:anna-povzner-dblpdjxcibh,Anna Povzner,,1,0,0,0,2012,2012,2012,4,0,high,one spelling of the name
-name:archana-ganapathi-dblpiixcacj,Archana Ganapathi,,1,0,0,0,2012,2012,2012,2,3,high,one spelling of the name
-name:cong-xu,Cong Xu,,1,0,0,0,2012,2012,2012,3,2,high,one spelling of the name
-name:david-g-andersen-dblpaxdavidgandersen,David G. Andersen,,1,0,0,0,2012,2012,2012,4,0,high,one spelling of the name
-name:himabindu-pucha-dblpjdxfagi,Himabindu Pucha,,1,0,0,0,2012,2012,2012,4,0,high,one spelling of the name
-name:jiaqi-tan,Jiaqi Tan,,1,0,0,0,2012,2012,2012,3,1,high,one spelling of the name
-name:karsten-schwan-dblpsxkarstenschwan,Karsten Schwan,,1,0,0,0,2012,2012,2012,2,4,high,one spelling of the name
-name:ledion-bitincka-dblpecxfic,Ledion Bitincka,,1,0,0,0,2012,2012,2012,2,3,high,one spelling of the name
-name:liting-hu-dblpbaxgegc,Liting Hu,,1,0,0,0,2012,2012,2012,2,4,high,one spelling of the name
-name:priya-narasimhan-dblpnxpriyanarasimhan,Priya Narasimhan,,1,0,0,0,2012,2012,2012,3,1,high,one spelling of the name
-name:rajalakshmi-ramesh,Rajalakshmi Ramesh,,1,0,0,0,2012,2012,2012,2,4,high,one spelling of the name
-name:rajeev-gandhi-dblpbaxdjfe,Rajeev Gandhi,,1,0,0,0,2012,2012,2012,3,1,high,one spelling of the name
-name:soila-kavulya-dblpcaxcaeg,Soila Kavulya,,1,0,0,0,2012,2012,2012,3,1,high,one spelling of the name
-name:steve-zhang-dblpgjxcfdh,Steve Zhang,,1,0,0,0,2012,2012,2012,2,3,high,one spelling of the name
-name:weikuan-yu-dblpfaxbifj,Weikuan Yu,,1,0,0,0,2012,2012,2012,3,2,high,one spelling of the name
-name:wendy-belluomini-dblpaexcefb,Wendy Belluomini,,1,0,0,0,2012,2012,2012,4,0,high,one spelling of the name
-name:xinyu-que-dblpgaxcfdi,Xinyu Que,,1,0,0,0,2012,2012,2012,3,2,high,one spelling of the name
-name:yandong-wang-dblpfexgjcgyb,Yandong Wang,,1,0,0,0,2012,2012,2012,3,2,high,one spelling of the name
-name:andrew-lamb,Andrew Lamb,,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
-name:aravind-menon-dblpjdxgdha,Aravind Menon,,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
-name:arif-merchant-dblpeaxdcje,Arif Merchant,,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
-name:chaitan-baru,Chaitan Baru,,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
-name:chuck-bear-dblpdcxgcih,Chuck Bear,,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
-name:matthew-jacobs-dblpbgxecej,Matthew Jacobs,,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
-name:meikel-poess,Meikel Poess,,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
-name:milind-bhandarkar-dblpbdexeafh,Milind Bhandarkar,,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
-name:murray-stokely-dblpjjxfbcb,Murray Stokely,,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
-name:nga-tran,Nga Tran,,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
-name:raghunath-nambiar,Raghunath Nambiar,,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
-name:simone-brunozzi,Simone Brunozzi,,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
-name:tilmann-rabl-dblpbaxhga,Tilmann Rabl,,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:amar-phanishayee-dblpbexihh,Amar Phanishayee,,1,0,0,0,0,0,0,2012,2012,2012,4,0,high,one spelling of the name
+name:anna-povzner-dblpdjxcibh,Anna Povzner,,1,0,0,0,0,0,0,2012,2012,2012,4,0,high,one spelling of the name
+name:archana-ganapathi-dblpiixcacj,Archana Ganapathi,,1,0,0,0,0,0,0,2012,2012,2012,2,3,high,one spelling of the name
+name:cong-xu,Cong Xu,,1,0,0,0,0,0,0,2012,2012,2012,3,2,high,one spelling of the name
+name:david-g-andersen-dblpaxdavidgandersen,David G. Andersen,,1,0,0,0,0,0,0,2012,2012,2012,4,0,high,one spelling of the name
+name:himabindu-pucha-dblpjdxfagi,Himabindu Pucha,,1,0,0,0,0,0,0,2012,2012,2012,4,0,high,one spelling of the name
+name:jiaqi-tan,Jiaqi Tan,,1,0,0,0,0,0,0,2012,2012,2012,3,1,high,one spelling of the name
+name:karsten-schwan-dblpsxkarstenschwan,Karsten Schwan,,1,0,0,0,0,0,0,2012,2012,2012,2,4,high,one spelling of the name
+name:ledion-bitincka-dblpecxfic,Ledion Bitincka,,1,0,0,0,0,0,0,2012,2012,2012,2,3,high,one spelling of the name
+name:liting-hu-dblpbaxgegc,Liting Hu,,1,0,0,0,0,0,0,2012,2012,2012,2,4,high,one spelling of the name
+name:priya-narasimhan-dblpnxpriyanarasimhan,Priya Narasimhan,,1,0,0,0,0,0,0,2012,2012,2012,3,1,high,one spelling of the name
+name:rajalakshmi-ramesh,Rajalakshmi Ramesh,,1,0,0,0,0,0,0,2012,2012,2012,2,4,high,one spelling of the name
+name:rajeev-gandhi-dblpbaxdjfe,Rajeev Gandhi,,1,0,0,0,0,0,0,2012,2012,2012,3,1,high,one spelling of the name
+name:soila-kavulya-dblpcaxcaeg,Soila Kavulya,,1,0,0,0,0,0,0,2012,2012,2012,3,1,high,one spelling of the name
+name:steve-zhang-dblpgjxcfdh,Steve Zhang,,1,0,0,0,0,0,0,2012,2012,2012,2,3,high,one spelling of the name
+name:weikuan-yu-dblpfaxbifj,Weikuan Yu,,1,0,0,0,0,0,0,2012,2012,2012,3,2,high,one spelling of the name
+name:wendy-belluomini-dblpaexcefb,Wendy Belluomini,,1,0,0,0,0,0,0,2012,2012,2012,4,0,high,one spelling of the name
+name:xinyu-que-dblpgaxcfdi,Xinyu Que,,1,0,0,0,0,0,0,2012,2012,2012,3,2,high,one spelling of the name
+name:yandong-wang-dblpfexgjcgyb,Yandong Wang,,1,0,0,0,0,0,0,2012,2012,2012,3,2,high,one spelling of the name
+name:andrew-lamb,Andrew Lamb,,0,0,0,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
+name:aravind-menon-dblpjdxgdha,Aravind Menon,,0,0,0,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
+name:arif-merchant-dblpeaxdcje,Arif Merchant,,0,0,0,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
+name:chaitan-baru,Chaitan Baru,,0,0,0,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
+name:chuck-bear-dblpdcxgcih,Chuck Bear,,0,0,0,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
+name:matthew-jacobs-dblpbgxecej,Matthew Jacobs,,0,0,0,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
+name:meikel-poess,Meikel Poess,,0,0,0,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
+name:milind-bhandarkar-dblpbdexeafh,Milind Bhandarkar,,0,0,0,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
+name:murray-stokely-dblpjjxfbcb,Murray Stokely,,0,0,0,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
+name:nga-tran,Nga Tran,,0,0,0,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
+name:raghunath-nambiar,Raghunath Nambiar,,0,0,0,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
+name:simone-brunozzi,Simone Brunozzi,,0,0,0,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"
+name:tilmann-rabl-dblpbaxhga,Tilmann Rabl,,0,0,0,0,0,1,0,2012,2012,2012,0,-1,medium,"speaker or session chair only, known by name"

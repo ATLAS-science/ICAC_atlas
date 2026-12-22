@@ -1,12 +1,12 @@
-person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:annachiara-fortuna-dblpefbxdfae,Annachiara Fortuna,,1,0,0,0,2026,2026,2026,1,1,high,one spelling of the name
-name:domenico-siracusa-dblpiixbaagc,Domenico Siracusa,,1,0,0,0,2026,2026,2026,1,1,high,one spelling of the name
-name:giovanna-adinolfi-dblpbgjxahba,Giovanna Adinolfi,,1,0,0,0,2026,2026,2026,6,0,high,one spelling of the name
-name:logan-quirk-dblpddcxhjfi,Logan Quirk,,1,0,0,0,2026,2026,2026,1,2,high,one spelling of the name
-name:maria-valenti-dblpdfjxahge,Maria Valenti,,1,0,0,0,2026,2026,2026,6,0,high,one spelling of the name
-name:massimo-celino-dblpahxghgb,Massimo Celino,,1,0,0,0,2026,2026,2026,6,0,high,one spelling of the name
-name:riccardo-torlone-dblptxriccardotorlone,Riccardo Torlone,,1,0,0,0,2026,2026,2026,6,0,high,one spelling of the name
-name:rose-f-gamble-dblpcfxcbjd,Rose F. Gamble,,1,0,0,0,2026,2026,2026,1,2,high,one spelling of the name
-name:simone-albero-dblpebexejaa,Simone Albero,,1,0,0,0,2026,2026,2026,6,0,high,one spelling of the name
-name:stefano-iannucci-dblpbgxidcg,Stefano Iannucci,,1,0,0,0,2026,2026,2026,6,0,high,one spelling of the name
-name:tommaso-caiazzi-dblpcghxchii,Tommaso Caiazzi,,1,0,0,0,2026,2026,2026,6,0,high,one spelling of the name
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:annachiara-fortuna-dblpefbxdfae,Annachiara Fortuna,,1,0,0,0,0,0,0,2026,2026,2026,1,1,high,one spelling of the name
+name:domenico-siracusa-dblpiixbaagc,Domenico Siracusa,,1,0,0,0,0,0,0,2026,2026,2026,1,1,high,one spelling of the name
+name:giovanna-adinolfi-dblpbgjxahba,Giovanna Adinolfi,,1,0,0,0,0,0,0,2026,2026,2026,6,0,high,one spelling of the name
+name:logan-quirk-dblpddcxhjfi,Logan Quirk,,1,0,0,0,0,0,0,2026,2026,2026,1,2,high,one spelling of the name
+name:maria-valenti-dblpdfjxahge,Maria Valenti,,1,0,0,0,0,0,0,2026,2026,2026,6,0,high,one spelling of the name
+name:massimo-celino-dblpahxghgb,Massimo Celino,,1,0,0,0,0,0,0,2026,2026,2026,6,0,high,one spelling of the name
+name:riccardo-torlone-dblptxriccardotorlone,Riccardo Torlone,,1,0,0,0,0,0,0,2026,2026,2026,6,0,high,one spelling of the name
+name:rose-f-gamble-dblpcfxcbjd,Rose F. Gamble,,1,0,0,0,0,0,0,2026,2026,2026,1,2,high,one spelling of the name
+name:simone-albero-dblpebexejaa,Simone Albero,,1,0,0,0,0,0,0,2026,2026,2026,6,0,high,one spelling of the name
+name:stefano-iannucci-dblpbgxidcg,Stefano Iannucci,,1,0,0,0,0,0,0,2026,2026,2026,6,0,high,one spelling of the name
+name:tommaso-caiazzi-dblpcghxchii,Tommaso Caiazzi,,1,0,0,0,0,0,0,2026,2026,2026,6,0,high,one spelling of the name
